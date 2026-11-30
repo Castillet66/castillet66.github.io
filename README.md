@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Sur la route : la page carrefour et les pages par service (30/11/2026)
+
+Une carte par page, à sa couleur, avec l'essentiel en direct ; les pages Carburant, Recharge… avec leur nom en haut et sans rangée de choix. Recommandé : 1. Rien n'est changé dans l'application.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/sur-la-route-2026-11-30/index.html
+
 ## Le bouton des raccourcis : le style et la feuille (27/11/2026)
 
 Quatre carrés pleins à droite de l'en-tête ; trois façons d'organiser ses capsules en verre fumé. Recommandé : A et 1. Rien n'est changé dans l'application.

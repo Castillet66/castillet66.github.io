@@ -3553,5 +3553,18 @@
       ]
     ],
     "captures": []
+  },
+  {
+    "dossier": "sur-la-route-2026-11-30",
+    "date": "30/11/2026",
+    "titre": "Sur la route : la page carrefour et les pages par service",
+    "note": "Une carte par page, à sa couleur, avec l'essentiel en direct ; les pages Carburant, Recharge… avec leur nom en haut et sans rangée de choix. Recommandé : 1. Rien n'est changé dans l'application.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": []
   }
 ]
