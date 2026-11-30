@@ -3566,5 +3566,18 @@
       ]
     ],
     "captures": []
+  },
+  {
+    "dossier": "carte-plan-2026-12-01",
+    "date": "01/12/2026",
+    "titre": "Les pages carte : le modèle (carte, liste, pastille Plan)",
+    "note": "Sans barre de navigation ; des cartes en verre teinté qui défilent sur le côté ; « Les 10 stations » ouvre la liste ; la pastille Plan se réduit en défilant. Rien n'est changé dans l'application.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": []
   }
 ]
