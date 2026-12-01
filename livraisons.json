@@ -3754,5 +3754,27 @@
         "Un film ce soir"
       ]
     ]
+  },
+  {
+    "dossier": "widget-ce-soir-2026-12-01",
+    "date": "01/12/2026",
+    "titre": "Le 3e widget : ce soir, on mange quoi ?",
+    "note": "Le plat du moment à la place du carburant, téléphone et ordinateur ; rien n'est en ligne.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "telephone.png",
+        "Téléphone"
+      ],
+      [
+        "ordinateur.png",
+        "Ordinateur"
+      ]
+    ]
   }
 ]

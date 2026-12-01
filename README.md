@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Le 3e widget : ce soir, on mange quoi ? (01/12/2026)
+
+Le plat du moment à la place du carburant, téléphone et ordinateur ; rien n'est en ligne.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/widget-ce-soir-2026-12-01/index.html
+- PNG — Téléphone : https://castillet66.github.io/widget-ce-soir-2026-12-01/telephone.png
+- PNG — Ordinateur : https://castillet66.github.io/widget-ce-soir-2026-12-01/ordinateur.png
+
 ## Le 3e widget de l'accueil : « du moment » (01/12/2026)
 
 Proposition en images : jeu du jour, film ce soir, votre match ; à la place du carburant. Rien n'est en ligne.
