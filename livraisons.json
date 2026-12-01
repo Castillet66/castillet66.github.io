@@ -3776,5 +3776,27 @@
         "Ordinateur"
       ]
     ]
+  },
+  {
+    "dossier": "aujourdhui-2026-12-01",
+    "date": "01/12/2026",
+    "titre": "« Aujourd'hui », le 3e widget",
+    "note": "La tuile calendrier et sa fenêtre, nouveau visiteur et habitué, téléphone et ordinateur ; rien n'est en ligne.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "nouveau-telephone.png",
+        "Nouveau visiteur"
+      ],
+      [
+        "habitue-fenetre.png",
+        "Habitué, la fenêtre"
+      ]
+    ]
   }
 ]

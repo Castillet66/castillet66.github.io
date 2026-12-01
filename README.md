@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Aujourd'hui », le 3e widget (01/12/2026)
+
+La tuile calendrier et sa fenêtre, nouveau visiteur et habitué, téléphone et ordinateur ; rien n'est en ligne.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/aujourdhui-2026-12-01/index.html
+- PNG — Nouveau visiteur : https://castillet66.github.io/aujourdhui-2026-12-01/nouveau-telephone.png
+- PNG — Habitué, la fenêtre : https://castillet66.github.io/aujourdhui-2026-12-01/habitue-fenetre.png
+
 ## Le 3e widget : ce soir, on mange quoi ? (01/12/2026)
 
 Le plat du moment à la place du carburant, téléphone et ordinateur ; rien n'est en ligne.
