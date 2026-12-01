@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## La carte Sport : la piste (01/12/2026)
+
+Dégradé vif, six couloirs, une trace qui court ; rendue sur la vraie page, non publiée.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/sport-piste-2026-12-01/index.html
+
 ## Les pages carte : le modèle (carte, liste, pastille Plan) (01/12/2026)
 
 Sans barre de navigation ; des cartes en verre teinté qui défilent sur le côté ; « Les 10 stations » ouvre la liste ; la pastille Plan se réduit en défilant. Rien n'est changé dans l'application.
