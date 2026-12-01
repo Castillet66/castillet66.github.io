@@ -3666,5 +3666,27 @@
         "Les matchs du jour"
       ]
     ]
+  },
+  {
+    "dossier": "sport-vitrine-v4-2026-12-01",
+    "date": "01/12/2026",
+    "titre": "La carte Sport : lisible d'abord",
+    "note": "Nom entier, sinon nom court lisible, sigle seulement s'il est le nom qu'on dit ; nom sous l'écusson au téléphone ; non publiée.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "jour-390.png",
+        "Les matchs du jour"
+      ],
+      [
+        "epreuve-390.png",
+        "L'épreuve des noms longs"
+      ]
+    ]
   }
 ]

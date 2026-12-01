@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## La carte Sport : lisible d'abord (01/12/2026)
+
+Nom entier, sinon nom court lisible, sigle seulement s'il est le nom qu'on dit ; nom sous l'écusson au téléphone ; non publiée.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/sport-vitrine-v4-2026-12-01/index.html
+- PNG — Les matchs du jour : https://castillet66.github.io/sport-vitrine-v4-2026-12-01/jour-390.png
+- PNG — L'épreuve des noms longs : https://castillet66.github.io/sport-vitrine-v4-2026-12-01/epreuve-390.png
+
 ## La carte Sport : les noms comme à la télé (01/12/2026)
 
 Nom d'usage s'il tient, sinon le sigle des retransmissions ; éprouvé avec les noms les plus longs, de 320 à 1280 px ; non publiée.
