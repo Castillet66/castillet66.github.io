@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## La carte Sport : la vitrine, 2ᵉ version (01/12/2026)
+
+Écussons nus, plus grands, même poids à l'œil ; rendue sur la vraie page, non publiée.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/sport-vitrine-v2-2026-12-01/index.html
+- PNG — Au téléphone : https://castillet66.github.io/sport-vitrine-v2-2026-12-01/sport-390.png
+- PNG — À la tablette : https://castillet66.github.io/sport-vitrine-v2-2026-12-01/sport-820.png
+- PNG — À l'ordinateur : https://castillet66.github.io/sport-vitrine-v2-2026-12-01/sport-1280.png
+
 ## La carte Sport : la vitrine (01/12/2026)
 
 Le dégradé vert et trois vrais matchs du jour, à la manière d'Apple Sports ; rendue sur la vraie page, non publiée.

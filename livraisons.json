@@ -3618,5 +3618,31 @@
         "À l'ordinateur"
       ]
     ]
+  },
+  {
+    "dossier": "sport-vitrine-v2-2026-12-01",
+    "date": "01/12/2026",
+    "titre": "La carte Sport : la vitrine, 2ᵉ version",
+    "note": "Écussons nus, plus grands, même poids à l'œil ; rendue sur la vraie page, non publiée.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "sport-390.png",
+        "Au téléphone"
+      ],
+      [
+        "sport-820.png",
+        "À la tablette"
+      ],
+      [
+        "sport-1280.png",
+        "À l'ordinateur"
+      ]
+    ]
   }
 ]
