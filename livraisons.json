@@ -3710,5 +3710,27 @@
         "À la une"
       ]
     ]
+  },
+  {
+    "dossier": "sport-a-la-une-v2-2026-12-01",
+    "date": "01/12/2026",
+    "titre": "La carte Sport à la une",
+    "note": "Un match en grand, deux autres à la manière d'Apple Sports ; publiée le 01/12 au soir.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "telephone.png",
+        "iPhone"
+      ],
+      [
+        "tablette.png",
+        "Tablette"
+      ]
+    ]
   }
 ]

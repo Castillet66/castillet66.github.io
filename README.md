@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## La carte Sport à la une (01/12/2026)
+
+Un match en grand, deux autres à la manière d'Apple Sports ; publiée le 01/12 au soir.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/sport-a-la-une-v2-2026-12-01/index.html
+- PNG — iPhone : https://castillet66.github.io/sport-a-la-une-v2-2026-12-01/telephone.png
+- PNG — Tablette : https://castillet66.github.io/sport-a-la-une-v2-2026-12-01/tablette.png
+
 ## La carte Sport : aujourd'hui et « à la une » (01/12/2026)
 
 Comparaison : la carte en ligne, et la proposition avec un match en grand ; rien n'est publié.
