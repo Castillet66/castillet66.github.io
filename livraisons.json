@@ -3688,5 +3688,27 @@
         "L'épreuve des noms longs"
       ]
     ]
+  },
+  {
+    "dossier": "sport-a-la-une-2026-12-01",
+    "date": "01/12/2026",
+    "titre": "La carte Sport : aujourd'hui et « à la une »",
+    "note": "Comparaison : la carte en ligne, et la proposition avec un match en grand ; rien n'est publié.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "aujourd-hui.png",
+        "Aujourd'hui"
+      ],
+      [
+        "a-la-une.png",
+        "À la une"
+      ]
+    ]
   }
 ]
