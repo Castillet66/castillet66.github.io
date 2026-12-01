@@ -3644,5 +3644,27 @@
         "À l'ordinateur"
       ]
     ]
+  },
+  {
+    "dossier": "sport-vitrine-v3-2026-12-01",
+    "date": "01/12/2026",
+    "titre": "La carte Sport : les noms comme à la télé",
+    "note": "Nom d'usage s'il tient, sinon le sigle des retransmissions ; éprouvé avec les noms les plus longs, de 320 à 1280 px ; non publiée.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "epreuve-390.png",
+        "L'épreuve des noms longs"
+      ],
+      [
+        "jour-390.png",
+        "Les matchs du jour"
+      ]
+    ]
   }
 ]
