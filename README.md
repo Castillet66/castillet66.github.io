@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Aujourd'hui » : le tableau de bord de la journée (02/12/2026)
+
+La tuile en petit agenda, la fenêtre en vrai calendrier, toutes les rubriques ; rien n'est en ligne.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/aujourdhui-v3-2026-12-02/index.html
+- PNG — La tuile : https://castillet66.github.io/aujourdhui-v3-2026-12-02/telephone.png
+- PNG — La fenêtre : https://castillet66.github.io/aujourdhui-v3-2026-12-02/fenetre.png
+
 ## La carte « Sur la route » de l'accueil (02/12/2026)
 
 La porte de la page Sur la route : ses services en direct ; Perpignan, Lyon, sans ville ; rien n'est en ligne.
