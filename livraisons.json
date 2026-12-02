@@ -3952,5 +3952,23 @@
         "La fenêtre"
       ]
     ]
+  },
+  {
+    "dossier": "aujourdhui-brief-chatgpt-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "« Aujourd'hui » : demande de direction à ChatGPT",
+    "note": "Capture et brief de la tuile, pour ChatGPT.",
+    "pages": [
+      [
+        "index.html",
+        "Le brief"
+      ]
+    ],
+    "captures": [
+      [
+        "tuile-actuelle.png",
+        "La tuile actuelle"
+      ]
+    ]
   }
 ]

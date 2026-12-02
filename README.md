@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Aujourd'hui » : demande de direction à ChatGPT (02/12/2026)
+
+Capture et brief de la tuile, pour ChatGPT.
+
+- Le brief : https://castillet66.github.io/aujourdhui-brief-chatgpt-2026-12-02/index.html
+- PNG — La tuile actuelle : https://castillet66.github.io/aujourdhui-brief-chatgpt-2026-12-02/tuile-actuelle.png
+
 ## « Aujourd'hui » v6 : votre journée, à vous (02/12/2026)
 
 Tuile immersive, semaine en pastilles, « Pour vous », ajouter à votre journée ; aperçu.
