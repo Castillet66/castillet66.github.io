@@ -3886,5 +3886,27 @@
         "La carte de l'accueil"
       ]
     ]
+  },
+  {
+    "dossier": "aujourdhui-v4-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "« Aujourd'hui » v4 : les bons moments de votre journée",
+    "note": "Tuile aérée, fenêtre sans croix, semaine en verre, grandes images ; rien n'est en ligne.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "telephone.png",
+        "La tuile"
+      ],
+      [
+        "fenetre.png",
+        "La fenêtre"
+      ]
+    ]
   }
 ]
