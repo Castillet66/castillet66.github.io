@@ -3930,5 +3930,27 @@
         "La fenêtre"
       ]
     ]
+  },
+  {
+    "dossier": "aujourdhui-v6-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "« Aujourd'hui » v6 : votre journée, à vous",
+    "note": "Tuile immersive, semaine en pastilles, « Pour vous », ajouter à votre journée ; aperçu.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "telephone.png",
+        "La tuile"
+      ],
+      [
+        "fenetre.png",
+        "La fenêtre"
+      ]
+    ]
   }
 ]
