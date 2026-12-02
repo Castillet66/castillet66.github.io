@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Sur la route » : une seule teinte (02/12/2026)
+
+La page et la carte de l'accueil en verre, la couleur seulement sur les icônes ; avant, après ; rien n'est en ligne.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/sur-la-route-v2-2026-12-02/index.html
+- PNG — La page, après : https://castillet66.github.io/sur-la-route-v2-2026-12-02/page-apres.png
+- PNG — La carte de l'accueil : https://castillet66.github.io/sur-la-route-v2-2026-12-02/carte-perpignan.png
+
 ## « Aujourd'hui » : le tableau de bord de la journée (02/12/2026)
 
 La tuile en petit agenda, la fenêtre en vrai calendrier, toutes les rubriques ; rien n'est en ligne.

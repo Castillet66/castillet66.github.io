@@ -3864,5 +3864,27 @@
         "La fenêtre"
       ]
     ]
+  },
+  {
+    "dossier": "sur-la-route-v2-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "« Sur la route » : une seule teinte",
+    "note": "La page et la carte de l'accueil en verre, la couleur seulement sur les icônes ; avant, après ; rien n'est en ligne.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "page-apres.png",
+        "La page, après"
+      ],
+      [
+        "carte-perpignan.png",
+        "La carte de l'accueil"
+      ]
+    ]
   }
 ]
