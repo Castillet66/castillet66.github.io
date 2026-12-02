@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## La carte « Sur la route » de l'accueil (02/12/2026)
+
+La porte de la page Sur la route : ses services en direct ; Perpignan, Lyon, sans ville ; rien n'est en ligne.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/sur-la-route-2026-12-02/index.html
+- PNG — Pyrénées-Orientales : https://castillet66.github.io/sur-la-route-2026-12-02/perpignan.png
+- PNG — Lyon : https://castillet66.github.io/sur-la-route-2026-12-02/lyon.png
+
 ## « Aujourd'hui » : deux situations réelles (02/12/2026)
 
 Mercredi 9 h à Elne sans compte ; vendredi soir, une pièce gardée et le PSG suivi ; rien n'est en ligne.

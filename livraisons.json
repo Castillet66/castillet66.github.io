@@ -3820,5 +3820,27 @@
         "Vendredi soir, la fenêtre"
       ]
     ]
+  },
+  {
+    "dossier": "sur-la-route-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "La carte « Sur la route » de l'accueil",
+    "note": "La porte de la page Sur la route : ses services en direct ; Perpignan, Lyon, sans ville ; rien n'est en ligne.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "perpignan.png",
+        "Pyrénées-Orientales"
+      ],
+      [
+        "lyon.png",
+        "Lyon"
+      ]
+    ]
   }
 ]
