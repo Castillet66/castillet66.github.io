@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Aujourd'hui » — la tuile satinée (02/12/2026)
+
+Direction ChatGPT, dans le vrai accueil ; non publié.
+
+- L'aperçu : https://castillet66.github.io/aujourdhui-satin-2026-12-02/index.html
+- PNG — Le jour : https://castillet66.github.io/aujourdhui-satin-2026-12-02/jour-430.png
+- PNG — Le soir : https://castillet66.github.io/aujourdhui-satin-2026-12-02/soir-430.png
+
 ## « Aujourd'hui » : demande de direction à ChatGPT (02/12/2026)
 
 Capture et brief de la tuile, pour ChatGPT.

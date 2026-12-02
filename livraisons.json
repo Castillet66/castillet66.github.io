@@ -3970,5 +3970,27 @@
         "La tuile actuelle"
       ]
     ]
+  },
+  {
+    "dossier": "aujourdhui-satin-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "« Aujourd'hui » — la tuile satinée",
+    "note": "Direction ChatGPT, dans le vrai accueil ; non publié.",
+    "pages": [
+      [
+        "index.html",
+        "L'aperçu"
+      ]
+    ],
+    "captures": [
+      [
+        "jour-430.png",
+        "Le jour"
+      ],
+      [
+        "soir-430.png",
+        "Le soir"
+      ]
+    ]
   }
 ]
