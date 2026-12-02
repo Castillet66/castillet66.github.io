@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Aujourd'hui » : deux situations réelles (02/12/2026)
+
+Mercredi 9 h à Elne sans compte ; vendredi soir, une pièce gardée et le PSG suivi ; rien n'est en ligne.
+
+- La page, à lire sur iPhone : https://castillet66.github.io/aujourdhui-v2-2026-12-02/index.html
+- PNG — Mercredi 9 h, la tuile : https://castillet66.github.io/aujourdhui-v2-2026-12-02/mercredi-telephone.png
+- PNG — Vendredi soir, la fenêtre : https://castillet66.github.io/aujourdhui-v2-2026-12-02/vendredi-fenetre.png
+
 ## « Aujourd'hui », le 3e widget (01/12/2026)
 
 La tuile calendrier et sa fenêtre, nouveau visiteur et habitué, téléphone et ordinateur ; rien n'est en ligne.
