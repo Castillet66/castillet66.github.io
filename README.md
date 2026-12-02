@@ -12,6 +12,19 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Votre journée » — l’assistant de la journée (02/12/2026)
+
+Dans le vrai Werup, rien n’est publié.
+
+- La feuille, matin et soir : https://castillet66.github.io/aujourdhui-journee-2026-12-02/index.html
+- PNG — Le matin : https://castillet66.github.io/aujourdhui-journee-2026-12-02/matin.png
+- PNG — Le matin, la suite : https://castillet66.github.io/aujourdhui-journee-2026-12-02/matin-suite.png
+- PNG — Le trajet (durée d’essai) : https://castillet66.github.io/aujourdhui-journee-2026-12-02/trajet.png
+- PNG — Le soir : https://castillet66.github.io/aujourdhui-journee-2026-12-02/soir.png
+- PNG — Le soir, la suite : https://castillet66.github.io/aujourdhui-journee-2026-12-02/soir-suite.png
+- PNG — Après 21 h : https://castillet66.github.io/aujourdhui-journee-2026-12-02/veille.png
+- PNG — « Modifier » : https://castillet66.github.io/aujourdhui-journee-2026-12-02/modifier.png
+
 ## « Bonne cause » — la nouvelle page d’Agir (proposition) (02/12/2026)
 
 Maquette dans la vraie page Sortir, contenu réel ; non publié.

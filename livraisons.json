@@ -4010,5 +4010,47 @@
         "Le haut de la page"
       ]
     ]
+  },
+  {
+    "dossier": "aujourdhui-journee-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "« Votre journée » — l’assistant de la journée",
+    "note": "Dans le vrai Werup, rien n’est publié.",
+    "pages": [
+      [
+        "index.html",
+        "La feuille, matin et soir"
+      ]
+    ],
+    "captures": [
+      [
+        "matin.png",
+        "Le matin"
+      ],
+      [
+        "matin-suite.png",
+        "Le matin, la suite"
+      ],
+      [
+        "trajet.png",
+        "Le trajet (durée d’essai)"
+      ],
+      [
+        "soir.png",
+        "Le soir"
+      ],
+      [
+        "soir-suite.png",
+        "Le soir, la suite"
+      ],
+      [
+        "veille.png",
+        "Après 21 h"
+      ],
+      [
+        "modifier.png",
+        "« Modifier »"
+      ]
+    ]
   }
 ]
