@@ -3992,5 +3992,23 @@
         "Le soir"
       ]
     ]
+  },
+  {
+    "dossier": "bonne-cause-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "« Bonne cause » — la nouvelle page d’Agir (proposition)",
+    "note": "Maquette dans la vraie page Sortir, contenu réel ; non publié.",
+    "pages": [
+      [
+        "index.html",
+        "La proposition"
+      ]
+    ],
+    "captures": [
+      [
+        "apercu.png",
+        "Le haut de la page"
+      ]
+    ]
   }
 ]

@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Bonne cause » — la nouvelle page d’Agir (proposition) (02/12/2026)
+
+Maquette dans la vraie page Sortir, contenu réel ; non publié.
+
+- La proposition : https://castillet66.github.io/bonne-cause-2026-12-02/index.html
+- PNG — Le haut de la page : https://castillet66.github.io/bonne-cause-2026-12-02/apercu.png
+
 ## « Aujourd'hui » — la tuile satinée (02/12/2026)
 
 Direction ChatGPT, dans le vrai accueil ; non publié.
