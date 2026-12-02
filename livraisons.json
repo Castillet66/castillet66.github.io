@@ -3908,5 +3908,27 @@
         "La fenêtre"
       ]
     ]
+  },
+  {
+    "dossier": "aujourdhui-v5-2026-12-02",
+    "date": "02/12/2026",
+    "titre": "« Aujourd'hui » v5 : la pastille du jour",
+    "note": "La pastille de calendrier sur la tuile et pour les prochains jours ; rien n'est en ligne.",
+    "pages": [
+      [
+        "index.html",
+        "La page, à lire sur iPhone"
+      ]
+    ],
+    "captures": [
+      [
+        "telephone.png",
+        "La tuile"
+      ],
+      [
+        "fenetre.png",
+        "La fenêtre"
+      ]
+    ]
   }
 ]
