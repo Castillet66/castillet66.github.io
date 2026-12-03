@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les icônes de l'en-tête, sans leur nom dessous (03/12/2026)
+
+Comme le Dock de l'iPhone : l'icône seule, à la hauteur des capsules d'aujourd'hui. Rien n'est publié dans Werup.
+
+- Aujourd'hui, puis la proposition : https://castillet66.github.io/icones-sans-nom-2026-12-03/index.html
+- PNG — Aujourd'hui : https://castillet66.github.io/icones-sans-nom-2026-12-03/avant.png
+- PNG — Proposition : https://castillet66.github.io/icones-sans-nom-2026-12-03/apres.png
+
 ## Les icônes de l'en-tête — 4 essais (03/12/2026)
 
 Générées avec Nano Banana Pro (Google), une fiche de style commune ; posées sur le vrai en-tête. Rien n'est publié dans Werup.

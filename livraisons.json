@@ -4143,5 +4143,27 @@
         "En grand"
       ]
     ]
+  },
+  {
+    "dossier": "icones-sans-nom-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "Les icônes de l'en-tête, sans leur nom dessous",
+    "note": "Comme le Dock de l'iPhone : l'icône seule, à la hauteur des capsules d'aujourd'hui. Rien n'est publié dans Werup.",
+    "pages": [
+      [
+        "index.html",
+        "Aujourd'hui, puis la proposition"
+      ]
+    ],
+    "captures": [
+      [
+        "avant.png",
+        "Aujourd'hui"
+      ],
+      [
+        "apres.png",
+        "Proposition"
+      ]
+    ]
   }
 ]
