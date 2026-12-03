@@ -4069,5 +4069,31 @@
         "Après — la proposition"
       ]
     ]
+  },
+  {
+    "dossier": "entete-textures-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "L'en-tête de l'accueil — trois textures pour les capsules",
+    "note": "Sur la vraie page, rien n'est publié dans Werup. Même forme (symbole au-dessus du nom), même lumière (la teinte vive de la photo) : seule la matière change.",
+    "pages": [
+      [
+        "index.html",
+        "Les trois textures, l'une sous l'autre"
+      ]
+    ],
+    "captures": [
+      [
+        "fume.png",
+        "1 — Verre fumé (ChatGPT)"
+      ],
+      [
+        "epais.png",
+        "2 — Verre épais, à la Apple"
+      ],
+      [
+        "teinte.png",
+        "3 — Verre teinté, grain fin"
+      ]
+    ]
   }
 ]

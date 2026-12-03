@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## L'en-tête de l'accueil — trois textures pour les capsules (03/12/2026)
+
+Sur la vraie page, rien n'est publié dans Werup. Même forme (symbole au-dessus du nom), même lumière (la teinte vive de la photo) : seule la matière change.
+
+- Les trois textures, l'une sous l'autre : https://castillet66.github.io/entete-textures-2026-12-03/index.html
+- PNG — 1 — Verre fumé (ChatGPT) : https://castillet66.github.io/entete-textures-2026-12-03/fume.png
+- PNG — 2 — Verre épais, à la Apple : https://castillet66.github.io/entete-textures-2026-12-03/epais.png
+- PNG — 3 — Verre teinté, grain fin : https://castillet66.github.io/entete-textures-2026-12-03/teinte.png
+
 ## L'en-tête de l'accueil — avant / après (proposition) (03/12/2026)
 
 Sur la vraie page, rien n'est publié dans Werup. Après : la couleur vive de la photo au lieu du brun rosé, des capsules en verre avec une icône à la couleur de leur rubrique.
