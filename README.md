@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les icônes — la méthode hybride (essai) (03/12/2026)
+
+Dessin de verre généré ; fond, taille et ombre construits, identiques pour toute la série. Rien n'est publié dans Werup.
+
+- Trois icônes, en grand et à la taille réelle : https://castillet66.github.io/icones-hybride-2026-12-03/index.html
+- PNG — Streaming, Sport, Cinéma : https://castillet66.github.io/icones-hybride-2026-12-03/trio.png
+
 ## L'en-tête de l'accueil, fini (proposition) (03/12/2026)
 
 Toutes vos rubriques dans votre ordre, la Position fixe à gauche, « Organiser » fixe au bout. Rien n'est publié dans Werup.
