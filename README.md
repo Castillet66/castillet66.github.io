@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les icônes — Cinéma retouché, deux Carburant, la Position (03/12/2026)
+
+Toujours ton sur ton, sans blanc. Rien n'est publié dans Werup.
+
+- Sur l'en-tête (jauge, puis goutte), puis en grand : https://castillet66.github.io/icones-serie2-2026-12-03/index.html
+- PNG — Carburant en jauge : https://castillet66.github.io/icones-serie2-2026-12-03/en-tete-jauge.png
+- PNG — Carburant en goutte : https://castillet66.github.io/icones-serie2-2026-12-03/en-tete-goutte.png
+- PNG — En grand : https://castillet66.github.io/icones-serie2-2026-12-03/en-grand.png
+
 ## Les icônes de l'en-tête, ton sur ton (03/12/2026)
 
 Le principe du Streaming étendu : un verre translucide teinté de la couleur de son fond, jamais blanc ; des fonds plus profonds et plus calmes. Rien n'est publié dans Werup.
