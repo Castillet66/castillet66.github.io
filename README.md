@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## L'ouverture de l'app Werup (04/12/2026)
+
+Pas encore dans l'app de l'App Store.
+
+- L'ouverture en rideau, en vidéo : https://castillet66.github.io/ouverture-rideau-2026-12-04/index.html
+- PNG — Image par image : https://castillet66.github.io/ouverture-rideau-2026-12-04/etapes.png
+
 ## Les raccourcis de l'accueil — la série complète (03/12/2026)
 
 Rien n'est publié dans Werup.
