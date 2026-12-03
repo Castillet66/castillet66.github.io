@@ -4095,5 +4095,31 @@
         "3 — Verre teinté, grain fin"
       ]
     ]
+  },
+  {
+    "dossier": "entete-icones-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "L'en-tête de l'accueil — trois façons de dessiner les rubriques",
+    "note": "Le verre épais (texture 2) pour toutes ; les symboles d'une vraie famille dessinée comme ceux d'Apple (Phosphor, libre de droits). Rien n'est publié dans Werup.",
+    "pages": [
+      [
+        "index.html",
+        "Les trois propositions, l'une sous l'autre"
+      ]
+    ],
+    "captures": [
+      [
+        "plein.png",
+        "A — Symboles pleins, éclairés"
+      ],
+      [
+        "tuile.png",
+        "B — Tuiles d'application, à la Apple"
+      ],
+      [
+        "duo.png",
+        "C — Symboles deux tons"
+      ]
+    ]
   }
 ]

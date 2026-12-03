@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## L'en-tête de l'accueil — trois façons de dessiner les rubriques (03/12/2026)
+
+Le verre épais (texture 2) pour toutes ; les symboles d'une vraie famille dessinée comme ceux d'Apple (Phosphor, libre de droits). Rien n'est publié dans Werup.
+
+- Les trois propositions, l'une sous l'autre : https://castillet66.github.io/entete-icones-2026-12-03/index.html
+- PNG — A — Symboles pleins, éclairés : https://castillet66.github.io/entete-icones-2026-12-03/plein.png
+- PNG — B — Tuiles d'application, à la Apple : https://castillet66.github.io/entete-icones-2026-12-03/tuile.png
+- PNG — C — Symboles deux tons : https://castillet66.github.io/entete-icones-2026-12-03/duo.png
+
 ## L'en-tête de l'accueil — trois textures pour les capsules (03/12/2026)
 
 Sur la vraie page, rien n'est publié dans Werup. Même forme (symbole au-dessus du nom), même lumière (la teinte vive de la photo) : seule la matière change.
