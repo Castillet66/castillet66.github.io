@@ -12,6 +12,17 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## L'accueil entier avec les icônes (essai) (03/12/2026)
+
+Sept icônes en verre à la même profondeur ; la lumière du haut tirée de la photo du Flash, jamais le bordeaux. Rien n'est publié dans Werup.
+
+- L'accueil, en défilant, et trois photos : https://castillet66.github.io/accueil-icones-2026-12-03/index.html
+- PNG — Le haut de l'accueil, aujourd'hui : https://castillet66.github.io/accueil-icones-2026-12-03/ecran-1.png
+- PNG — En faisant défiler : https://castillet66.github.io/accueil-icones-2026-12-03/defile-2.png
+- PNG — Plus bas : https://castillet66.github.io/accueil-icones-2026-12-03/defile-3.png
+- PNG — Un autre jour, photo chaude : https://castillet66.github.io/accueil-icones-2026-12-03/ecran-2.png
+- PNG — Un autre jour, image terne : https://castillet66.github.io/accueil-icones-2026-12-03/ecran-3.png
+
 ## Les icônes de l'en-tête, en verre (Liquid Glass) (03/12/2026)
 
 Un symbole dessiné en verre, un fond propre à chaque icône, en alternance clair, sombre, couleur. Sans nom. Rien n'est publié dans Werup.

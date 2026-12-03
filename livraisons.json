@@ -4217,5 +4217,39 @@
         "Pour comparer : la version sombre"
       ]
     ]
+  },
+  {
+    "dossier": "accueil-icones-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "L'accueil entier avec les icônes (essai)",
+    "note": "Sept icônes en verre à la même profondeur ; la lumière du haut tirée de la photo du Flash, jamais le bordeaux. Rien n'est publié dans Werup.",
+    "pages": [
+      [
+        "index.html",
+        "L'accueil, en défilant, et trois photos"
+      ]
+    ],
+    "captures": [
+      [
+        "ecran-1.png",
+        "Le haut de l'accueil, aujourd'hui"
+      ],
+      [
+        "defile-2.png",
+        "En faisant défiler"
+      ],
+      [
+        "defile-3.png",
+        "Plus bas"
+      ],
+      [
+        "ecran-2.png",
+        "Un autre jour, photo chaude"
+      ],
+      [
+        "ecran-3.png",
+        "Un autre jour, image terne"
+      ]
+    ]
   }
 ]
