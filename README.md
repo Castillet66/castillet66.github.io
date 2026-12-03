@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les icônes — la série (Position, Cinéma, Sport, Carburant, Streaming) (03/12/2026)
+
+La Position fixe, au plus haut niveau ; le Carburant, le pistolet et sa goutte. Rien n'est publié dans Werup.
+
+- Sur l'en-tête, puis en grand : https://castillet66.github.io/icones-serie3-2026-12-03/index.html
+- PNG — Sur l'en-tête : https://castillet66.github.io/icones-serie3-2026-12-03/en-tete.png
+- PNG — En grand : https://castillet66.github.io/icones-serie3-2026-12-03/en-grand.png
+
 ## Les icônes — Cinéma retouché, deux Carburant, la Position (03/12/2026)
 
 Toujours ton sur ton, sans blanc. Rien n'est publié dans Werup.
