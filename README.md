@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les icônes de l'en-tête, ton sur ton (03/12/2026)
+
+Le principe du Streaming étendu : un verre translucide teinté de la couleur de son fond, jamais blanc ; des fonds plus profonds et plus calmes. Rien n'est publié dans Werup.
+
+- Sur l'en-tête, puis en grand : https://castillet66.github.io/icones-ton-2026-12-03/index.html
+- PNG — Sur l'en-tête : https://castillet66.github.io/icones-ton-2026-12-03/en-tete.png
+- PNG — En grand : https://castillet66.github.io/icones-ton-2026-12-03/en-grand.png
+
 ## L'accueil entier avec les icônes (essai) (03/12/2026)
 
 Sept icônes en verre à la même profondeur ; la lumière du haut tirée de la photo du Flash, jamais le bordeaux. Rien n'est publié dans Werup.
