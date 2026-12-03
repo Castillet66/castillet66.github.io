@@ -4121,5 +4121,27 @@
         "C — Symboles deux tons"
       ]
     ]
+  },
+  {
+    "dossier": "icones-essai-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "Les icônes de l'en-tête — 4 essais",
+    "note": "Générées avec Nano Banana Pro (Google), une fiche de style commune ; posées sur le vrai en-tête. Rien n'est publié dans Werup.",
+    "pages": [
+      [
+        "index.html",
+        "Sur l'en-tête, puis en grand"
+      ]
+    ],
+    "captures": [
+      [
+        "en-tete.png",
+        "Sur l'en-tête"
+      ],
+      [
+        "en-grand.png",
+        "En grand"
+      ]
+    ]
   }
 ]

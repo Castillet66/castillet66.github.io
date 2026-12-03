@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les icônes de l'en-tête — 4 essais (03/12/2026)
+
+Générées avec Nano Banana Pro (Google), une fiche de style commune ; posées sur le vrai en-tête. Rien n'est publié dans Werup.
+
+- Sur l'en-tête, puis en grand : https://castillet66.github.io/icones-essai-2026-12-03/index.html
+- PNG — Sur l'en-tête : https://castillet66.github.io/icones-essai-2026-12-03/en-tete.png
+- PNG — En grand : https://castillet66.github.io/icones-essai-2026-12-03/en-grand.png
+
 ## L'en-tête de l'accueil — trois façons de dessiner les rubriques (03/12/2026)
 
 Le verre épais (texture 2) pour toutes ; les symboles d'une vraie famille dessinée comme ceux d'Apple (Phosphor, libre de droits). Rien n'est publié dans Werup.
