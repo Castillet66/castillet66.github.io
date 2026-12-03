@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## L'en-tête de l'accueil, fini (proposition) (03/12/2026)
+
+Toutes vos rubriques dans votre ordre, la Position fixe à gauche, « Organiser » fixe au bout. Rien n'est publié dans Werup.
+
+- Le début, le bout de la rangée, la série : https://castillet66.github.io/entete-fini-2026-12-03/index.html
+- PNG — Le début de la rangée : https://castillet66.github.io/entete-fini-2026-12-03/debut.png
+- PNG — Au bout de la rangée : https://castillet66.github.io/entete-fini-2026-12-03/fin.png
+- PNG — La série : https://castillet66.github.io/entete-fini-2026-12-03/serie.png
+
 ## Les icônes — la série (Position, Cinéma, Sport, Carburant, Streaming) (03/12/2026)
 
 La Position fixe, au plus haut niveau ; le Carburant, le pistolet et sa goutte. Rien n'est publié dans Werup.

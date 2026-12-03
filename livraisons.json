@@ -4321,5 +4321,31 @@
         "En grand"
       ]
     ]
+  },
+  {
+    "dossier": "entete-fini-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "L'en-tête de l'accueil, fini (proposition)",
+    "note": "Toutes vos rubriques dans votre ordre, la Position fixe à gauche, « Organiser » fixe au bout. Rien n'est publié dans Werup.",
+    "pages": [
+      [
+        "index.html",
+        "Le début, le bout de la rangée, la série"
+      ]
+    ],
+    "captures": [
+      [
+        "debut.png",
+        "Le début de la rangée"
+      ],
+      [
+        "fin.png",
+        "Au bout de la rangée"
+      ],
+      [
+        "serie.png",
+        "La série"
+      ]
+    ]
   }
 ]
