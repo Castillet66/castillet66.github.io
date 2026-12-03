@@ -18,7 +18,7 @@ Rien n'est publié dans Werup.
 
 - L'accueil, la fenêtre « Mes raccourcis », la série : https://castillet66.github.io/entete-serie-finale-2026-12-03/index.html
 - PNG — L'accueil d'un nouvel utilisateur : https://castillet66.github.io/entete-serie-finale-2026-12-03/accueil-depart.png
-- PNG — La fenêtre « Mes raccourcis » : https://castillet66.github.io/entete-serie-finale-2026-12-03/organiser.png
+- PNG — La fenêtre « Mes raccourcis » : https://castillet66.github.io/entete-serie-finale-2026-12-03/fenetre-raccourcis.png
 - PNG — La série : https://castillet66.github.io/entete-serie-finale-2026-12-03/serie.png
 
 ## Les icônes — la méthode hybride (essai) (03/12/2026)
