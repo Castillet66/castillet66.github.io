@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les icônes de l'en-tête, en mode sombre (03/12/2026)
+
+Un seul fond pour toutes, la couleur seulement sur l'objet ; sans nom ; comparé aux fonds de couleur. Rien n'est publié dans Werup.
+
+- Mode sombre, en grand, et la comparaison : https://castillet66.github.io/icones-sombres-2026-12-03/index.html
+- PNG — Mode sombre, sur l'en-tête : https://castillet66.github.io/icones-sombres-2026-12-03/en-tete.png
+- PNG — En grand : https://castillet66.github.io/icones-sombres-2026-12-03/en-grand.png
+- PNG — Pour comparer : les fonds de couleur : https://castillet66.github.io/icones-sombres-2026-12-03/couleur.png
+
 ## Les icônes de l'en-tête, sans leur nom dessous (03/12/2026)
 
 Comme le Dock de l'iPhone : l'icône seule, à la hauteur des capsules d'aujourd'hui. Rien n'est publié dans Werup.

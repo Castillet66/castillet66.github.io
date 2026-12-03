@@ -4165,5 +4165,31 @@
         "Proposition"
       ]
     ]
+  },
+  {
+    "dossier": "icones-sombres-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "Les icônes de l'en-tête, en mode sombre",
+    "note": "Un seul fond pour toutes, la couleur seulement sur l'objet ; sans nom ; comparé aux fonds de couleur. Rien n'est publié dans Werup.",
+    "pages": [
+      [
+        "index.html",
+        "Mode sombre, en grand, et la comparaison"
+      ]
+    ],
+    "captures": [
+      [
+        "en-tete.png",
+        "Mode sombre, sur l'en-tête"
+      ],
+      [
+        "en-grand.png",
+        "En grand"
+      ],
+      [
+        "couleur.png",
+        "Pour comparer : les fonds de couleur"
+      ]
+    ]
   }
 ]
