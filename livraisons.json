@@ -4365,5 +4365,31 @@
         "Streaming, Sport, Cinéma"
       ]
     ]
+  },
+  {
+    "dossier": "entete-serie-finale-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "L'en-tête — la série finale (capture App Store)",
+    "note": "Rien n'est publié dans Werup.",
+    "pages": [
+      [
+        "index.html",
+        "La capture App Store, le bout de la rangée, la série"
+      ]
+    ],
+    "captures": [
+      [
+        "app-store-1.png",
+        "Capture App Store"
+      ],
+      [
+        "app-store-2.png",
+        "Au bout de la rangée"
+      ],
+      [
+        "serie.png",
+        "La série"
+      ]
+    ]
   }
 ]

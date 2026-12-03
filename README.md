@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## L'en-tête — la série finale (capture App Store) (03/12/2026)
+
+Rien n'est publié dans Werup.
+
+- La capture App Store, le bout de la rangée, la série : https://castillet66.github.io/entete-serie-finale-2026-12-03/index.html
+- PNG — Capture App Store : https://castillet66.github.io/entete-serie-finale-2026-12-03/app-store-1.png
+- PNG — Au bout de la rangée : https://castillet66.github.io/entete-serie-finale-2026-12-03/app-store-2.png
+- PNG — La série : https://castillet66.github.io/entete-serie-finale-2026-12-03/serie.png
+
 ## Les icônes — la méthode hybride (essai) (03/12/2026)
 
 Dessin de verre généré ; fond, taille et ombre construits, identiques pour toute la série. Rien n'est publié dans Werup.
