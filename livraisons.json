@@ -4191,5 +4191,31 @@
         "Pour comparer : les fonds de couleur"
       ]
     ]
+  },
+  {
+    "dossier": "icones-verre-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "Les icônes de l'en-tête, en verre (Liquid Glass)",
+    "note": "Un symbole dessiné en verre, un fond propre à chaque icône, en alternance clair, sombre, couleur. Sans nom. Rien n'est publié dans Werup.",
+    "pages": [
+      [
+        "index.html",
+        "Sur l'en-tête, en grand, et la comparaison"
+      ]
+    ],
+    "captures": [
+      [
+        "en-tete.png",
+        "Sur l'en-tête"
+      ],
+      [
+        "en-grand.png",
+        "Les six, en grand"
+      ],
+      [
+        "sombre.png",
+        "Pour comparer : la version sombre"
+      ]
+    ]
   }
 ]

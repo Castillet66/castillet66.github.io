@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les icônes de l'en-tête, en verre (Liquid Glass) (03/12/2026)
+
+Un symbole dessiné en verre, un fond propre à chaque icône, en alternance clair, sombre, couleur. Sans nom. Rien n'est publié dans Werup.
+
+- Sur l'en-tête, en grand, et la comparaison : https://castillet66.github.io/icones-verre-2026-12-03/index.html
+- PNG — Sur l'en-tête : https://castillet66.github.io/icones-verre-2026-12-03/en-tete.png
+- PNG — Les six, en grand : https://castillet66.github.io/icones-verre-2026-12-03/en-grand.png
+- PNG — Pour comparer : la version sombre : https://castillet66.github.io/icones-verre-2026-12-03/sombre.png
+
 ## Les icônes de l'en-tête, en mode sombre (03/12/2026)
 
 Un seul fond pour toutes, la couleur seulement sur l'objet ; sans nom ; comparé aux fonds de couleur. Rien n'est publié dans Werup.
