@@ -12,13 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
-## L'en-tête — la série finale (capture App Store) (03/12/2026)
+## Les raccourcis de l'accueil — la série complète (03/12/2026)
 
 Rien n'est publié dans Werup.
 
-- La capture App Store, le bout de la rangée, la série : https://castillet66.github.io/entete-serie-finale-2026-12-03/index.html
-- PNG — Capture App Store : https://castillet66.github.io/entete-serie-finale-2026-12-03/app-store-1.png
-- PNG — Au bout de la rangée : https://castillet66.github.io/entete-serie-finale-2026-12-03/app-store-2.png
+- L'accueil, la fenêtre « Mes raccourcis », la série : https://castillet66.github.io/entete-serie-finale-2026-12-03/index.html
+- PNG — L'accueil d'un nouvel utilisateur : https://castillet66.github.io/entete-serie-finale-2026-12-03/accueil-depart.png
+- PNG — La fenêtre « Mes raccourcis » : https://castillet66.github.io/entete-serie-finale-2026-12-03/organiser.png
 - PNG — La série : https://castillet66.github.io/entete-serie-finale-2026-12-03/serie.png
 
 ## Les icônes — la méthode hybride (essai) (03/12/2026)

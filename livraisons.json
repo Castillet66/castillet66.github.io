@@ -4369,22 +4369,22 @@
   {
     "dossier": "entete-serie-finale-2026-12-03",
     "date": "03/12/2026",
-    "titre": "L'en-tête — la série finale (capture App Store)",
+    "titre": "Les raccourcis de l'accueil — la série complète",
     "note": "Rien n'est publié dans Werup.",
     "pages": [
       [
         "index.html",
-        "La capture App Store, le bout de la rangée, la série"
+        "L'accueil, la fenêtre « Mes raccourcis », la série"
       ]
     ],
     "captures": [
       [
-        "app-store-1.png",
-        "Capture App Store"
+        "accueil-depart.png",
+        "L'accueil d'un nouvel utilisateur"
       ],
       [
-        "app-store-2.png",
-        "Au bout de la rangée"
+        "organiser.png",
+        "La fenêtre « Mes raccourcis »"
       ],
       [
         "serie.png",
