@@ -4052,5 +4052,22 @@
         "« Modifier »"
       ]
     ]
+  },
+  {
+    "dossier": "entete-accueil-2026-12-03",
+    "date": "03/12/2026",
+    "titre": "L'en-tête de l'accueil — avant / après (proposition)",
+    "note": "Sur la vraie page, rien n'est publié dans Werup. Après : la couleur vive de la photo au lieu du brun rosé, des capsules en verre avec une icône à la couleur de leur rubrique.",
+    "pages": [],
+    "captures": [
+      [
+        "avant.png",
+        "Avant — aujourd'hui"
+      ],
+      [
+        "apres.png",
+        "Après — la proposition"
+      ]
+    ]
   }
 ]

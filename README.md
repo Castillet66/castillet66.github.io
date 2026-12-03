@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## L'en-tête de l'accueil — avant / après (proposition) (03/12/2026)
+
+Sur la vraie page, rien n'est publié dans Werup. Après : la couleur vive de la photo au lieu du brun rosé, des capsules en verre avec une icône à la couleur de leur rubrique.
+
+- PNG — Avant — aujourd'hui : https://castillet66.github.io/entete-accueil-2026-12-03/avant.png
+- PNG — Après — la proposition : https://castillet66.github.io/entete-accueil-2026-12-03/apres.png
+
 ## « Votre journée » — l’assistant de la journée (02/12/2026)
 
 Dans le vrai Werup, rien n’est publié.
