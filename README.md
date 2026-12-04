@@ -12,10 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
-## L'accueil calmé : raccourcis, ordre, grandes cartes (04/12/2026)
+## L'accueil calmé et les raccourcis définitifs (04/12/2026)
 
-Tout est en production : 1 et 2 depuis 19 h 27, 3 et 4 depuis 19 h 54.
+Raccourcis définitifs (verre bleu nuit, pompe et borne sans socle) en publication le 04/12 au soir ; le reste en production depuis 19 h 27 et 19 h 54.
 
+- PNG — Les raccourcis définitifs, posés sur votre capture : https://castillet66.github.io/accueil-calme-2026-12-04/6-en-tete-definitif.jpg
+- PNG — La série définitive : un verre bleu nuit, des dessins pleins de même poids, la pompe et la borne sans socle : https://castillet66.github.io/accueil-calme-2026-12-04/5-raccourcis-definitifs.jpg
 - PNG — L'accueil à Elne, avant et après : raccourcis en verre sombre, aucune carte violette en tête de Sortir, le Cinéma en second : https://castillet66.github.io/accueil-calme-2026-12-04/1-accueil-avant-apres.jpg
 - PNG — Les raccourcis : les mêmes dessins, une seule matière : https://castillet66.github.io/accueil-calme-2026-12-04/2-raccourcis-avant-apres.jpg
 - PNG — Les grandes cartes, avant : l'Astrologie violette, le Sport citron, les Jeux, la Route terne : https://castillet66.github.io/accueil-calme-2026-12-04/3-grandes-cartes-avant.jpg
