@@ -14,8 +14,9 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 
 ## L'accueil calmé et les raccourcis définitifs (04/12/2026)
 
-« Sur la route » en publication le 04/12 au soir ; les raccourcis définitifs et le reste en production.
+Tout est en production (dernière publication à 23 h 33).
 
+- PNG — L'accueil en production à 23 h 36, à Elne, de haut en bas (quatre colonnes) : titres au-dessus pour le Sport et la Route, trois cartes-images : https://castillet66.github.io/accueil-calme-2026-12-04/00-accueil-final.jpg
 - PNG — « Sur la route » : à gauche aujourd'hui, à droite la grammaire d'Apple — le symbole blanc dans une tuile de couleur, les noms en blanc : https://castillet66.github.io/accueil-calme-2026-12-04/0-sur-la-route-avant-apres.jpg
 - PNG — Les raccourcis définitifs, posés sur votre capture : https://castillet66.github.io/accueil-calme-2026-12-04/6-en-tete-definitif.jpg
 - PNG — La série définitive : un verre bleu nuit, des dessins pleins de même poids, la pompe et la borne sans socle : https://castillet66.github.io/accueil-calme-2026-12-04/5-raccourcis-definitifs.jpg
