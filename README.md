@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## L'accueil calmé : raccourcis, ordre, grandes cartes (04/12/2026)
+
+1 et 2 sont en production depuis 19 h 27. 3 et 4 : le second temps, en vérification avant publication.
+
+- PNG — L'accueil à Elne, avant et après : raccourcis en verre sombre, aucune carte violette en tête de Sortir, le Cinéma en second : https://castillet66.github.io/accueil-calme-2026-12-04/1-accueil-avant-apres.jpg
+- PNG — Les raccourcis : les mêmes dessins, une seule matière : https://castillet66.github.io/accueil-calme-2026-12-04/2-raccourcis-avant-apres.jpg
+- PNG — Les grandes cartes, avant : l'Astrologie violette, le Sport citron, les Jeux, la Route terne : https://castillet66.github.io/accueil-calme-2026-12-04/3-grandes-cartes-avant.jpg
+- PNG — Après : une seule matière — le Sport vert pelouse, la Route bleue et vivante, l'Astrologie en ciel de nuit : https://castillet66.github.io/accueil-calme-2026-12-04/4-grandes-cartes-apres.jpg
+
 ## Les 2 images de l'App Store (04/12/2026)
 
 À valider avant la soumission.
