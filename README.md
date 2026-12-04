@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Les 2 images de l'App Store (04/12/2026)
+
+À valider avant la soumission.
+
+- L'accueil et les raccourcis : https://castillet66.github.io/app-store-2-images-2026-12-04/index.html
+- PNG — L'accueil : https://castillet66.github.io/app-store-2-images-2026-12-04/1-accueil.jpg
+
 ## L'ouverture de l'app Werup (04/12/2026)
 
 Pas encore dans l'app de l'App Store.

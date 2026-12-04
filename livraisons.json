@@ -4409,5 +4409,23 @@
     "Image par image"
    ]
   ]
+ },
+ {
+  "dossier": "app-store-2-images-2026-12-04",
+  "date": "04/12/2026",
+  "titre": "Les 2 images de l'App Store",
+  "note": "À valider avant la soumission.",
+  "pages": [
+   [
+    "index.html",
+    "L'accueil et les raccourcis"
+   ]
+  ],
+  "captures": [
+   [
+    "1-accueil.jpg",
+    "L'accueil"
+   ]
+  ]
  }
 ]
