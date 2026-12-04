@@ -14,8 +14,9 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 
 ## L'accueil calmé et les raccourcis définitifs (04/12/2026)
 
-Raccourcis définitifs (verre bleu nuit, pompe et borne sans socle) en publication le 04/12 au soir ; le reste en production depuis 19 h 27 et 19 h 54.
+« Sur la route » en publication le 04/12 au soir ; les raccourcis définitifs et le reste en production.
 
+- PNG — « Sur la route » : à gauche aujourd'hui, à droite la grammaire d'Apple — le symbole blanc dans une tuile de couleur, les noms en blanc : https://castillet66.github.io/accueil-calme-2026-12-04/0-sur-la-route-avant-apres.jpg
 - PNG — Les raccourcis définitifs, posés sur votre capture : https://castillet66.github.io/accueil-calme-2026-12-04/6-en-tete-definitif.jpg
 - PNG — La série définitive : un verre bleu nuit, des dessins pleins de même poids, la pompe et la borne sans socle : https://castillet66.github.io/accueil-calme-2026-12-04/5-raccourcis-definitifs.jpg
 - PNG — L'accueil à Elne, avant et après : raccourcis en verre sombre, aucune carte violette en tête de Sortir, le Cinéma en second : https://castillet66.github.io/accueil-calme-2026-12-04/1-accueil-avant-apres.jpg
