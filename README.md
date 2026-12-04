@@ -14,7 +14,7 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 
 ## L'accueil calmé : raccourcis, ordre, grandes cartes (04/12/2026)
 
-1 et 2 sont en production depuis 19 h 27. 3 et 4 : le second temps, en vérification avant publication.
+Tout est en production : 1 et 2 depuis 19 h 27, 3 et 4 depuis 19 h 54.
 
 - PNG — L'accueil à Elne, avant et après : raccourcis en verre sombre, aucune carte violette en tête de Sortir, le Cinéma en second : https://castillet66.github.io/accueil-calme-2026-12-04/1-accueil-avant-apres.jpg
 - PNG — Les raccourcis : les mêmes dessins, une seule matière : https://castillet66.github.io/accueil-calme-2026-12-04/2-raccourcis-avant-apres.jpg
