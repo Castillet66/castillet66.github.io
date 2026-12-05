@@ -12,6 +12,17 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## La tuile météo : la vraie Lune, le ciel rendu (05/12/2026)
+
+En production depuis 2 h 06 (05/12). La Lune n'est pas levée cette nuit (lever vers 4 h 40) : les images la montrent à l'heure où elle est là.
+
+- PNG — Sur werup.app à 2 h 10, l'heure du ciel imposée : la pleine lune, le dernier croissant, midi — à Lyon et à Saint-Laurent-de-la-Salanque, de 320 à 440 px : https://castillet66.github.io/tuile-meteo-2026-12-05/0-en-production.jpg
+- PNG — La nuit : la vraie Lune de la NASA, à sa phase, et son nom — le dernier croissant (la face sombre laisse voir le ciel), le premier quartier sous les nuages, la pleine lune : https://castillet66.github.io/tuile-meteo-2026-12-05/1-la-nuit-la-vraie-lune.jpg
+- PNG — Le jour : midi en bleu franc, les nuages, la Lune pâle quand elle est haute, le crépuscule, la pluie — et la barre de la journée : https://castillet66.github.io/tuile-meteo-2026-12-05/2-le-jour-et-le-crepuscule.jpg
+- PNG — Partout en France : « En direct » à Canet, la mer à Biarritz, les pneus hiver à Chamonix ; la nuit, la Lune prend la place : https://castillet66.github.io/tuile-meteo-2026-12-05/3-partout-en-france.jpg
+- PNG — Les noms longs, de 320 à 440 px : avec Saint-Laurent-de-la-Salanque et Chamonix-Mont-Blanc, la Lune descend à côté de la température : https://castillet66.github.io/tuile-meteo-2026-12-05/4-noms-longs-320-a-440.jpg
+- PNG — Avant, pour comparer : https://castillet66.github.io/tuile-meteo-2026-12-05/5-avant.jpg
+
 ## L'accueil calmé et les raccourcis définitifs (04/12/2026)
 
 Tout est en production (dernière publication à 23 h 33).
