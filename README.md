@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## « Où je suis » : la feuille du lieu (07/12/2026)
+
+En production depuis 20 h 14 (07/12), vérifié sur werup.app.
+
+- PNG — La feuille du lieu : la carte d'Apple dès l'ouverture, votre adresse, Partager et Marquer, « Partager où je suis » (au ski, en montagne, en randonnée, en mer…), vos Lieux à la façon de Plans : https://castillet66.github.io/ou-je-suis-2026-12-07/1-la-feuille.jpg
+- PNG — Ce que reçoit la personne : « En mer », la carte, les coordonnées que lisent les secours, et le 196 puis le 112 : https://castillet66.github.io/ou-je-suis-2026-12-07/2-en-mer.jpg
+- PNG — « Au ski » : l'altitude quand le téléphone la donne, et le 112 : https://castillet66.github.io/ou-je-suis-2026-12-07/3-au-ski.jpg
+- PNG — Plus bas : vos villes, et les positions envoyées et reçues (Récents), effaçables : https://castillet66.github.io/ou-je-suis-2026-12-07/4-recents.jpg
+
 ## La tuile météo : la vraie Lune, le ciel rendu (05/12/2026)
 
 En production depuis 2 h 06 (05/12). La Lune n'est pas levée cette nuit (lever vers 4 h 40) : les images la montrent à l'heure où elle est là.
