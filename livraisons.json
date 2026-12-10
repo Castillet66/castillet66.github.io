@@ -4526,5 +4526,18 @@
     "Plus bas : vos villes, et les positions envoyées et reçues (Récents), effaçables"
    ]
   ]
+ },
+ {
+  "dossier": "sport-app-2026-12-10",
+  "date": "10/12/2026",
+  "titre": "Le nouveau Sport : maquette avec les vraies données",
+  "note": "Maquette statique, rien n'est encore codé dans Werup. Dix écrans d'iPhone.",
+  "pages": [
+   [
+    "index.html",
+    "Les dix écrans du nouveau Sport"
+   ]
+  ],
+  "captures": []
  }
 ]
