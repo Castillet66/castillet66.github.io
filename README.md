@@ -12,11 +12,11 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
-## Le nouveau Sport : maquette avec les vraies données (10/12/2026)
+## Le nouveau Sport (10/12/2026)
 
-Maquette statique, rien n'est encore codé dans Werup. Dix écrans d'iPhone.
+Maquette avec les vraies données et les vraies photos du 10 décembre. Rien n'est encore codé dans Werup.
 
-- Les dix écrans du nouveau Sport : https://castillet66.github.io/sport-app-2026-12-10/index.html
+- Le nouveau Sport : https://castillet66.github.io/le-nouveau-sport/index.html
 
 ## « Où je suis » : la feuille du lieu (07/12/2026)
 
