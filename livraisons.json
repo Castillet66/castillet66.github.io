@@ -4539,5 +4539,18 @@
    ]
   ],
   "captures": []
+ },
+ {
+  "dossier": "sport-app-v2-2026-12-10",
+  "date": "10/12/2026",
+  "titre": "Le nouveau Sport, version 2",
+  "note": "Maquette statique avec les vraies données et les vraies photos du jour ; les fonds bougent lentement.",
+  "pages": [
+   [
+    "index.html",
+    "Les dix écrans du nouveau Sport, version 2"
+   ]
+  ],
+  "captures": []
  }
 ]
