@@ -4539,5 +4539,46 @@
    ]
   ],
   "captures": []
+ },
+ {
+  "dossier": "fiche-app-store-1-6-2026-12-12",
+  "date": "12/12/2026",
+  "titre": "Werup 1.6 : les nouvelles captures de l'App Store",
+  "note": "Prises dans la vraie app, sur la production, à Lyon. Seule retouche : la carte du Flash montre la carte Werup (validée le 04/12) au lieu d'une photo de presse.",
+  "pages": [],
+  "captures": [
+   [
+    "1-iphone-accueil.jpg",
+    "iPhone, 1 : l'accueil, avec les raccourcis en verre"
+   ],
+   [
+    "2-iphone-raccourcis.jpg",
+    "iPhone, 2 : les raccourcis en grand, rendus par l'app elle-même"
+   ],
+   [
+    "3-iphone-ecran-verrouille.jpg",
+    "iPhone, 3 : la recette sur l'écran verrouillé (nouveau dans la 1.6)"
+   ],
+   [
+    "4-ipad-accueil.jpg",
+    "iPad, 1 : l'accueil"
+   ],
+   [
+    "5-ipad-raccourcis.jpg",
+    "iPad, 2 : les raccourcis"
+   ],
+   [
+    "6-montre-maintenant.jpg",
+    "Apple Watch, 1 : la météo, maintenant"
+   ],
+   [
+    "7-montre-heures.jpg",
+    "Apple Watch, 2 : heure par heure"
+   ],
+   [
+    "8-montre-ciel.jpg",
+    "Apple Watch, 3 : le ciel, la Lune et le soleil"
+   ]
+  ]
  }
 ]

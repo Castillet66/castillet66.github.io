@@ -12,6 +12,19 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Werup 1.6 : les nouvelles captures de l'App Store (12/12/2026)
+
+Prises dans la vraie app, sur la production, à Lyon. Seule retouche : la carte du Flash montre la carte Werup (validée le 04/12) au lieu d'une photo de presse.
+
+- PNG — iPhone, 1 : l'accueil, avec les raccourcis en verre : https://castillet66.github.io/fiche-app-store-1-6-2026-12-12/1-iphone-accueil.jpg
+- PNG — iPhone, 2 : les raccourcis en grand, rendus par l'app elle-même : https://castillet66.github.io/fiche-app-store-1-6-2026-12-12/2-iphone-raccourcis.jpg
+- PNG — iPhone, 3 : la recette sur l'écran verrouillé (nouveau dans la 1.6) : https://castillet66.github.io/fiche-app-store-1-6-2026-12-12/3-iphone-ecran-verrouille.jpg
+- PNG — iPad, 1 : l'accueil : https://castillet66.github.io/fiche-app-store-1-6-2026-12-12/4-ipad-accueil.jpg
+- PNG — iPad, 2 : les raccourcis : https://castillet66.github.io/fiche-app-store-1-6-2026-12-12/5-ipad-raccourcis.jpg
+- PNG — Apple Watch, 1 : la météo, maintenant : https://castillet66.github.io/fiche-app-store-1-6-2026-12-12/6-montre-maintenant.jpg
+- PNG — Apple Watch, 2 : heure par heure : https://castillet66.github.io/fiche-app-store-1-6-2026-12-12/7-montre-heures.jpg
+- PNG — Apple Watch, 3 : le ciel, la Lune et le soleil : https://castillet66.github.io/fiche-app-store-1-6-2026-12-12/8-montre-ciel.jpg
+
 ## Le nouveau Sport (10/12/2026)
 
 Maquette avec les vraies données et les vraies photos du 10 décembre. Rien n'est encore codé dans Werup.
