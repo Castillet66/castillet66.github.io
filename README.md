@@ -12,6 +12,23 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : le carrousel complet, VERSION 10 — 12 images (aperçu, NON publié) (15/12/2026)
+
+Ajouts : Actualités (l'Europe de nuit vue par la NASA, domaine public), Cuisine, Bonne cause. Toutes les rubriques de Werup.
+
+- PNG — 1 — Tout votre quotidien : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-01.jpg
+- PNG — 2 — Actualités : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-02.jpg
+- PNG — 3 — Météo : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-03.jpg
+- PNG — 4 — Sur la route : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-04.jpg
+- PNG — 5 — Sorties : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-05.jpg
+- PNG — 6 — Cinéma : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-06.jpg
+- PNG — 7 — Sport : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-07.jpg
+- PNG — 8 — Soirées : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-08.jpg
+- PNG — 9 — Cuisine : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-09.jpg
+- PNG — 10 — Horoscope : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-10.jpg
+- PNG — 11 — Bonne cause : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-11.jpg
+- PNG — 12 — Et ce n'est que le début : https://castillet66.github.io/reseaux-carrousel-v10-2026-12-15/v10-12.jpg
+
 ## Réseaux sociaux : la couverture corrigée, VERSION 9 (aperçu, NON publié) (15/12/2026)
 
 Le stade cadré sur la pelouse ; à droite, un ciel bleu et ses nuages blancs à la place de la forêt dans la brume. Les 8 autres images ne changent pas.
