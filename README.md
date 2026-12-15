@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : le cinéma de mercredi 12 h, dans la police de Werup (aperçu) (15/12/2026)
+
+Même affiche, seule la police change pour être la même que le carrousel (General Sans).
+
+- PNG — Publication (Instagram et Facebook) : https://castillet66.github.io/reseaux-cinema-gs-2026-12-15/cinema-publication.jpg
+- PNG — Story : https://castillet66.github.io/reseaux-cinema-gs-2026-12-15/cinema-story.jpg
+
 ## Réseaux sociaux : la lettre Q, actuelle ou variante (aperçu) (15/12/2026)
 
 Même police (General Sans), seule la forme du Q change : la variante officielle de la police, la queue rentrée dans la lettre.
