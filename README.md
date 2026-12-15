@@ -12,6 +12,21 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : carrousel de lancement, version 6 (NON publié) (16/12/2026)
+
+Lettres à cheval sur ENFIN et NEWS, bords nets ; jeux avec des lettres en bois.
+
+- PNG — 1 — Ouverture : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-01.jpg
+- PNG — 2 — Werup News : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-02.jpg
+- PNG — 3 — Météo : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-03.jpg
+- PNG — 4 — Carburant : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-04.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-05.jpg
+- PNG — 6 — Sport : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-06.jpg
+- PNG — 7 — Sorties : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-07.jpg
+- PNG — 8 — Cuisine : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-08.jpg
+- PNG — 9 — Jeux : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-09.jpg
+- PNG — 10 — Gratuit : https://castillet66.github.io/reseaux-lancement-v6-2026-12-16/v6-10.jpg
+
 ## Réseaux sociaux : carrousel de lancement, version 5 (lettres à cheval, NON publié) (16/12/2026)
 
 Corrections de ChatGPT, profondeur nette, lettres devant et derrière le sujet.
