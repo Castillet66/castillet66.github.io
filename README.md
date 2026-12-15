@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la lettre Q, actuelle ou variante (aperçu) (15/12/2026)
+
+Même police (General Sans), seule la forme du Q change : la variante officielle de la police, la queue rentrée dans la lettre.
+
+- PNG — Couverture — Q actuel : https://castillet66.github.io/reseaux-q-2026-12-15/q-1-couverture.jpg
+- PNG — Couverture — Q variante : https://castillet66.github.io/reseaux-q-2026-12-15/q-1-couverture-q.jpg
+- PNG — Fin — Q actuel : https://castillet66.github.io/reseaux-q-2026-12-15/q-9-debut.jpg
+- PNG — Fin — Q variante : https://castillet66.github.io/reseaux-q-2026-12-15/q-9-debut-q.jpg
+
 ## Réseaux sociaux : le carrousel « Tout votre quotidien », VERSION 4 (aperçu, non publié) (15/12/2026)
 
 Version 4 : le logo de la dernière image recentré (même espace au-dessus et au-dessous, 60 px de marge sur les côtés). Noir pur vérifié au pixel près sur les neuf images.
