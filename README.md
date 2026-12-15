@@ -12,6 +12,22 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : « un univers par sujet », 10 images avec les vraies données du jour (NON publié) (16/12/2026)
+
+Chaque publication prend le monde de son sujet ; la seule touche orange est la signature Werup.
+
+- PNG — Les dix ensemble : https://castillet66.github.io/reseaux-univers-2026-12-16/planche.jpg
+- PNG — 1 — Couverture : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-01.jpg
+- PNG — 2 — Werup News : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-02.jpg
+- PNG — 3 — Météo : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-03.jpg
+- PNG — 4 — Carburant : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-04.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-05.jpg
+- PNG — 6 — Sortir : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-06.jpg
+- PNG — 7 — Sport : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-07.jpg
+- PNG — 8 — Le ciel : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-08.jpg
+- PNG — 9 — Jeu : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-09.jpg
+- PNG — 10 — Fin : https://castillet66.github.io/reseaux-univers-2026-12-16/univers-10.jpg
+
 ## Réseaux sociaux : carrousel de lancement, version 7 — six formats (NON publié) (16/12/2026)
 
 Direction de ChatGPT appliquée : six formats différents, une seule touche orange, W en haut à droite, logo complet en première et dernière image.
