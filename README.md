@@ -12,6 +12,16 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : direction « La une », 5 essais (NON publiés) (15/12/2026)
+
+Photo plein cadre, mot géant orange derrière le sujet, titre énorme.
+
+- PNG — Hiver : https://castillet66.github.io/reseaux-la-une-2026-12-15/une-1.jpg
+- PNG — Tennis : https://castillet66.github.io/reseaux-la-une-2026-12-15/une-2.jpg
+- PNG — Fatalis : https://castillet66.github.io/reseaux-la-une-2026-12-15/une-3.jpg
+- PNG — Météo : https://castillet66.github.io/reseaux-la-une-2026-12-15/une-4.jpg
+- PNG — Week-end : https://castillet66.github.io/reseaux-la-une-2026-12-15/une-5.jpg
+
 ## Réseaux sociaux : le dossier de direction artistique pour ChatGPT (15/12/2026)
 
 Le texte à copier et le dossier PDF à joindre.
