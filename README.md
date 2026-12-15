@@ -12,6 +12,20 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : le carrousel, VERSION 8 — finale (aperçu, NON publié) (15/12/2026)
+
+Version 7 + couverture : le titre posé sur le noir, plus aucune photo derrière.
+
+- PNG — 1 — Tout votre quotidien : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-1-couverture.jpg
+- PNG — 2 — Météo : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-2-meteo.jpg
+- PNG — 3 — Sur la route : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-3-route.jpg
+- PNG — 4 — Sorties : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-4-sorties.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-5-cinema.jpg
+- PNG — 6 — Sport : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-6-sport.jpg
+- PNG — 7 — Soirées : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-7-soirees.jpg
+- PNG — 8 — Horoscope : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-8-astro.jpg
+- PNG — 9 — Et ce n'est que le début : https://castillet66.github.io/reseaux-carrousel-v8-2026-12-15/v8-9-debut.jpg
+
 ## Réseaux sociaux : le carrousel, VERSION 7 (aperçu, NON publié) (15/12/2026)
 
 Version 6 + la dernière image revient au logo WERUP sur noir pur, identique à la bannière Facebook.
