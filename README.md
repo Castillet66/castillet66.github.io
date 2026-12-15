@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : le dossier de direction artistique pour ChatGPT (15/12/2026)
+
+Le texte à copier et le dossier PDF à joindre.
+
+- Le texte à copier : https://castillet66.github.io/reseaux-da-chatgpt-2026-12-15/index.html
+- Le dossier PDF : https://castillet66.github.io/reseaux-da-chatgpt-2026-12-15/dossier-werup-da.pdf
+
 ## Réseaux sociaux : le carrousel complet, VERSION 10 — 12 images (aperçu, NON publié) (15/12/2026)
 
 Ajouts : Actualités (l'Europe de nuit vue par la NASA, domaine public), Cuisine, Bonne cause. Toutes les rubriques de Werup.
