@@ -4584,8 +4584,8 @@
  {
   "dossier": "reseaux-carrousel-2026-12-15",
   "date": "15/12/2026",
-  "titre": "Réseaux sociaux : le carrousel « Tout votre quotidien », version 2 (aperçu, non publié)",
-  "note": "Neuf images au format 4:5, à faire glisser. Titres dans la police de Werup (General Sans). Ajouts : Sur la route, et « Et ce n'est que le début ».",
+  "titre": "Réseaux sociaux : le carrousel « Tout votre quotidien », version 3 (aperçu, non publié)",
+  "note": "Version 3 : noir pur partout (dernière image et bannière Facebook), ciel bleu ensoleillé pour la Météo et sur la couverture. En dernier : la bannière Facebook proposée sur noir pur.",
   "pages": [],
   "captures": [
    [
@@ -4623,6 +4623,10 @@
    [
     "9-debut.jpg",
     "9 — Et ce n'est que le début"
+   ],
+   [
+    "10-banniere-facebook-noir.jpg",
+    "Bannière Facebook, sur noir pur (proposée)"
    ]
   ]
  }
