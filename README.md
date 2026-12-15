@@ -12,6 +12,21 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : le carrousel « Tout votre quotidien », VERSION 3 (aperçu, non publié) (15/12/2026)
+
+Version 3 : noir pur partout (dernière image et bannière Facebook), ciel bleu ensoleillé pour la Météo et sur la couverture. En dernier : la bannière Facebook proposée sur noir pur.
+
+- PNG — 1 — Tout votre quotidien : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-1-couverture.jpg
+- PNG — 2 — Météo : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-2-meteo.jpg
+- PNG — 3 — Sur la route : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-3-route.jpg
+- PNG — 4 — Sorties : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-4-sorties.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-5-cinema.jpg
+- PNG — 6 — Sport : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-6-sport.jpg
+- PNG — 7 — Soirées : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-7-soirees.jpg
+- PNG — 8 — Horoscope : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-8-astro.jpg
+- PNG — 9 — Et ce n'est que le début : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-9-debut.jpg
+- PNG — Bannière Facebook, sur noir pur (proposée) : https://castillet66.github.io/reseaux-carrousel-v3-2026-12-15/v3-10-banniere-facebook-noir.jpg
+
 ## Réseaux sociaux : le carrousel « Tout votre quotidien », version 3 (aperçu, non publié) (15/12/2026)
 
 Version 3 : noir pur partout (dernière image et bannière Facebook), ciel bleu ensoleillé pour la Météo et sur la couverture. En dernier : la bannière Facebook proposée sur noir pur.
