@@ -4678,5 +4678,50 @@
     "Bannière Facebook, sur noir pur (proposée)"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-carrousel-v4-2026-12-15",
+  "date": "15/12/2026",
+  "titre": "Réseaux sociaux : le carrousel « Tout votre quotidien », VERSION 4 (aperçu, non publié)",
+  "note": "Version 4 : le logo de la dernière image recentré (même espace au-dessus et au-dessous, 60 px de marge sur les côtés). Noir pur vérifié au pixel près sur les neuf images.",
+  "pages": [],
+  "captures": [
+   [
+    "v4-1-couverture.jpg",
+    "1 — Tout votre quotidien"
+   ],
+   [
+    "v4-2-meteo.jpg",
+    "2 — Météo"
+   ],
+   [
+    "v4-3-route.jpg",
+    "3 — Sur la route"
+   ],
+   [
+    "v4-4-sorties.jpg",
+    "4 — Sorties"
+   ],
+   [
+    "v4-5-cinema.jpg",
+    "5 — Cinéma"
+   ],
+   [
+    "v4-6-sport.jpg",
+    "6 — Sport"
+   ],
+   [
+    "v4-7-soirees.jpg",
+    "7 — Soirées"
+   ],
+   [
+    "v4-8-astro.jpg",
+    "8 — Horoscope"
+   ],
+   [
+    "v4-9-debut.jpg",
+    "9 — Et ce n'est que le début"
+   ]
+  ]
  }
 ]

@@ -12,6 +12,20 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : le carrousel « Tout votre quotidien », VERSION 4 (aperçu, non publié) (15/12/2026)
+
+Version 4 : le logo de la dernière image recentré (même espace au-dessus et au-dessous, 60 px de marge sur les côtés). Noir pur vérifié au pixel près sur les neuf images.
+
+- PNG — 1 — Tout votre quotidien : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-1-couverture.jpg
+- PNG — 2 — Météo : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-2-meteo.jpg
+- PNG — 3 — Sur la route : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-3-route.jpg
+- PNG — 4 — Sorties : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-4-sorties.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-5-cinema.jpg
+- PNG — 6 — Sport : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-6-sport.jpg
+- PNG — 7 — Soirées : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-7-soirees.jpg
+- PNG — 8 — Horoscope : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-8-astro.jpg
+- PNG — 9 — Et ce n'est que le début : https://castillet66.github.io/reseaux-carrousel-v4-2026-12-15/v4-9-debut.jpg
+
 ## Réseaux sociaux : le carrousel « Tout votre quotidien », VERSION 3 (aperçu, non publié) (15/12/2026)
 
 Version 3 : noir pur partout (dernière image et bannière Facebook), ciel bleu ensoleillé pour la Météo et sur la couverture. En dernier : la bannière Facebook proposée sur noir pur.
