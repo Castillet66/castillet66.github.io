@@ -4765,5 +4765,58 @@
     "Story"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-inter-v5-2026-12-15",
+  "date": "15/12/2026",
+  "titre": "Réseaux sociaux : VERSION 5, police Inter — carrousel et cinéma de mercredi (aperçu, non publié)",
+  "note": "Police Inter (celle de l'app hors iPhone, libre de droits). Le carrousel (9 images) puis le cinéma de mercredi (publication et story).",
+  "pages": [],
+  "captures": [
+   [
+    "v5-1-couverture.jpg",
+    "Carrousel 1 — Tout votre quotidien"
+   ],
+   [
+    "v5-2-meteo.jpg",
+    "Carrousel 2 — Météo"
+   ],
+   [
+    "v5-3-route.jpg",
+    "Carrousel 3 — Sur la route"
+   ],
+   [
+    "v5-4-sorties.jpg",
+    "Carrousel 4 — Sorties"
+   ],
+   [
+    "v5-5-cinema.jpg",
+    "Carrousel 5 — Cinéma"
+   ],
+   [
+    "v5-6-sport.jpg",
+    "Carrousel 6 — Sport"
+   ],
+   [
+    "v5-7-soirees.jpg",
+    "Carrousel 7 — Soirées"
+   ],
+   [
+    "v5-8-astro.jpg",
+    "Carrousel 8 — Horoscope"
+   ],
+   [
+    "v5-9-debut.jpg",
+    "Carrousel 9 — Et ce n'est que le début"
+   ],
+   [
+    "v5-mercredi-cinema-publication.jpg",
+    "Mercredi 12 h — publication cinéma"
+   ],
+   [
+    "v5-mercredi-cinema-story.jpg",
+    "Mercredi 12 h — story cinéma"
+   ]
+  ]
  }
 ]

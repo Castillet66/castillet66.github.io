@@ -12,6 +12,22 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : VERSION 5, police Inter — carrousel et cinéma de mercredi (aperçu, non publié) (15/12/2026)
+
+Police Inter (celle de l'app hors iPhone, libre de droits). Le carrousel (9 images) puis le cinéma de mercredi (publication et story).
+
+- PNG — Carrousel 1 — Tout votre quotidien : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-1-couverture.jpg
+- PNG — Carrousel 2 — Météo : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-2-meteo.jpg
+- PNG — Carrousel 3 — Sur la route : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-3-route.jpg
+- PNG — Carrousel 4 — Sorties : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-4-sorties.jpg
+- PNG — Carrousel 5 — Cinéma : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-5-cinema.jpg
+- PNG — Carrousel 6 — Sport : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-6-sport.jpg
+- PNG — Carrousel 7 — Soirées : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-7-soirees.jpg
+- PNG — Carrousel 8 — Horoscope : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-8-astro.jpg
+- PNG — Carrousel 9 — Et ce n'est que le début : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-9-debut.jpg
+- PNG — Mercredi 12 h — publication cinéma : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-mercredi-cinema-publication.jpg
+- PNG — Mercredi 12 h — story cinéma : https://castillet66.github.io/reseaux-inter-v5-2026-12-15/v5-mercredi-cinema-story.jpg
+
 ## Réseaux sociaux : le cinéma de mercredi 12 h, dans la police de Werup (aperçu) (15/12/2026)
 
 Même affiche, seule la police change pour être la même que le carrousel (General Sans).
