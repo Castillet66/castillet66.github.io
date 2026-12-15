@@ -12,17 +12,19 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
-## Réseaux sociaux : le carrousel « Tout votre quotidien » (aperçu, non publié) (15/12/2026)
+## Réseaux sociaux : le carrousel « Tout votre quotidien », version 2 (aperçu, non publié) (15/12/2026)
 
-Sept images au format Instagram (4:5), à faire glisser. À valider avant publication sur Facebook et Instagram.
+Neuf images au format 4:5, à faire glisser. Titres dans la police de Werup (General Sans). Ajouts : Sur la route, et « Et ce n'est que le début ».
 
 - PNG — 1 — Tout votre quotidien : https://castillet66.github.io/reseaux-carrousel-2026-12-15/1-couverture.jpg
 - PNG — 2 — Météo : https://castillet66.github.io/reseaux-carrousel-2026-12-15/2-meteo.jpg
-- PNG — 3 — Sorties : https://castillet66.github.io/reseaux-carrousel-2026-12-15/3-sorties.jpg
-- PNG — 4 — Cinéma : https://castillet66.github.io/reseaux-carrousel-2026-12-15/4-cinema.jpg
-- PNG — 5 — Sport : https://castillet66.github.io/reseaux-carrousel-2026-12-15/5-sport.jpg
-- PNG — 6 — Soirées : https://castillet66.github.io/reseaux-carrousel-2026-12-15/6-soirees.jpg
-- PNG — 7 — Horoscope : https://castillet66.github.io/reseaux-carrousel-2026-12-15/7-astro.jpg
+- PNG — 3 — Sur la route : https://castillet66.github.io/reseaux-carrousel-2026-12-15/3-route.jpg
+- PNG — 4 — Sorties : https://castillet66.github.io/reseaux-carrousel-2026-12-15/4-sorties.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-carrousel-2026-12-15/5-cinema.jpg
+- PNG — 6 — Sport : https://castillet66.github.io/reseaux-carrousel-2026-12-15/6-sport.jpg
+- PNG — 7 — Soirées : https://castillet66.github.io/reseaux-carrousel-2026-12-15/7-soirees.jpg
+- PNG — 8 — Horoscope : https://castillet66.github.io/reseaux-carrousel-2026-12-15/8-astro.jpg
+- PNG — 9 — Et ce n'est que le début : https://castillet66.github.io/reseaux-carrousel-2026-12-15/9-debut.jpg
 
 ## Werup 1.6 : les nouvelles captures de l'App Store (12/12/2026)
 

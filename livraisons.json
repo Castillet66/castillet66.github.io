@@ -4584,8 +4584,8 @@
  {
   "dossier": "reseaux-carrousel-2026-12-15",
   "date": "15/12/2026",
-  "titre": "Réseaux sociaux : le carrousel « Tout votre quotidien » (aperçu, non publié)",
-  "note": "Sept images au format Instagram (4:5), à faire glisser. À valider avant publication sur Facebook et Instagram.",
+  "titre": "Réseaux sociaux : le carrousel « Tout votre quotidien », version 2 (aperçu, non publié)",
+  "note": "Neuf images au format 4:5, à faire glisser. Titres dans la police de Werup (General Sans). Ajouts : Sur la route, et « Et ce n'est que le début ».",
   "pages": [],
   "captures": [
    [
@@ -4597,24 +4597,32 @@
     "2 — Météo"
    ],
    [
-    "3-sorties.jpg",
-    "3 — Sorties"
+    "3-route.jpg",
+    "3 — Sur la route"
    ],
    [
-    "4-cinema.jpg",
-    "4 — Cinéma"
+    "4-sorties.jpg",
+    "4 — Sorties"
    ],
    [
-    "5-sport.jpg",
-    "5 — Sport"
+    "5-cinema.jpg",
+    "5 — Cinéma"
    ],
    [
-    "6-soirees.jpg",
-    "6 — Soirées"
+    "6-sport.jpg",
+    "6 — Sport"
    ],
    [
-    "7-astro.jpg",
-    "7 — Horoscope"
+    "7-soirees.jpg",
+    "7 — Soirées"
+   ],
+   [
+    "8-astro.jpg",
+    "8 — Horoscope"
+   ],
+   [
+    "9-debut.jpg",
+    "9 — Et ce n'est que le début"
    ]
   ]
  }
