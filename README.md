@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la couverture corrigée, VERSION 9 (aperçu, NON publié) (15/12/2026)
+
+Le stade cadré sur la pelouse ; à droite, un ciel bleu et ses nuages blancs à la place de la forêt dans la brume. Les 8 autres images ne changent pas.
+
+- PNG — Couverture (publication) : https://castillet66.github.io/reseaux-couverture-v9-2026-12-15/v9-couverture.jpg
+- PNG — Couverture (story) : https://castillet66.github.io/reseaux-couverture-v9-2026-12-15/v9-story.jpg
+
 ## Réseaux sociaux : le carrousel, VERSION 8 — finale (aperçu, NON publié) (15/12/2026)
 
 Version 7 + couverture : le titre posé sur le noir, plus aucune photo derrière.
