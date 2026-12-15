@@ -12,6 +12,21 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : carrousel de lancement, direction « La une » (10 images, NON publié) (16/12/2026)
+
+Une seule chose orange : le mot géant. Marque « W. » blanche ou noire selon le fond. Photos vraies, licences vérifiées.
+
+- PNG — 1 — Ouverture : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-01.jpg
+- PNG — 2 — Werup News : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-02.jpg
+- PNG — 3 — Météo : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-03.jpg
+- PNG — 4 — Carburant : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-04.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-05.jpg
+- PNG — 6 — Sport : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-06.jpg
+- PNG — 7 — Sorties : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-07.jpg
+- PNG — 8 — Cuisine : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-08.jpg
+- PNG — 9 — Jeux : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-09.jpg
+- PNG — 10 — Gratuit : https://castillet66.github.io/reseaux-lancement-2026-12-16/lancement-10.jpg
+
 ## Réseaux sociaux : direction « La une », 5 essais (NON publiés) (15/12/2026)
 
 Photo plein cadre, mot géant orange derrière le sujet, titre énorme.
