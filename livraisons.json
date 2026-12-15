@@ -4818,5 +4818,50 @@
     "Mercredi 12 h — story cinéma"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-carrousel-v6-2026-12-15",
+  "date": "15/12/2026",
+  "titre": "Réseaux sociaux : le carrousel, VERSION 6 — une photo différente sur chaque image (aperçu, NON publié)",
+  "note": "Police Inter. Nouvelle couverture (stade, confettis, lever de soleil), nouvelle photo de cinéma nette, fin sur un lever de soleil. Aucune photo répétée.",
+  "pages": [],
+  "captures": [
+   [
+    "v6-1-couverture.jpg",
+    "1 — Tout votre quotidien"
+   ],
+   [
+    "v6-2-meteo.jpg",
+    "2 — Météo"
+   ],
+   [
+    "v6-3-route.jpg",
+    "3 — Sur la route"
+   ],
+   [
+    "v6-4-sorties.jpg",
+    "4 — Sorties"
+   ],
+   [
+    "v6-5-cinema.jpg",
+    "5 — Cinéma"
+   ],
+   [
+    "v6-6-sport.jpg",
+    "6 — Sport"
+   ],
+   [
+    "v6-7-soirees.jpg",
+    "7 — Soirées"
+   ],
+   [
+    "v6-8-astro.jpg",
+    "8 — Horoscope"
+   ],
+   [
+    "v6-9-debut.jpg",
+    "9 — Et ce n'est que le début"
+   ]
+  ]
  }
 ]

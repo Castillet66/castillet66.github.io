@@ -12,6 +12,20 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : le carrousel, VERSION 6 — une photo différente sur chaque image (aperçu, NON publié) (15/12/2026)
+
+Police Inter. Nouvelle couverture (stade, confettis, lever de soleil), nouvelle photo de cinéma nette, fin sur un lever de soleil. Aucune photo répétée.
+
+- PNG — 1 — Tout votre quotidien : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-1-couverture.jpg
+- PNG — 2 — Météo : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-2-meteo.jpg
+- PNG — 3 — Sur la route : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-3-route.jpg
+- PNG — 4 — Sorties : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-4-sorties.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-5-cinema.jpg
+- PNG — 6 — Sport : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-6-sport.jpg
+- PNG — 7 — Soirées : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-7-soirees.jpg
+- PNG — 8 — Horoscope : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-8-astro.jpg
+- PNG — 9 — Et ce n'est que le début : https://castillet66.github.io/reseaux-carrousel-v6-2026-12-15/v6-9-debut.jpg
+
 ## Réseaux sociaux : VERSION 5, police Inter — carrousel et cinéma de mercredi (aperçu, non publié) (15/12/2026)
 
 Police Inter (celle de l'app hors iPhone, libre de droits). Le carrousel (9 images) puis le cinéma de mercredi (publication et story).
