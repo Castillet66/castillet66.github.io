@@ -12,6 +12,21 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : carrousel de lancement, version 3 (sans détourage, NON publié) (16/12/2026)
+
+Une seule chose orange : le mot géant, posé dans une zone libre de la photo. Marque : le W seul.
+
+- PNG — 1 — Ouverture : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-01.jpg
+- PNG — 2 — Werup News : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-02.jpg
+- PNG — 3 — Météo : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-03.jpg
+- PNG — 4 — Carburant : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-04.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-05.jpg
+- PNG — 6 — Sport : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-06.jpg
+- PNG — 7 — Sorties : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-07.jpg
+- PNG — 8 — Cuisine : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-08.jpg
+- PNG — 9 — Jeux : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-09.jpg
+- PNG — 10 — Gratuit : https://castillet66.github.io/reseaux-lancement-v3-2026-12-16/v3-10.jpg
+
 ## Réseaux sociaux : carrousel de lancement « La une », version 2 (W seul, NON publié) (16/12/2026)
 
 Une seule chose orange : le mot géant. Marque : le W seul, blanc ou noir.
