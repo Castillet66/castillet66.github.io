@@ -12,6 +12,23 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : carrousel de présentation, corrections de ChatGPT (tour 5) appliquées — NON publié (16/12/2026)
+
+10 pages + la publication « pleine Lune » à part + la grille du profil à 3 colonnes.
+
+- PNG — La grille du profil (3 colonnes) : https://castillet66.github.io/reseaux-presentation-2026-12-16/grille.jpg
+- PNG — 1 — Ouverture : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-01.jpg
+- PNG — 2 — Werup News : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-02.jpg
+- PNG — 3 — Météo : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-03.jpg
+- PNG — 4 — Carburant : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-04.jpg
+- PNG — 5 — Cinéma : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-05.jpg
+- PNG — 6 — Sorties : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-06.jpg
+- PNG — 7 — Sport : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-07.jpg
+- PNG — 8 — Cuisine : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-08.jpg
+- PNG — 9 — Jeu : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-09.jpg
+- PNG — 10 — Conclusion : https://castillet66.github.io/reseaux-presentation-2026-12-16/pres-10.jpg
+- PNG — Publication à part : la pleine Lune : https://castillet66.github.io/reseaux-presentation-2026-12-16/lune.jpg
+
 ## Réseaux sociaux : « un univers par sujet », 10 images avec les vraies données du jour (NON publié) (16/12/2026)
 
 Chaque publication prend le monde de son sujet ; la seule touche orange est la signature Werup.
