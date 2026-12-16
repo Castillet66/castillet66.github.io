@@ -12,6 +12,27 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : « l'info, en couleurs » — version 3, avec un carrousel de données (NON publié) (16/12/2026)
+
+Publications + deux carrousels : le cinéma de la semaine et le gazole département par département (vraies données officielles).
+
+- PNG — La grille du profil : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/grille.jpg
+- PNG — Cinéma : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v01.jpg
+- PNG — Actualité : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v02.jpg
+- PNG — Météo : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v03.jpg
+- PNG — Carburant : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v04.jpg
+- PNG — Recette de saison : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v05.jpg
+- PNG — Jeu : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v06.jpg
+- PNG — Sport : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v07.jpg
+- PNG — Sortir : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v08.jpg
+- PNG — Calendrier : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v09.jpg
+- PNG — Carrousel cinéma, page 2 : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v10.jpg
+- PNG — Carrousel cinéma, page 3 : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/v11.jpg
+- PNG — Carrousel gazole 1/4 : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/g1.jpg
+- PNG — Carrousel gazole 2/4 : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/g2.jpg
+- PNG — Carrousel gazole 3/4 — la carte : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/g3.jpg
+- PNG — Carrousel gazole 4/4 : https://castillet66.github.io/reseaux-pop-v3-2026-12-16/g4.jpg
+
 ## Réseaux sociaux : « l'info, en couleurs », version 2 — bandes inclinées, couleurs vives (NON publié) (16/12/2026)
 
 La grille du profil, puis chaque publication ; les deux dernières sont les pages intérieures du carrousel cinéma.
