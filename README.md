@@ -12,6 +12,24 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : les variantes (même direction, autre découpe) et quatre nouveaux jeux (NON publié) (17/12/2026)
+
+Chaque variante à côté de son modèle validé ; les jeux : réponse dans le premier commentaire.
+
+- PNG — VARIANTE — Actualité en coupe verticale : https://castillet66.github.io/reseaux-variantes-2026-12-17/x1.jpg
+- PNG — modèle validé — Actualité : https://castillet66.github.io/reseaux-variantes-2026-12-17/a03.jpg
+- PNG — VARIANTE — Sorties en fenêtre penchée : https://castillet66.github.io/reseaux-variantes-2026-12-17/x2.jpg
+- PNG — modèle validé — Sorties : https://castillet66.github.io/reseaux-variantes-2026-12-17/s01.jpg
+- PNG — VARIANTE — Carburant en coupe verticale : https://castillet66.github.io/reseaux-variantes-2026-12-17/x3.jpg
+- PNG — modèle validé — Carburant : https://castillet66.github.io/reseaux-variantes-2026-12-17/a02.jpg
+- PNG — VARIANTE — Streaming, affiche à gauche, autres couleurs : https://castillet66.github.io/reseaux-variantes-2026-12-17/x4.jpg
+- PNG — modèle validé — Streaming : https://castillet66.github.io/reseaux-variantes-2026-12-17/a07.jpg
+- PNG — Jeu — l'intrus est dans le carré : https://castillet66.github.io/reseaux-variantes-2026-12-17/g1.jpg
+- PNG — Jeu — trois indices, une ville : https://castillet66.github.io/reseaux-variantes-2026-12-17/g2.jpg
+- PNG — Jeu — remettez les lettres dans l'ordre : https://castillet66.github.io/reseaux-variantes-2026-12-17/g3.jpg
+- PNG — Jeu — un seul mot complète les trois : https://castillet66.github.io/reseaux-variantes-2026-12-17/g4.jpg
+- PNG — Jeu — les mots mêlés de Noël : https://castillet66.github.io/reseaux-variantes-2026-12-17/j01.jpg
+
 ## Réseaux sociaux : tour 12 — jeu aux mots vraiment cachés, horoscope corrigé, dossier ChatGPT (NON publié) (17/12/2026)
 
 Douze mots dans tous les sens, rien d'évident ; « Semaine » lisible sur le ciel ; le dossier pose la question des variations.
