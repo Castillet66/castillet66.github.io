@@ -16,7 +16,7 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 
 Un seul format (1080 × 1350). Chaque visuel vérifié en grand et à la taille d'un iPhone.
 
-- Le dossier pour ChatGPT (PDF, 9 pages) : https://castillet66.github.io/reseaux-six-2026-12-16/dossier-chatgpt.pdf
+- Le dossier pour ChatGPT (PDF, 9 pages) : https://castillet66.github.io/reseaux-six-2026-12-16/werup-dossier-tour-7.pdf
 - PNG — Cinéma : https://castillet66.github.io/reseaux-six-2026-12-16/v01.jpg
 - PNG — Actualité : https://castillet66.github.io/reseaux-six-2026-12-16/v02.jpg
 - PNG — Météo : https://castillet66.github.io/reseaux-six-2026-12-16/v03.jpg
