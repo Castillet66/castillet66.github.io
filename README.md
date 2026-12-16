@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : un univers par thème — la planche des 15 thèmes (NON publié) (17/12/2026)
+
+Chaque thème garde toujours sa matière et sa couleur ; l'énergie de Werup est commune. Sport : indigo et lime, score sans case.
+
+- PNG — Les 15 thèmes, chacun dans son univers : https://castillet66.github.io/reseaux-univers-par-theme-2026-12-17/planche.jpg
+- PNG — Sport — le score, sans case : https://castillet66.github.io/reseaux-univers-par-theme-2026-12-17/v03.jpg
+- PNG — Sport — handball : https://castillet66.github.io/reseaux-univers-par-theme-2026-12-17/v02.jpg
+
 ## Réseaux sociaux : univers par thème, priorité 2 — actualité, politique, sport (avant / après, NON publié) (17/12/2026)
 
 Actualité = page de presse (outremer de Werup News) ; politique = dépêche (bleu encre) ; sport = tableau de score et photo panoramique (indigo et lime).
