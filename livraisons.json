@@ -5996,5 +5996,43 @@
     "Story — Netflix"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-six-2026-12-16",
+  "date": "16/12/2026",
+  "titre": "Réseaux sociaux : les six visuels de référence, un par type (NON publié)",
+  "note": "Un seul format (1080 × 1350). Chaque visuel vérifié en grand et à la taille d'un iPhone.",
+  "pages": [
+   [
+    "dossier-chatgpt.pdf",
+    "Le dossier pour ChatGPT (PDF, 9 pages)"
+   ]
+  ],
+  "captures": [
+   [
+    "v01.jpg",
+    "Cinéma"
+   ],
+   [
+    "v02.jpg",
+    "Actualité"
+   ],
+   [
+    "v03.jpg",
+    "Météo"
+   ],
+   [
+    "v04.jpg",
+    "Carburant"
+   ],
+   [
+    "v06.jpg",
+    "Jeu"
+   ],
+   [
+    "p1.jpg",
+    "Politique"
+   ]
+  ]
  }
 ]

@@ -12,6 +12,18 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : les six visuels de référence, un par type (NON publié) (16/12/2026)
+
+Un seul format (1080 × 1350). Chaque visuel vérifié en grand et à la taille d'un iPhone.
+
+- Le dossier pour ChatGPT (PDF, 9 pages) : https://castillet66.github.io/reseaux-six-2026-12-16/dossier-chatgpt.pdf
+- PNG — Cinéma : https://castillet66.github.io/reseaux-six-2026-12-16/v01.jpg
+- PNG — Actualité : https://castillet66.github.io/reseaux-six-2026-12-16/v02.jpg
+- PNG — Météo : https://castillet66.github.io/reseaux-six-2026-12-16/v03.jpg
+- PNG — Carburant : https://castillet66.github.io/reseaux-six-2026-12-16/v04.jpg
+- PNG — Jeu : https://castillet66.github.io/reseaux-six-2026-12-16/v06.jpg
+- PNG — Politique : https://castillet66.github.io/reseaux-six-2026-12-16/p1.jpg
+
 ## Réseaux sociaux : version 6 — l'information en vedette, signature discrète qui choisit son coin (NON publié) (16/12/2026)
 
 Logo petit + thème ; il se place seul dans un coin libre et prend sa couleur d'après le fond. Aucun texte sous 30 px. Tout est contrôlé automatiquement.
