@@ -12,6 +12,19 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : univers par thème, priorité 2 — actualité, politique, sport (avant / après, NON publié) (17/12/2026)
+
+Actualité = page de presse (outremer de Werup News) ; politique = dépêche (bleu encre) ; sport = tableau de score et photo panoramique (indigo et lime).
+
+- PNG — APRÈS — Actualité : la page de presse : https://castillet66.github.io/reseaux-tour11-priorite2-2026-12-16/u01.jpg
+- PNG — avant — Actualité : https://castillet66.github.io/reseaux-tour11-priorite2-2026-12-16/a03.jpg
+- PNG — APRÈS — Politique : la dépêche : https://castillet66.github.io/reseaux-tour11-priorite2-2026-12-16/u02.jpg
+- PNG — avant — Politique : https://castillet66.github.io/reseaux-tour11-priorite2-2026-12-16/a06.jpg
+- PNG — APRÈS — Sport : le tableau de score : https://castillet66.github.io/reseaux-tour11-priorite2-2026-12-16/u03.jpg
+- PNG — avant — Sport, score : https://castillet66.github.io/reseaux-tour11-priorite2-2026-12-16/sp01.jpg
+- PNG — APRÈS — Sport : la photo panoramique : https://castillet66.github.io/reseaux-tour11-priorite2-2026-12-16/u04.jpg
+- PNG — avant — Sport, classement : https://castillet66.github.io/reseaux-tour11-priorite2-2026-12-16/a08.jpg
+
 ## Réseaux sociaux : univers par thème, priorité 1 — horoscope adouci et recette en carnet (NON publié) (16/12/2026)
 
 Réponse de ChatGPT au tour 11 appliquée : horoscope sans grande bande, accents adoucis ; étapes de recette en carnet basilic avec phases et progression.
