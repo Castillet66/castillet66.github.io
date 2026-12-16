@@ -12,6 +12,20 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la recette dans le vert de l'application, le jeu de Noël, le sport (NON publié) (17/12/2026)
+
+Recette : le dégradé basilic de la page Recettes de Werup, gros plans du vrai plat, accents jaunes ; jeu de mots mêlés ; sport indigo.
+
+- PNG — Recette 1/5 : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/r01.jpg
+- PNG — Recette 2/5 — ingrédients : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/r02.jpg
+- PNG — Recette 3/5 — préparer : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/r03.jpg
+- PNG — Recette 4/5 — cuire : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/r04.jpg
+- PNG — Recette 5/5 — mixer et servir : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/r05.jpg
+- PNG — Jeu — le premier mot que vous voyez : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/j01.jpg
+- PNG — Sport — le score, sans case : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/v03.jpg
+- PNG — Sport — handball : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/v02.jpg
+- PNG — Les 15 thèmes, chacun dans son univers : https://castillet66.github.io/reseaux-recette-verte-2026-12-17/planche.jpg
+
 ## Réseaux sociaux : la mise en page gardée, la peinture qui change selon le thème (NON publié) (17/12/2026)
 
 Vraies photos quand elles existent et disent vrai, sinon la couleur fixe du thème ; recette peinte avec le vrai plat ; jeu de mots mêlés.
