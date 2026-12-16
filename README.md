@@ -12,6 +12,42 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : les nouveaux domaines, version 2 (NON publié) (16/12/2026)
+
+Un sujet par publication ; carrousels complets (sorties, recette, horoscope de la semaine) ; textes agrandis partout ; « 1 » du streaming en couleur.
+
+- Les textes des publications (légendes) : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/legendes.html
+- PNG — Actualité — une publication : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/n01.jpg
+- PNG — Sport — le score final : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/sp01.jpg
+- PNG — Sorties — carrousel 1/2 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/s01.jpg
+- PNG — Sorties — carrousel 2/2 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/s02.jpg
+- PNG — Recharge — le chiffre : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/e01.jpg
+- PNG — Recette — carrousel 1/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/r01.jpg
+- PNG — Recette — 2/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/r02.jpg
+- PNG — Recette — 3/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/r03.jpg
+- PNG — Recette — 4/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/r04.jpg
+- PNG — Recette — 5/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/r05.jpg
+- PNG — Horoscope de la semaine — carrousel 1/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/h01.jpg
+- PNG — Horoscope — 2/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/h02.jpg
+- PNG — Horoscope — 3/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/h03.jpg
+- PNG — Horoscope — 4/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/h04.jpg
+- PNG — Horoscope — 5/5 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/h05.jpg
+- PNG — Jeudi — Cinéma : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p01.jpg
+- PNG — Jeudi — Actualité : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p02.jpg
+- PNG — Jeudi — Sport : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p03.jpg
+- PNG — Jeudi — Jeu : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p04.jpg
+- PNG — Jeudi — Carburant : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p05.jpg
+- PNG — Jeudi — Le ciel : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p06.jpg
+- PNG — Jeudi — Politique : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p07.jpg
+- PNG — Jeudi — Météo : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p08.jpg
+- PNG — Jeudi — Streaming 1/4 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p09.jpg
+- PNG — Jeudi — Sciences : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p10.jpg
+- PNG — Jeudi — Télévision : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p11.jpg
+- PNG — Jeudi — Cuisine : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/p12.jpg
+- PNG — Jeudi — Streaming 2/4 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/a07b.jpg
+- PNG — Jeudi — Streaming 3/4 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/a07c.jpg
+- PNG — Jeudi — Streaming 4/4 : https://castillet66.github.io/reseaux-tour10-v2-2026-12-16/a07d.jpg
+
 ## Réseaux sociaux : les publications de jeudi corrigées + six prototypes des nouveaux domaines (NON publié) (16/12/2026)
 
 Retours de ChatGPT appliqués (carburant, météo, légendes) ; prototypes : actualité du jour, sorties, score, recharge, recette pas à pas, horoscope.
