@@ -12,6 +12,21 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : univers par thème, priorité 1 — horoscope adouci et recette en carnet (NON publié) (16/12/2026)
+
+Réponse de ChatGPT au tour 11 appliquée : horoscope sans grande bande, accents adoucis ; étapes de recette en carnet basilic avec phases et progression.
+
+- PNG — Horoscope 1/5 : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/h01.jpg
+- PNG — Horoscope 2/5 — feu : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/h02.jpg
+- PNG — Horoscope 3/5 — terre : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/h03.jpg
+- PNG — Horoscope 4/5 — air : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/h04.jpg
+- PNG — Horoscope 5/5 — eau : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/h05.jpg
+- PNG — Recette 1/5 : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/r01.jpg
+- PNG — Recette 2/5 — ingrédients : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/r02.jpg
+- PNG — Recette 3/5 — préparer : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/r03.jpg
+- PNG — Recette 4/5 — cuire : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/r04.jpg
+- PNG — Recette 5/5 — mixer et servir : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/r05.jpg
+
 ## Réseaux sociaux : l'horoscope de la semaine sous la vraie Voie lactée + dossier ChatGPT tour 11 (NON publié) (16/12/2026)
 
 La Voie lactée de l'horoscope de l'application (ESO/S. Brunier), la vraie Lune (NASA) ; une couleur par élément.
