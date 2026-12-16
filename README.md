@@ -12,6 +12,21 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : « l'info, en couleurs » — 9 publications d'information, lumineuses, sans pub (NON publié) (16/12/2026)
+
+Une vraie information par publication, bandes de couleur vive, photo plein cadre, W orange au coin. Aucun appel vers l'application.
+
+- PNG — La grille du profil : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/grille.jpg
+- PNG — 1 — Cinéma : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-01.jpg
+- PNG — 2 — Météo : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-02.jpg
+- PNG — 3 — Carburant : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-03.jpg
+- PNG — 4 — Sport : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-04.jpg
+- PNG — 5 — Recette de saison : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-05.jpg
+- PNG — 6 — Actualité : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-06.jpg
+- PNG — 7 — Jeu : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-07.jpg
+- PNG — 8 — Ce week-end : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-08.jpg
+- PNG — 9 — Calendrier : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-09.jpg
+
 ## Réseaux sociaux : carrousel de présentation, corrections de ChatGPT (tour 5) appliquées — NON publié (16/12/2026)
 
 10 pages + la publication « pleine Lune » à part + la grille du profil à 3 colonnes.
