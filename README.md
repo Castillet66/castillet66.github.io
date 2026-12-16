@@ -12,6 +12,25 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : tour 8 — douze publications, sept registres (NON publié) (16/12/2026)
+
+Corrections du tour 7 de ChatGPT appliquées. Un seul format (1080 × 1350).
+
+- Le dossier pour ChatGPT (PDF, 14 pages) : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/werup-dossier-tour-8.pdf
+- PNG — La grille du profil (recadrage Instagram) : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/grille.jpg
+- PNG — 1 — Le ciel : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x01.jpg
+- PNG — 2 — Cinéma : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x02.jpg
+- PNG — 3 — Carburant : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x03.jpg
+- PNG — 4 — Jeu : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x04.jpg
+- PNG — 5 — Actualité : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x05.jpg
+- PNG — 6 — Météo : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x06.jpg
+- PNG — 7 — Télévision : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x07.jpg
+- PNG — 8 — Politique : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x08.jpg
+- PNG — 9 — Sport (le W en cadre) : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x09.jpg
+- PNG — 10 — Cuisine : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x10.jpg
+- PNG — 11 — Sciences : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x11.jpg
+- PNG — 12 — Streaming : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x12.jpg
+
 ## Réseaux sociaux : les six visuels de référence, un par type (NON publié) (16/12/2026)
 
 Un seul format (1080 × 1350). Chaque visuel vérifié en grand et à la taille d'un iPhone.
