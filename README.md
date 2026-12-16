@@ -12,6 +12,25 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la série de douze, version 3 (NON publié) (16/12/2026)
+
+Parc des Princes, logos officiels des chaînes et de Netflix, Terre et Lune en grand, textes agrandis, consigne du jeu dessinée, source placée là où elle ne gêne pas.
+
+- Le dossier pour ChatGPT (PDF, 14 pages) : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/werup-dossier-tour-8.pdf
+- PNG — La grille du profil (recadrage Instagram) : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/grille.jpg
+- PNG — 1 — Cinéma : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s01.jpg
+- PNG — 2 — Sport : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s02.jpg
+- PNG — 3 — Carburant (national) : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s03.jpg
+- PNG — 4 — Jeu : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s04.jpg
+- PNG — 5 — Actualité : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s05.jpg
+- PNG — 6 — Le ciel : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s06.jpg
+- PNG — 7 — Politique : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s07.jpg
+- PNG — 8 — Streaming : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s08.jpg
+- PNG — 9 — Météo : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s09.jpg
+- PNG — 10 — Sciences : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s10.jpg
+- PNG — 11 — Télévision : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s11.jpg
+- PNG — 12 — Cuisine : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s12.jpg
+
 ## Réseaux sociaux : la série de douze, version 2 — signature identique partout, sources allégées (NON publié) (16/12/2026)
 
 Thème toujours centré sous le logo ; source seulement quand elle est nécessaire, en quelques mots ; consigne du jeu visible ; carte météo agrandie.
