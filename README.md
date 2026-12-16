@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : les deux publications de jeudi 17 décembre, telles qu'elles partiront (NON publié) (17/12/2026)
+
+8 h la météo du jour, 12 h le jeu de Noël ; textes et premier commentaire inclus.
+
+- Les deux publications, avec leur texte : https://castillet66.github.io/reseaux-publications-2026-12-17/publications.html
+- PNG — 8 h — la météo du jour : https://castillet66.github.io/reseaux-publications-2026-12-17/a05-instagram.jpg
+- PNG — 12 h — le jeu de Noël : https://castillet66.github.io/reseaux-publications-2026-12-17/j01-instagram.jpg
+
 ## Réseaux sociaux : variantes gardées et jeux corrigés + dossier ChatGPT tour 13 (NON publié) (17/12/2026)
 
 Repères des jeux en couleur ; énigmes plus subtiles (Lyon, « fil ») ; variante streaming retirée.
