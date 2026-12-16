@@ -12,6 +12,23 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : « l'info, en couleurs », version 2 — bandes inclinées, couleurs vives (NON publié) (16/12/2026)
+
+La grille du profil, puis chaque publication ; les deux dernières sont les pages intérieures du carrousel cinéma.
+
+- PNG — La grille du profil : https://castillet66.github.io/reseaux-pop-2026-12-16/grille.jpg
+- PNG — 1 — Cinéma (couverture) : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-01.jpg
+- PNG — 2 — Actualité : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-02.jpg
+- PNG — 3 — Météo : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-03.jpg
+- PNG — 4 — Carburant : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-04.jpg
+- PNG — 5 — Recette de saison : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-05.jpg
+- PNG — 6 — Jeu : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-06.jpg
+- PNG — 7 — Sport : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-07.jpg
+- PNG — 8 — Sortir : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-08.jpg
+- PNG — 9 — Calendrier : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-09.jpg
+- PNG — 10 — Cinéma, page 2 : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-10.jpg
+- PNG — 11 — Cinéma, page 3 : https://castillet66.github.io/reseaux-pop-2026-12-16/pop-11.jpg
+
 ## Réseaux sociaux : « l'info, en couleurs » — 9 publications d'information, lumineuses, sans pub (NON publié) (16/12/2026)
 
 Une vraie information par publication, bandes de couleur vive, photo plein cadre, W orange au coin. Aucun appel vers l'application.
