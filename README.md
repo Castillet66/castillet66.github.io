@@ -12,6 +12,35 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : version 5 — signature WERUP + thème, marges contrôlées, télé, Netflix, stories (NON publié) (16/12/2026)
+
+Chaque publication existe en Instagram (1080×1350), Facebook (2048×2560) et story (1080×1920). Marges vérifiées automatiquement.
+
+- PNG — La grille du profil, recadrée comme Instagram (3:4) : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/grille.jpg
+- PNG — Cinéma : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v01.jpg
+- PNG — Actualité : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v02.jpg
+- PNG — Météo : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v03.jpg
+- PNG — Ce soir à la télé : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/t1.jpg
+- PNG — Jeu (réponse en commentaire) : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v06.jpg
+- PNG — Politique : des faits : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/p1.jpg
+- PNG — Carrousel gazole 1/4 : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/g1.jpg
+- PNG — Gazole 2/4 : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/g2.jpg
+- PNG — Gazole 3/4 — la carte : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/g3.jpg
+- PNG — Gazole 4/4 : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/g4.jpg
+- PNG — Top 3 Netflix : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/n1.jpg
+- PNG — Cuisine : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v05.jpg
+- PNG — Sport : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v07.jpg
+- PNG — Sciences : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/s1.jpg
+- PNG — Sortir : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v08.jpg
+- PNG — Carburant : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v04.jpg
+- PNG — Le ciel : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v09.jpg
+- PNG — Carrousel cinéma 2/3 : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v10.jpg
+- PNG — Carrousel cinéma 3/3 : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v11.jpg
+- PNG — Story — Météo : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v03-story.jpg
+- PNG — Story — Télé : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/t1-story.jpg
+- PNG — Story — Cinéma : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v01-story.jpg
+- PNG — Story — Jeu : https://castillet66.github.io/reseaux-pop-v5-2026-12-16/v06-story.jpg
+
 ## Réseaux sociaux : « l'info, en couleurs » — version 4 : W + thème façon Arte, chiffres resserrés, sciences (NON publié) (16/12/2026)
 
 Le W avec le thème dessous, les crédits à la verticale, un format éditorial pour les sciences.
