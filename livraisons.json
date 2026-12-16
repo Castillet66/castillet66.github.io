@@ -5891,5 +5891,110 @@
     "Story — Jeu"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-pop-v6-2026-12-16",
+  "date": "16/12/2026",
+  "titre": "Réseaux sociaux : version 6 — l'information en vedette, signature discrète qui choisit son coin (NON publié)",
+  "note": "Logo petit + thème ; il se place seul dans un coin libre et prend sa couleur d'après le fond. Aucun texte sous 30 px. Tout est contrôlé automatiquement.",
+  "pages": [],
+  "captures": [
+   [
+    "grille.jpg",
+    "La grille du profil (recadrage Instagram 3:4)"
+   ],
+   [
+    "v01.jpg",
+    "Cinéma"
+   ],
+   [
+    "v02.jpg",
+    "Actualité"
+   ],
+   [
+    "v03.jpg",
+    "Météo"
+   ],
+   [
+    "t1.jpg",
+    "Ce soir à la télé"
+   ],
+   [
+    "v06.jpg",
+    "Jeu"
+   ],
+   [
+    "p1.jpg",
+    "Politique"
+   ],
+   [
+    "g1.jpg",
+    "Gazole 1/4"
+   ],
+   [
+    "g2.jpg",
+    "Gazole 2/4"
+   ],
+   [
+    "g3.jpg",
+    "Gazole 3/4"
+   ],
+   [
+    "g4.jpg",
+    "Gazole 4/4"
+   ],
+   [
+    "n1.jpg",
+    "Top 3 Netflix"
+   ],
+   [
+    "v05.jpg",
+    "Cuisine"
+   ],
+   [
+    "v07.jpg",
+    "Sport"
+   ],
+   [
+    "s1.jpg",
+    "Sciences"
+   ],
+   [
+    "v08.jpg",
+    "Sortir"
+   ],
+   [
+    "v04.jpg",
+    "Carburant"
+   ],
+   [
+    "v09.jpg",
+    "Le ciel"
+   ],
+   [
+    "v10.jpg",
+    "Cinéma 2/3"
+   ],
+   [
+    "v11.jpg",
+    "Cinéma 3/3"
+   ],
+   [
+    "v03-story.jpg",
+    "Story — Météo"
+   ],
+   [
+    "t1-story.jpg",
+    "Story — Télé"
+   ],
+   [
+    "v07-story.jpg",
+    "Story — Sport"
+   ],
+   [
+    "n1-story.jpg",
+    "Story — Netflix"
+   ]
+  ]
  }
 ]
