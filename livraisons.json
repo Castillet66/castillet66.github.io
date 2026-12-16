@@ -6692,5 +6692,127 @@
     "Streaming 4/4"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-tour10-2026-12-16",
+  "date": "16/12/2026",
+  "titre": "Réseaux sociaux : les publications de jeudi corrigées + six prototypes des nouveaux domaines (NON publié)",
+  "note": "Retours de ChatGPT appliqués (carburant, météo, légendes) ; prototypes : actualité du jour, sorties, score, recharge, recette pas à pas, horoscope.",
+  "pages": [
+   [
+    "legendes.html",
+    "Les textes des publications (légendes)"
+   ],
+   [
+    "werup-dossier-tour-10.pdf",
+    "Le dossier du tour 10 pour ChatGPT (PDF)"
+   ]
+  ],
+  "captures": [
+   [
+    "b01.jpg",
+    "Prototype — Actualité du jour · sommaire"
+   ],
+   [
+    "b02.jpg",
+    "Prototype — Actualité du jour · une page"
+   ],
+   [
+    "b03.jpg",
+    "Prototype — Sorties · couverture"
+   ],
+   [
+    "b04.jpg",
+    "Prototype — Sorties · une proposition"
+   ],
+   [
+    "b05.jpg",
+    "Prototype — Sport · score final"
+   ],
+   [
+    "b06.jpg",
+    "Prototype — Recharge · le chiffre"
+   ],
+   [
+    "b07.jpg",
+    "Prototype — Recette · couverture"
+   ],
+   [
+    "b08.jpg",
+    "Prototype — Recette · ingrédients"
+   ],
+   [
+    "b09.jpg",
+    "Prototype — Recette · une étape"
+   ],
+   [
+    "b10.jpg",
+    "Prototype — Horoscope · trois signes"
+   ],
+   [
+    "grille.jpg",
+    "La grille des publications de jeudi"
+   ],
+   [
+    "p01.jpg",
+    "Jeudi 1 — Cinéma"
+   ],
+   [
+    "p02.jpg",
+    "Jeudi 2 — Actualité"
+   ],
+   [
+    "p03.jpg",
+    "Jeudi 3 — Sport"
+   ],
+   [
+    "p04.jpg",
+    "Jeudi 4 — Jeu"
+   ],
+   [
+    "p05.jpg",
+    "Jeudi 5 — Carburant"
+   ],
+   [
+    "p06.jpg",
+    "Jeudi 6 — Le ciel"
+   ],
+   [
+    "p07.jpg",
+    "Jeudi 7 — Politique"
+   ],
+   [
+    "p08.jpg",
+    "Jeudi 8 — Météo"
+   ],
+   [
+    "p09.jpg",
+    "Jeudi 9 — Streaming 1/4"
+   ],
+   [
+    "p10.jpg",
+    "Jeudi 10 — Sciences"
+   ],
+   [
+    "p11.jpg",
+    "Jeudi 11 — Télévision"
+   ],
+   [
+    "p12.jpg",
+    "Jeudi 12 — Cuisine"
+   ],
+   [
+    "a07b.jpg",
+    "Streaming 2/4"
+   ],
+   [
+    "a07c.jpg",
+    "Streaming 3/4"
+   ],
+   [
+    "a07d.jpg",
+    "Streaming 4/4"
+   ]
+  ]
  }
 ]
