@@ -17,6 +17,7 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 Le W avec le thème dessous, les crédits à la verticale, un format éditorial pour les sciences.
 
 - PNG — La grille du profil : https://castillet66.github.io/reseaux-pop-v4-2026-12-16/grille.jpg
+- PNG — Politique (des faits, aucun avis) : https://castillet66.github.io/reseaux-pop-v4-2026-12-16/p1.jpg
 - PNG — Cinéma : https://castillet66.github.io/reseaux-pop-v4-2026-12-16/v01.jpg
 - PNG — Actualité : https://castillet66.github.io/reseaux-pop-v4-2026-12-16/v02.jpg
 - PNG — Météo : https://castillet66.github.io/reseaux-pop-v4-2026-12-16/v03.jpg
