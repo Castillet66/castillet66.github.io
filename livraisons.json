@@ -6298,5 +6298,83 @@
     "12 — Cuisine"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-atelier-2026-12-16",
+  "date": "16/12/2026",
+  "titre": "Réseaux sociaux : l'atelier — signature intelligente, sources discrètes, textes des publications (NON publié)",
+  "note": "Signature centrée optiquement et colorée d'après les vrais pixels ; source sur l'image seulement si la place est libre, sinon dans la légende.",
+  "pages": [
+   [
+    "legendes.html",
+    "Les textes des publications (légendes)"
+   ]
+  ],
+  "captures": [
+   [
+    "grille.jpg",
+    "La grille du profil (recadrage Instagram)"
+   ],
+   [
+    "p01.jpg",
+    "1 — Cinéma"
+   ],
+   [
+    "p02.jpg",
+    "2 — Sport"
+   ],
+   [
+    "p03.jpg",
+    "3 — Carburant"
+   ],
+   [
+    "p04.jpg",
+    "4 — Jeu"
+   ],
+   [
+    "p05.jpg",
+    "5 — Actualité"
+   ],
+   [
+    "p06.jpg",
+    "6 — Le ciel"
+   ],
+   [
+    "p07.jpg",
+    "7 — Politique"
+   ],
+   [
+    "p08.jpg",
+    "8 — Streaming (carrousel 1/4)"
+   ],
+   [
+    "p09.jpg",
+    "9 — Météo"
+   ],
+   [
+    "p10.jpg",
+    "10 — Sciences"
+   ],
+   [
+    "p11.jpg",
+    "11 — Télévision"
+   ],
+   [
+    "p12.jpg",
+    "12 — Cuisine"
+   ],
+   [
+    "a07b.jpg",
+    "Streaming 2/4"
+   ],
+   [
+    "a07c.jpg",
+    "Streaming 3/4"
+   ],
+   [
+    "a07d.jpg",
+    "Streaming 4/4"
+   ]
+  ]
  }
 ]
