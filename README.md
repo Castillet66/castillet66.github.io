@@ -12,6 +12,28 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : les publications de jeudi 17 décembre, couleurs variées (NON publié) (16/12/2026)
+
+Couleurs des rubriques du site, pastel ou vives ; météo et télévision de jeudi ; signature placée seule, source loin du logo.
+
+- Les textes des publications (légendes) : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/legendes.html
+- PNG — La grille du profil (recadrage Instagram) : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/grille.jpg
+- PNG — 1 — Cinéma : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p01.jpg
+- PNG — 2 — Actualité : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p02.jpg
+- PNG — 3 — Sport : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p03.jpg
+- PNG — 4 — Jeu : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p04.jpg
+- PNG — 5 — Carburant : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p05.jpg
+- PNG — 6 — Le ciel : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p06.jpg
+- PNG — 7 — Politique : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p07.jpg
+- PNG — 8 — Météo : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p08.jpg
+- PNG — 9 — Streaming (carrousel 1/4) : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p09.jpg
+- PNG — 10 — Sciences : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p10.jpg
+- PNG — 11 — Télévision : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p11.jpg
+- PNG — 12 — Cuisine : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/p12.jpg
+- PNG — Streaming 2/4 : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/a07b.jpg
+- PNG — Streaming 3/4 : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/a07c.jpg
+- PNG — Streaming 4/4 : https://castillet66.github.io/reseaux-atelier-v2-2026-12-16/a07d.jpg
+
 ## Réseaux sociaux : l'atelier — signature intelligente, sources discrètes, textes des publications (NON publié) (16/12/2026)
 
 Signature centrée optiquement et colorée d'après les vrais pixels ; source sur l'image seulement si la place est libre, sinon dans la légende.
