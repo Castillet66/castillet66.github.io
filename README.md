@@ -12,6 +12,20 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la mise en page gardée, la peinture qui change selon le thème (NON publié) (17/12/2026)
+
+Vraies photos quand elles existent et disent vrai, sinon la couleur fixe du thème ; recette peinte avec le vrai plat ; jeu de mots mêlés.
+
+- PNG — Les 15 thèmes, chacun dans son univers : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/planche.jpg
+- PNG — Recette 1/5 : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/r01.jpg
+- PNG — Recette 2/5 : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/r02.jpg
+- PNG — Recette 3/5 — préparer : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/r03.jpg
+- PNG — Recette 4/5 — cuire : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/r04.jpg
+- PNG — Recette 5/5 — mixer et servir : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/r05.jpg
+- PNG — Jeu — le premier mot que vous voyez : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/j01.jpg
+- PNG — Sport — le score, sans case : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/v03.jpg
+- PNG — Sport — handball : https://castillet66.github.io/reseaux-peinture-par-theme-2026-12-17/v02.jpg
+
 ## Réseaux sociaux : un univers par thème — la planche des 15 thèmes (NON publié) (17/12/2026)
 
 Chaque thème garde toujours sa matière et sa couleur ; l'énergie de Werup est commune. Sport : indigo et lime, score sans case.
