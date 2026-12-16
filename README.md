@@ -12,6 +12,20 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : tour 12 — jeu aux mots vraiment cachés, horoscope corrigé, dossier ChatGPT (NON publié) (17/12/2026)
+
+Douze mots dans tous les sens, rien d'évident ; « Semaine » lisible sur le ciel ; le dossier pose la question des variations.
+
+- Le dossier du tour 12 pour ChatGPT (PDF) : https://castillet66.github.io/reseaux-tour12-2026-12-17/werup-dossier-tour-12.pdf
+- PNG — Jeu — le premier mot que vous voyez : https://castillet66.github.io/reseaux-tour12-2026-12-17/j01.jpg
+- PNG — Horoscope — les signes de feu, corrigé : https://castillet66.github.io/reseaux-tour12-2026-12-17/h02.jpg
+- PNG — Un univers par thème : https://castillet66.github.io/reseaux-tour12-2026-12-17/planche.jpg
+- PNG — Recette 1/5 : https://castillet66.github.io/reseaux-tour12-2026-12-17/r01.jpg
+- PNG — 2/5 : https://castillet66.github.io/reseaux-tour12-2026-12-17/r02.jpg
+- PNG — 3/5 : https://castillet66.github.io/reseaux-tour12-2026-12-17/r03.jpg
+- PNG — 4/5 : https://castillet66.github.io/reseaux-tour12-2026-12-17/r04.jpg
+- PNG — 5/5 : https://castillet66.github.io/reseaux-tour12-2026-12-17/r05.jpg
+
 ## Réseaux sociaux : carrousels signés une seule fois, jeu aux mots vraiment cachés (NON publié) (17/12/2026)
 
 La signature n'apparaît que sur la première page de chaque carrousel ; la grille cache ses mots en diagonale et à la verticale.
