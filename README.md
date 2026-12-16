@@ -12,6 +12,28 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : carrousels signés une seule fois, jeu aux mots vraiment cachés (NON publié) (17/12/2026)
+
+La signature n'apparaît que sur la première page de chaque carrousel ; la grille cache ses mots en diagonale et à la verticale.
+
+- PNG — Jeu — le premier mot que vous voyez (mots cachés) : https://castillet66.github.io/reseaux-carrousels-2026-12-17/j01.jpg
+- PNG — Recette 1/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/r01.jpg
+- PNG — Recette 2/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/r02.jpg
+- PNG — Recette 3/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/r03.jpg
+- PNG — Recette 4/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/r04.jpg
+- PNG — Recette 5/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/r05.jpg
+- PNG — Horoscope 1/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/h01.jpg
+- PNG — Horoscope 2/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/h02.jpg
+- PNG — Horoscope 3/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/h03.jpg
+- PNG — Horoscope 4/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/h04.jpg
+- PNG — Horoscope 5/5 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/h05.jpg
+- PNG — Streaming 1/4 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/a07.jpg
+- PNG — Streaming 2/4 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/a07b.jpg
+- PNG — Streaming 3/4 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/a07c.jpg
+- PNG — Streaming 4/4 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/a07d.jpg
+- PNG — Sorties 1/2 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/s01.jpg
+- PNG — Sorties 2/2 : https://castillet66.github.io/reseaux-carrousels-2026-12-17/s02.jpg
+
 ## Réseaux sociaux : la recette dans le vert de l'application, le jeu de Noël, le sport (NON publié) (17/12/2026)
 
 Recette : le dégradé basilic de la page Recettes de Werup, gros plans du vrai plat, accents jaunes ; jeu de mots mêlés ; sport indigo.
