@@ -12,6 +12,14 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : vendredi 18 décembre en vraie taille, v2 (12 marchés dont Le Barcarès) (17/12/2026)
+
+À valider.
+
+- Vendredi en vraie taille : https://castillet66.github.io/reseaux-vendredi-v2-2026-12-17/vendredi.html
+- Dossier tour 14 pour ChatGPT : https://castillet66.github.io/reseaux-vendredi-v2-2026-12-17/werup-dossier-tour-14.pdf
+- PNG — La carte des marchés : https://castillet66.github.io/reseaux-vendredi-v2-2026-12-17/v2-m02-ig.jpg
+
 ## Réseaux sociaux : vendredi 18 décembre en vraie taille (cinéma 12 h, marchés de Noël 17 h) + PDF tour 14 (17/12/2026)
 
 À valider.
