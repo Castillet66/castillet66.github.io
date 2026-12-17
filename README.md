@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux et application : la direction artistique définitive (NON publié) (17/12/2026)
+
+Vitrine, cinéma de dimanche, stories du jour et essai de police dans l’application.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-da-definitive-2026-12-17/da.html
+- PNG — La météo : https://castillet66.github.io/reseaux-da-definitive-2026-12-17/v03.jpg
+
 ## Le dossier du tour 17 pour ChatGPT : une seule voix ? (17/12/2026)
 
 À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
