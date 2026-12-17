@@ -7851,5 +7851,36 @@
     "La première page"
    ]
   ]
+ },
+ {
+  "captures": [
+   [
+    "w3-v08.jpg",
+    "Le sport"
+   ]
+  ],
+  "date": "17/12/2026",
+  "dossier": "reseaux-vitrine-v3-2026-12-17",
+  "note": "Pour samedi 10 h, à valider.",
+  "pages": [
+   [
+    "vitrine.html",
+    "Les dix pages en vraie taille"
+   ]
+  ],
+  "titre": "Réseaux sociaux : la vitrine, version 3 (NON publié)"
+ },
+ {
+  "dossier": "reseaux-chatgpt-tour15-v2-2026-12-17",
+  "date": "17/12/2026",
+  "titre": "Le dossier du tour 15 pour ChatGPT, à jour (version 3 de la vitrine)",
+  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "pages": [
+   [
+    "werup-tour-15.pdf",
+    "Le PDF à envoyer à ChatGPT"
+   ]
+  ],
+  "captures": []
  }
 ]
