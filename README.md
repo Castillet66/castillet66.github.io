@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Le dossier du tour 18 pour ChatGPT : la police de l’application (17/12/2026)
+
+À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+
+- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour18-2026-12-17/werup-tour-18.pdf
+
 ## Réseaux et application : la direction artistique définitive (NON publié) (17/12/2026)
 
 Vitrine, cinéma de dimanche, stories du jour et essai de police dans l’application.
