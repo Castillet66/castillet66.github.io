@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux : toutes les publications, phrases sorties des bandes (NON publié) (17/12/2026)
+
+La version complète et finale de la soirée.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v3-2026-12-17/tout.html
+- PNG — Le solstice : https://castillet66.github.io/reseaux-tout-v3-2026-12-17/a09.jpg
+
 ## Le dossier du tour 20 pour ChatGPT (à jour) (17/12/2026)
 
 À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
