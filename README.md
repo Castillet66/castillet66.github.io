@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la semaine — jeudi programmé, vendredi et samedi à valider (17/12/2026)
+
+Jeudi : météo 8 h, jeu 12 h, télé 18 h 30. Vendredi : Dune 12 h, sorties 17 h. Samedi : carrousel de présentation 10 h.
+
+- La semaine, avec les textes : https://castillet66.github.io/reseaux-semaine-2026-12-17/semaine.html
+- PNG — Samedi — couverture du carrousel de présentation : https://castillet66.github.io/reseaux-semaine-2026-12-17/s1-w01-ig.jpg
+- PNG — Jeudi 18 h 30 — story télé : https://castillet66.github.io/reseaux-semaine-2026-12-17/s1-jeu-tele.jpg
+- PNG — Vendredi — Dune en story : https://castillet66.github.io/reseaux-semaine-2026-12-17/s1-a01s.jpg
+
 ## Réseaux sociaux : jeudi 17 décembre — PROGRAMMÉ (8 h story météo, 12 h jeu de Noël) (17/12/2026)
 
 Fond météo qui suit le temps du jour (aujourd'hui : ciel couvert).
