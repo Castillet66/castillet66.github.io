@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux : une seule règle pour les textes (NON publié) (17/12/2026)
+
+Titres en bande, phrases posées, étiquettes en pastille.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-da-definitive-v3-2026-12-17/da.html
+- PNG — Le cinéma : https://castillet66.github.io/reseaux-da-definitive-v3-2026-12-17/c01.jpg
+
 ## Réseaux : une seule voix, la direction artistique finale (NON publié) (17/12/2026)
 
 Vitrine, météo, télé, cinéma, marchés.
