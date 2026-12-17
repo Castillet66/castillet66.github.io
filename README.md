@@ -19,7 +19,7 @@ Pour samedi 10 h, à valider.
 - Les dix pages en vraie taille : https://castillet66.github.io/reseaux-vitrine-2026-12-17/vitrine.html
 - PNG — La couverture : https://castillet66.github.io/reseaux-vitrine-2026-12-17/w1-v01.jpg
 
-## Werup sur Google Play : la fiche (icône, bannière, 7 captures de la vraie app Android, textes) (17/12/2026)
+## Werup sur Google Play : la fiche (icône, bannière, 7 captures téléphone et 4 tablette de la vraie app Android, textes) (17/12/2026)
 
 Fiche prête ; saisie dès que Google aura validé le compte d'Elevoro.
 
@@ -32,6 +32,10 @@ Fiche prête ; saisie dès que Google aura validé le compte d'Elevoro.
 - PNG — Programme TV : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-5-tv.jpg
 - PNG — Jeux : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-6-jeux.jpg
 - PNG — Sport : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-7-sport.jpg
+- PNG — Tablette : Sortir : https://castillet66.github.io/google-play-fiche-2026-12-17/tablette-1-sortir.jpg
+- PNG — Tablette : Cinéma : https://castillet66.github.io/google-play-fiche-2026-12-17/tablette-2-cinema.jpg
+- PNG — Tablette : Météo : https://castillet66.github.io/google-play-fiche-2026-12-17/tablette-3-meteo.jpg
+- PNG — Tablette : Carburant : https://castillet66.github.io/google-play-fiche-2026-12-17/tablette-4-carburant.jpg
 
 ## Réseaux sociaux : la vitrine, épreuves v2 (carte météo peinte avec le vrai climat 2025) (17/12/2026)
 
