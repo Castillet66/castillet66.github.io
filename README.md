@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : jeudi 17 décembre, version 5 — stories remontées, boules réalistes (NON publié) (17/12/2026)
+
+Story météo : haut exploité, source en bas ; jeu de Noël : boules dessinées en volume.
+
+- Ce qui partira, avec les textes : https://castillet66.github.io/reseaux-publications-v5-2026-12-17/publications.html
+- PNG — 8 h — story météo : https://castillet66.github.io/reseaux-publications-v5-2026-12-17/v5-meteo-story.jpg
+- PNG — 12 h — publication : https://castillet66.github.io/reseaux-publications-v5-2026-12-17/v5-jeu.jpg
+- PNG — 12 h — story : https://castillet66.github.io/reseaux-publications-v5-2026-12-17/v5-jeu-story.jpg
+
 ## Réseaux sociaux : jeudi 17 décembre, version 4 — stories dessinées en 9:16 (NON publié) (17/12/2026)
 
 8 h story météo ; 12 h jeu de Noël en publication + en story ; boules dessinées, sans photo.
