@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la vitrine « Votre quotidien, en grand. » — les épreuves (NON publié) (17/12/2026)
+
+Couverture, cinéma, conclusion, météo, couverture en story.
+
+- Les épreuves en vraie taille : https://castillet66.github.io/reseaux-vitrine-epreuves-2026-12-17/epreuves.html
+- PNG — La couverture : https://castillet66.github.io/reseaux-vitrine-epreuves-2026-12-17/e1-v01.jpg
+
 ## Le dossier du tour 14 pour ChatGPT, COMPLET (avec toutes les validations du 17/12) (17/12/2026)
 
 À ouvrir sur l'iPhone puis « Partager » → ChatGPT.
