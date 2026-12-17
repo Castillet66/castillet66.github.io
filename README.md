@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux : toutes les publications, direction artistique finale et nouveaux formats (NON publié) (17/12/2026)
+
+Stories du jour, nouveaux formats, vitrine, cinéma, marchés, horoscope, recette, jeu, streaming.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-2026-12-17/tout.html
+- PNG — Le chiffre : https://castillet66.github.io/reseaux-tout-2026-12-17/f02.jpg
+
 ## Réseaux : la direction artistique validée, corrections de ChatGPT appliquées (NON publié) (17/12/2026)
 
 Vitrine, météo, télé, cinéma, marchés.
