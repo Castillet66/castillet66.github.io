@@ -12,6 +12,20 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Werup sur Google Play : la fiche (icône, bannière, 7 captures de la vraie app Android, textes) (17/12/2026)
+
+Fiche prête ; saisie dès que Google aura validé le compte d'Elevoro.
+
+- La fiche Google Play, comme sur un téléphone : https://castillet66.github.io/google-play-fiche-2026-12-17/fiche.html
+- PNG — La bannière : https://castillet66.github.io/google-play-fiche-2026-12-17/banniere-1024x500.png
+- PNG — Sortir : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-1-sortir.jpg
+- PNG — Cinéma : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-2-cinema.jpg
+- PNG — Météo : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-3-meteo.jpg
+- PNG — Carburant : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-4-carburant.jpg
+- PNG — Programme TV : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-5-tv.jpg
+- PNG — Jeux : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-6-jeux.jpg
+- PNG — Sport : https://castillet66.github.io/google-play-fiche-2026-12-17/capture-7-sport.jpg
+
 ## Réseaux sociaux : la vitrine, épreuves v2 (carte météo peinte avec le vrai climat 2025) (17/12/2026)
 
 NON publié.

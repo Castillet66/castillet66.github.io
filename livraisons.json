@@ -7735,5 +7735,51 @@
     "La météo"
    ]
   ]
+ },
+ {
+  "dossier": "google-play-fiche-2026-12-17",
+  "date": "17/12/2026",
+  "titre": "Werup sur Google Play : la fiche (icône, bannière, 7 captures de la vraie app Android, textes)",
+  "note": "Fiche prête ; saisie dès que Google aura validé le compte d'Elevoro.",
+  "pages": [
+   [
+    "fiche.html",
+    "La fiche Google Play, comme sur un téléphone"
+   ]
+  ],
+  "captures": [
+   [
+    "banniere-1024x500.png",
+    "La bannière"
+   ],
+   [
+    "capture-1-sortir.jpg",
+    "Sortir"
+   ],
+   [
+    "capture-2-cinema.jpg",
+    "Cinéma"
+   ],
+   [
+    "capture-3-meteo.jpg",
+    "Météo"
+   ],
+   [
+    "capture-4-carburant.jpg",
+    "Carburant"
+   ],
+   [
+    "capture-5-tv.jpg",
+    "Programme TV"
+   ],
+   [
+    "capture-6-jeux.jpg",
+    "Jeux"
+   ],
+   [
+    "capture-7-sport.jpg",
+    "Sport"
+   ]
+  ]
  }
 ]
