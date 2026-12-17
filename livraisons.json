@@ -7882,5 +7882,36 @@
    ]
   ],
   "captures": []
+ },
+ {
+  "dossier": "reseaux-vitrine-v4-2026-12-17",
+  "date": "17/12/2026",
+  "titre": "Réseaux sociaux : la vitrine, version 4 (NON publié)",
+  "note": "Pour samedi 10 h, à valider.",
+  "pages": [
+   [
+    "vitrine.html",
+    "Les dix pages en vraie taille"
+   ]
+  ],
+  "captures": [
+   [
+    "w4-v08.jpg",
+    "Le sport"
+   ]
+  ]
+ },
+ {
+  "dossier": "reseaux-chatgpt-tour16-2026-12-17",
+  "date": "17/12/2026",
+  "titre": "Le dossier du tour 16 pour ChatGPT : la direction artistique définitive",
+  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "pages": [
+   [
+    "werup-tour-16.pdf",
+    "Le PDF à envoyer à ChatGPT"
+   ]
+  ],
+  "captures": []
  }
 ]
