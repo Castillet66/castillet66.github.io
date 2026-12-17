@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux : toutes les publications, corrections de ChatGPT appliquées (NON publié) (18/12/2026)
+
+Chiffre seul, écrans avec Lyon, sources à 32 px, cinéma en rose, jeu sans boules, pas de recette sans photos d’étapes.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v4-2026-12-18/tout.html
+- PNG — Les preuves : https://castillet66.github.io/reseaux-tout-v4-2026-12-18/f03.jpg
+
 ## Réseaux : toutes les publications, phrases sorties des bandes (NON publié) (17/12/2026)
 
 La version complète et finale de la soirée.
