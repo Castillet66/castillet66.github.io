@@ -12,6 +12,19 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Le dossier du tour 20 pour ChatGPT (à jour) (17/12/2026)
+
+À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+
+- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour20-v2-2026-12-17/werup-tour-20.pdf
+
+## Réseaux : toutes les publications, bandes à la forme du logo (NON publié) (17/12/2026)
+
+Stories, formats, vitrine, cinéma, marchés, solstice, horoscope, recette, jeux, actualité, route, sorties, streaming.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v2-2026-12-17/tout.html
+- PNG — Le chiffre : https://castillet66.github.io/reseaux-tout-v2-2026-12-17/f02.jpg
+
 ## Le dossier du tour 20 pour ChatGPT : tout le fil et les nouveaux formats (17/12/2026)
 
 À ouvrir sur l’iPhone puis « Partager » → ChatGPT.

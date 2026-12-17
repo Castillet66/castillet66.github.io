@@ -8055,5 +8055,36 @@
    ]
   ],
   "captures": []
+ },
+ {
+  "dossier": "reseaux-tout-v2-2026-12-17",
+  "date": "17/12/2026",
+  "titre": "Réseaux : toutes les publications, bandes à la forme du logo (NON publié)",
+  "note": "Stories, formats, vitrine, cinéma, marchés, solstice, horoscope, recette, jeux, actualité, route, sorties, streaming.",
+  "pages": [
+   [
+    "tout.html",
+    "Tout, en vraie taille"
+   ]
+  ],
+  "captures": [
+   [
+    "f02.jpg",
+    "Le chiffre"
+   ]
+  ]
+ },
+ {
+  "dossier": "reseaux-chatgpt-tour20-v2-2026-12-17",
+  "date": "17/12/2026",
+  "titre": "Le dossier du tour 20 pour ChatGPT (à jour)",
+  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "pages": [
+   [
+    "werup-tour-20.pdf",
+    "Le PDF à envoyer à ChatGPT"
+   ]
+  ],
+  "captures": []
  }
 ]
