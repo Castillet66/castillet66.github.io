@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Le dossier du tour 15 pour ChatGPT : vérifier la vitrine avant samedi (17/12/2026)
+
+À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+
+- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour15-2026-12-17/werup-tour-15.pdf
+- PNG — La première page : https://castillet66.github.io/reseaux-chatgpt-tour15-2026-12-17/apercu.jpg
+
 ## Réseaux sociaux : la vitrine, pages 7 à 10 refaites (NON publié) (17/12/2026)
 
 Pages 7 à 10 refaites. Pour samedi 10 h, à valider.
