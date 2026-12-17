@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : chaque visuel en VRAIE TAILLE de téléphone (jeudi, vendredi) (17/12/2026)
+
+Une image par écran, à faire défiler.
+
+- En vraie taille, à faire défiler : https://castillet66.github.io/reseaux-plein-ecran-2026-12-17/index-plein-ecran.html
+- PNG — Story « Ce soir », images agrandies : https://castillet66.github.io/reseaux-plein-ecran-2026-12-17/p1-tele-story.jpg
+
 ## Réseaux sociaux : la semaine — jeudi programmé, vendredi et samedi à valider (17/12/2026)
 
 Jeudi : météo 8 h, jeu 12 h, télé 18 h 30. Vendredi : Dune 12 h, sorties 17 h. Samedi : carrousel de présentation 10 h.
