@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la vitrine « Votre quotidien, en grand. », 10 pages (NON publié) (17/12/2026)
+
+Pour samedi 10 h, à valider.
+
+- Les dix pages en vraie taille : https://castillet66.github.io/reseaux-vitrine-2026-12-17/vitrine.html
+- PNG — La couverture : https://castillet66.github.io/reseaux-vitrine-2026-12-17/w1-v01.jpg
+
 ## Werup sur Google Play : la fiche (icône, bannière, 7 captures de la vraie app Android, textes) (17/12/2026)
 
 Fiche prête ; saisie dès que Google aura validé le compte d'Elevoro.
