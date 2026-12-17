@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : vendredi 18 décembre en vraie taille, v3 (17/12/2026)
+
+Cinéma sans trait ; marchés : sélection en photos, de Strasbourg à Marseille.
+
+- Vendredi en vraie taille : https://castillet66.github.io/reseaux-vendredi-v3-2026-12-17/vendredi.html
+- PNG — Metz : https://castillet66.github.io/reseaux-vendredi-v3-2026-12-17/v3-m02-ig.jpg
+
 ## Réseaux sociaux : vendredi 18 décembre en vraie taille, v2 (12 marchés dont Le Barcarès) (17/12/2026)
 
 À valider.
