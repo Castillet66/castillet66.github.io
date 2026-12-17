@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la vitrine, épreuves v2 (carte météo peinte avec le vrai climat 2025) (17/12/2026)
+
+NON publié.
+
+- Les épreuves en vraie taille : https://castillet66.github.io/reseaux-vitrine-epreuves-v2-2026-12-17/epreuves.html
+- PNG — La météo : https://castillet66.github.io/reseaux-vitrine-epreuves-v2-2026-12-17/e2-v03.jpg
+
 ## Réseaux sociaux : la vitrine « Votre quotidien, en grand. » — les épreuves (NON publié) (17/12/2026)
 
 Couverture, cinéma, conclusion, météo, couverture en story.
