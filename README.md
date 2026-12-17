@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : vendredi 18 décembre en vraie taille (cinéma 12 h, marchés de Noël 17 h) + PDF tour 14 (17/12/2026)
+
+À valider.
+
+- Vendredi en vraie taille : https://castillet66.github.io/reseaux-vendredi-2026-12-17/vendredi.html
+- Le dossier du tour 14 pour ChatGPT : https://castillet66.github.io/reseaux-vendredi-2026-12-17/werup-dossier-tour-14.pdf
+- PNG — 12 h — cinéma : https://castillet66.github.io/reseaux-vendredi-2026-12-17/v1-c01-ig.jpg
+- PNG — 17 h — la carte des marchés : https://castillet66.github.io/reseaux-vendredi-2026-12-17/v1-m02-ig.jpg
+
 ## Réseaux sociaux : chaque visuel en VRAIE TAILLE de téléphone (jeudi, vendredi) (17/12/2026)
 
 Une image par écran, à faire défiler.

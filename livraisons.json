@@ -7597,5 +7597,31 @@
     "Story « Ce soir », images agrandies"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-vendredi-2026-12-17",
+  "date": "17/12/2026",
+  "titre": "Réseaux sociaux : vendredi 18 décembre en vraie taille (cinéma 12 h, marchés de Noël 17 h) + PDF tour 14",
+  "note": "À valider.",
+  "pages": [
+   [
+    "vendredi.html",
+    "Vendredi en vraie taille"
+   ],
+   [
+    "werup-dossier-tour-14.pdf",
+    "Le dossier du tour 14 pour ChatGPT"
+   ]
+  ],
+  "captures": [
+   [
+    "v1-c01-ig.jpg",
+    "12 h — cinéma"
+   ],
+   [
+    "v1-m02-ig.jpg",
+    "17 h — la carte des marchés"
+   ]
+  ]
  }
 ]
