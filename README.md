@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Le dossier du tour 17 pour ChatGPT : une seule voix ? (17/12/2026)
+
+À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+
+- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour17-2026-12-17/werup-tour-17.pdf
+
 ## Le dossier du tour 16 pour ChatGPT : la direction artistique définitive (17/12/2026)
 
 À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
