@@ -7527,5 +7527,31 @@
     "12 h — story"
    ]
   ]
+ },
+ {
+  "dossier": "reseaux-publications-v6-2026-12-17",
+  "date": "17/12/2026",
+  "titre": "Réseaux sociaux : jeudi 17 décembre — PROGRAMMÉ (8 h story météo, 12 h jeu de Noël)",
+  "note": "Fond météo qui suit le temps du jour (aujourd'hui : ciel couvert).",
+  "pages": [
+   [
+    "publications.html",
+    "Ce qui partira, avec les textes"
+   ]
+  ],
+  "captures": [
+   [
+    "v6-meteo-story.jpg",
+    "8 h — story météo"
+   ],
+   [
+    "v6-jeu.jpg",
+    "12 h — publication"
+   ],
+   [
+    "v6-jeu-story.jpg",
+    "12 h — story"
+   ]
+  ]
  }
 ]
