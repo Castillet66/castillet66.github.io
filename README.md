@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux sociaux : la vitrine, pages 7 à 10 refaites (NON publié) (17/12/2026)
+
+Pages 7 à 10 refaites. Pour samedi 10 h, à valider.
+
+- Les dix pages en vraie taille : https://castillet66.github.io/reseaux-vitrine-v2-2026-12-17/vitrine.html
+- PNG — La page 7, le mur d’affiches : https://castillet66.github.io/reseaux-vitrine-v2-2026-12-17/w2-v07.jpg
+
 ## Réseaux sociaux : la vitrine « Votre quotidien, en grand. », 10 pages (NON publié) (17/12/2026)
 
 Pour samedi 10 h, à valider.
