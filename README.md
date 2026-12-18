@@ -21,7 +21,7 @@ Strasbourg dans les marchés, plaque floutée, carburant, streaming du jour, l�
 
 ## La barre de l'app iPhone — aujourd'hui / 1.7 (18/12/2026)
 
-Verre « clair », goutte d'eau, pilule sans contour ; simulateur, NON publié.
+Verre « clair », goutte d'eau en mouvement (vidéos), pilule sans contour ; simulateur, NON publié.
 
 - Avant / après : https://castillet66.github.io/barre-du-bas-2026-12-18/index.html
 - PNG — Aujourd'hui / 1.7 : https://castillet66.github.io/barre-du-bas-2026-12-18/barre-1-7.png
