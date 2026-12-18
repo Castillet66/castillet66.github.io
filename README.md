@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux — les publications du week-end, haute définition (18/12/2026)
+
+Les fichiers exacts qui partiront : vitrine (samedi midi), cinéma (dimanche midi), météo de 8 h, horoscope. Rien n'est publié.
+
+- Les publications du week-end : https://castillet66.github.io/reseaux-weekend-2026-12-18/tout.html
+
 ## Réseaux : tout, après le tour 23 (vitrine prête, marchés publiés) (18/12/2026)
 
 Strasbourg dans les marchés, plaque floutée, carburant, streaming du jour, l’image d’abord.
