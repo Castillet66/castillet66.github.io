@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## La barre du bas — avant / après (18/12/2026)
+
+L'app 1.7 (le vrai verre) et l'app actuelle dès la mise en ligne ; simulateur et banc, NON publié.
+
+- Avant / après : https://castillet66.github.io/barre-du-bas-2026-12-18/index.html
+- PNG — La planche avant / après : https://castillet66.github.io/barre-du-bas-2026-12-18/barre-avant-apres.png
+
 ## Sport de l'accueil — les grandes affiches (version finale) (18/12/2026)
 
 Les vrais matchs du week-end, les photos d'action détourées ; rendu du vrai composant (NON publié).

@@ -8302,5 +8302,23 @@
       ]
     ],
     "captures": []
+  },
+  {
+    "dossier": "barre-du-bas-2026-12-18",
+    "date": "18/12/2026",
+    "titre": "La barre du bas — avant / après",
+    "note": "L'app 1.7 (le vrai verre) et l'app actuelle dès la mise en ligne ; simulateur et banc, NON publié.",
+    "pages": [
+      [
+        "index.html",
+        "Avant / après"
+      ]
+    ],
+    "captures": [
+      [
+        "barre-avant-apres.png",
+        "La planche avant / après"
+      ]
+    ]
   }
 ]
