@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux : tout, à jour (logo discret, stories) (NON publié) (18/12/2026)
+
+
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v9-2026-12-18/tout.html
+- PNG — Avengers : https://castillet66.github.io/reseaux-tout-v9-2026-12-18/f04.jpg
+
 ## Réseaux : l’image d’abord corrigée (NON publié) (18/12/2026)
 
 Dune recadré, question seule, voile au juste nécessaire.
