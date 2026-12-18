@@ -19,12 +19,13 @@ Strasbourg dans les marchés, plaque floutée, carburant, streaming du jour, l�
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v10-2026-12-18/tout.html
 - PNG — Strasbourg : https://castillet66.github.io/reseaux-tout-v10-2026-12-18/m01b.jpg
 
-## La barre du bas — avant / après (18/12/2026)
+## La barre de l'app iPhone — aujourd'hui / 1.7 (18/12/2026)
 
-L'app 1.7 (le vrai verre) et l'app actuelle dès la mise en ligne ; simulateur et banc, NON publié.
+Verre « clair », goutte d'eau, pilule sans contour ; simulateur, NON publié.
 
 - Avant / après : https://castillet66.github.io/barre-du-bas-2026-12-18/index.html
-- PNG — La planche avant / après : https://castillet66.github.io/barre-du-bas-2026-12-18/barre-avant-apres.png
+- PNG — Aujourd'hui / 1.7 : https://castillet66.github.io/barre-du-bas-2026-12-18/barre-1-7.png
+- PNG — Première planche (dépassée) : https://castillet66.github.io/barre-du-bas-2026-12-18/barre-avant-apres.png
 
 ## Sport de l'accueil — les grandes affiches (version finale) (18/12/2026)
 
