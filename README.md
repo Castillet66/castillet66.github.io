@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux : après le tour 21 de ChatGPT (NON publié) (18/12/2026)
+
+Météo de demain, vitrine, cinéma de midi, marchés de 17 h corrigés.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v6-2026-12-18/tout.html
+- PNG — La vitrine : https://castillet66.github.io/reseaux-tout-v6-2026-12-18/v01.jpg
+
 ## Le dossier du tour 21 pour ChatGPT : la passe finale (18/12/2026)
 
 À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
