@@ -1,10 +1,10 @@
 /* Aperçus « À vous de jouer » — données réelles de Werup (registre des jeux, barème des jetons). */
 window.JEUX = [
-  { id: "mot", nom: "Werup Mot", promesse: "Six essais pour un mot mystère.", etat: "Mot du jour · 2 min", jetons: 25, fond: "#EDB733", encre: "#241A00", douce: "rgba(36,26,0,.74)" },
-  { id: "connect", nom: "Werup Connect", promesse: "Seize mots. Trouvez les liens.", etat: "4 familles · 3 min", jetons: 30, fond: "#5938E8", encre: "#FFFFFF", douce: "rgba(255,255,255,.82)" },
-  { id: "jackpot", nom: "Werup Jackpot", promesse: "Alignez trois symboles pareils.", etat: "3 chances par jour", jetons: 100, fond: "#C52C36", encre: "#FFFFFF", douce: "rgba(255,255,255,.84)" },
-  { id: "intrus", nom: "L’Intrus", promesse: "Même mot pour tous, sauf un ou deux.", etat: "À plusieurs · 25 min", jetons: 10, fond: "#57D297", encre: "#08301C", douce: "rgba(8,48,28,.76)" },
-  { id: "qsj", nom: "Qui suis-je ?", promesse: "Devinez le mot sur votre front.", etat: "En famille · 20 min", jetons: 10, fond: "#41A3F5", encre: "#0A2540", douce: "rgba(10,37,64,.76)" },
+  { id: "mot", nom: "Werup Mot", promesse: "Six essais pour un mot mystère.", etat: "Mot du jour · 2 min", jetons: 25, fond: "#613001", encre: "#FFFFFF", douce: "rgba(255,255,255,.86)" },
+  { id: "connect", nom: "Werup Connect", promesse: "Seize mots. Trouvez les liens.", etat: "4 familles · 3 min", jetons: 30, fond: "#1F1254", encre: "#FFFFFF", douce: "rgba(255,255,255,.86)" },
+  { id: "jackpot", nom: "Werup Jackpot", promesse: "Alignez trois symboles pareils.", etat: "3 chances par jour", jetons: 100, fond: "#450A18", encre: "#FFFFFF", douce: "rgba(255,255,255,.86)" },
+  { id: "intrus", nom: "L’Intrus", promesse: "Même mot pour tous, sauf un ou deux.", etat: "À plusieurs · 25 min", jetons: 10, fond: "#0D402F", encre: "#FFFFFF", douce: "rgba(255,255,255,.86)" },
+  { id: "qsj", nom: "Qui suis-je ?", promesse: "Devinez le mot sur votre front.", etat: "En famille · 20 min", jetons: 10, fond: "#0F2B52", encre: "#FFFFFF", douce: "rgba(255,255,255,.86)" },
 ];
 /* Le jeu du jour : un par jour, à tour de rôle (date de Paris) ; ?jour=+1 montre celui de demain. */
 window.jeuDuJour = function () {

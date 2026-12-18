@@ -11,7 +11,8 @@ a { color: inherit; text-decoration: none; }
 .titre-rangee h2 { margin: 0; font-size: 22px; font-weight: 800; line-height: 1.12; letter-spacing: normal; }
 .titre-rangee h2::after { content: ""; display: inline-block; width: .42em; height: .42em; margin-left: .34em; border-top: .11em solid rgba(255,255,255,.55); border-right: .11em solid rgba(255,255,255,.55); transform: translateY(-.1em) rotate(45deg); border-radius: 1px; }
 @media (min-width: 768px) { .titre-rangee { margin-bottom: 26px; } .titre-rangee h2 { font-size: clamp(22px, calc(12px + 1.3vw), 28px); } }
-.puce { display: inline-flex; align-items: center; gap: 4px; height: 24px; padding: 0 9px 0 5px; border-radius: 999px; font-size: 12.5px; font-weight: 650; letter-spacing: -.01em; white-space: nowrap; font-variant-numeric: tabular-nums; background: color-mix(in srgb, var(--encre) 14%, transparent); color: var(--encre); }
+.puce { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px 0 6px; border-radius: 999px; font-size: 14px; font-weight: 650; letter-spacing: -.01em; white-space: nowrap; font-variant-numeric: tabular-nums; background: rgba(255,255,255,.14); color: #fff; }
+.puce svg { width: 19px; height: 19px; }
 .jouer { display: inline-flex; align-items: center; gap: 7px; height: 42px; padding: 0 20px 0 17px; border-radius: 999px; background: #fff; color: #111; font-size: 16px; font-weight: 700; white-space: nowrap; }
 .jouer::before { content: ""; width: 0; height: 0; border-left: 11px solid #111; border-top: 7px solid transparent; border-bottom: 7px solid transparent; border-radius: 1px; }
 video, img.pose { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
@@ -22,3 +23,6 @@ video { opacity: 0; transition: opacity .35s ease; }
 .barre-apercu a[aria-current] { background: #fff; color: #111; }
 .barre-apercu .demain { color: rgba(255,255,255,.9); }
 @media (prefers-reduced-motion: reduce) { video { display: none; } }
+
+/* le liseré des grandes cartes (comme Apple TV) */
+.une::after, .petite::after, .tuile::after, .scene::after { content: ""; position: absolute; inset: 0; z-index: 4; border-radius: inherit; pointer-events: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.16); }
