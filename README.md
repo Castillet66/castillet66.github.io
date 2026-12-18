@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux : toutes les corrections du tour 21 (NON publié) (18/12/2026)
+
+Vitrine, marchés de nuit, jeux, horoscope, actualité, route, streaming.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v7-2026-12-18/tout.html
+- PNG — Les marchés de nuit : https://castillet66.github.io/reseaux-tout-v7-2026-12-18/m01.jpg
+
 ## Réseaux : après le tour 21 de ChatGPT (NON publié) (18/12/2026)
 
 Météo de demain, vitrine, cinéma de midi, marchés de 17 h corrigés.
