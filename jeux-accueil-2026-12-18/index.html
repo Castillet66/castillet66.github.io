@@ -12,7 +12,7 @@ body { padding: calc(env(safe-area-inset-top) + 28px) 0 60px; }
 h1 { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -.01em; }
 .chapo { margin: 10px 0 26px; font-size: 16px; line-height: 1.45; color: rgba(255,255,255,.72); }
 .choix { display: grid; gap: 18px; }
-@media (min-width: 820px) { .choix { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 820px) { .choix { grid-template-columns: repeat(2, 1fr); } }
 .prop { display: block; overflow: hidden; border-radius: 24px; background: #1c1c1e; }
 .prop img { display: block; width: 100%; aspect-ratio: 9 / 11; object-fit: cover; object-position: 50% 0; }
 .prop .txt { padding: 16px 18px 20px; }
@@ -26,15 +26,14 @@ h1 { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -.01em; }
 <body>
 <div class="colonne">
   <h1>À vous de jouer</h1>
-  <p class="chapo">Trois façons de montrer les cinq jeux sur l'accueil, avec leurs vraies vidéos. Ouvrez chacune, faites défiler, laissez vivre. En bas de chaque page, « Demain » montre le jeu du jour suivant.</p>
+  <p class="chapo">Deux façons de montrer les cinq jeux sur l'accueil, avec les nouvelles images (les vidéos animées suivront, faites à partir d'elles). En bas de chaque page, « Demain » montre le jeu du jour suivant.</p>
   <div class="choix" id="choix"></div>
   <p class="note">Aperçu de travail, rien n'est publié. Les textes, les durées et les jetons sont ceux de l'application.</p>
 </div>
 <script>
 const P = [
-  { k: "c", t: "La mosaïque", d: "Le jeu du jour en grand, qui vit en boucle ; les quatre autres en carrés dessous. Les cinq se voient d'un coup, rien à faire glisser. Le Sport, plus haut, a déjà « grande carte + rangée » : ici, une autre forme, et la page garde son rythme.", conseil: true },
-  { k: "b", t: "La scène", d: "Une grande scène où les cinq jeux se succèdent : chaque vidéo joue puis laisse la place au suivant, comme le grand bandeau d'Apple TV. La plus spectaculaire ; on peut aussi faire glisser." },
-  { k: "a", t: "La une", d: "Le jeu du jour en grande carte qui vit en boucle, puis les quatre autres en petite rangée à faire glisser. Le plus proche de la structure du Sport." },
+  { k: "b", t: "La scène", d: "Une seule carte, à la taille des grandes cartes d'Apple TV : les cinq jeux s'y succèdent, le jeu du jour d'abord. Le moins de place sur l'accueil, et tous les jeux vivent. On peut aussi faire glisser.", conseil: true },
+  { k: "a", t: "La une", d: "Le jeu du jour en grande carte, puis les quatre autres en rangée. La même figure que le Sport, juste au-dessus." },
 ];
 document.getElementById("choix").innerHTML = P.map((p) => `<a class="prop" href="${p.k}.html"><img src="vignette-${p.k}.jpg" alt=""><span class="txt" style="display:block">
   <span class="lettre">Proposition ${p.k.toUpperCase()}</span><h2>${p.t}</h2><p>${p.d}</p>${p.conseil ? '<span class="conseil">Ma recommandation</span>' : ""}</span></a>`).join("");

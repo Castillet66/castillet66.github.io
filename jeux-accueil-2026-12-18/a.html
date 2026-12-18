@@ -9,9 +9,9 @@
 <style>
 /* A — LA UNE : une grande carte, le jeu du jour, vivante en boucle ; les quatre autres dessous. */
 .jeux { display: block; }
-.une { position: relative; display: block; overflow: hidden; isolation: isolate; aspect-ratio: 4 / 5; border-radius: 26px; background: var(--fond); color: var(--encre); clip-path: inset(0 round 26px); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
+.une { position: relative; display: block; overflow: hidden; isolation: isolate; aspect-ratio: 8 / 9; border-radius: 26px; background: var(--fond); color: var(--encre); clip-path: inset(0 round 26px); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
 .une:active { transform: scale(.985); }
-.une video, .une img.pose { object-position: 50% 42%; }
+.une video, .une img.pose { object-position: 50% 30%; }
 .une .voile { position: absolute; inset: 46% 0 0; z-index: 1; background: linear-gradient(180deg, color-mix(in srgb, var(--fond) 0%, transparent), color-mix(in srgb, var(--fond) 82%, transparent) 58%, color-mix(in srgb, var(--fond) 96%, transparent)); }
 .une .haut { position: absolute; z-index: 2; top: 16px; left: 16px; right: 16px; display: flex; justify-content: space-between; align-items: center; }
 .oeil { display: inline-flex; align-items: center; height: 26px; padding: 0 11px; border-radius: 999px; font-size: 13px; font-weight: 700; background: rgba(255,255,255,.14); color: #fff; }
@@ -26,7 +26,7 @@
 .autres::-webkit-scrollbar { display: none; }
 .petite { position: relative; flex: none; display: block; overflow: hidden; width: 150px; aspect-ratio: 3 / 4; border-radius: 18px; background: var(--fond); color: var(--encre); scroll-snap-align: start; clip-path: inset(0 round 18px); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
 .petite:active { transform: scale(.97); }
-.petite img.pose { object-position: 50% 45%; }
+.petite img.pose { object-position: 50% 28%; }
 .petite .voile { position: absolute; inset: 55% 0 0; background: linear-gradient(180deg, color-mix(in srgb, var(--fond) 0%, transparent), color-mix(in srgb, var(--fond) 92%, transparent) 70%); }
 .petite .bas { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 12px 12px; }
 .petite .nom { display: block; font-size: 16px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; }
@@ -60,25 +60,14 @@ const autres = JEUX.filter((_, i) => i !== i0);
 const vars = (j) => `--fond:${j.fond};--encre:${j.encre}`;
 document.getElementById("jeux").innerHTML =
   `<a class="une" href="#" style="${vars(une)}" aria-label="${une.nom} — ${une.promesse} ${une.etat}">
-     <img class="pose" src="media/${une.id}.webp" alt="">
-     <video muted playsinline preload="auto" src="media/${une.id}.mp4"></video>
+     <img class="pose" src="kv/${une.id}.webp" alt="">
      <span class="voile"></span>
      <span class="bas"><span class="surtitre">Jeu du jour</span><span class="nom">${une.nom}</span><span class="promesse">${une.promesse}</span>
-       <span class="ligne">${puce(une)}<span class="jouer">Jouer</span></span></span>
+       <span class="ligne"><span class="etat">${une.etat}</span><span class="jouer">Jouer</span></span></span>
    </a>
    <div class="autres">${autres.map((j) => `<a class="petite" href="#" style="${vars(j)}">
-       <img class="pose" src="media/${j.id}.webp" alt="" loading="lazy"><span class="voile"></span>
+       <img class="pose" src="kv/${j.id}.webp" alt="" loading="lazy"><span class="voile"></span>
        <span class="bas"><span class="nom">${j.nom}</span><span class="etat">${j.etat}</span></span></a>`).join("")}</div>`;
-/* La une vit en boucle tant qu'on la voit : une lecture, une respiration d'une seconde, une autre. */
-const carte = document.querySelector(".une"), v = carte.querySelector("video");
-let vue = false, t = null;
-const jouer = () => { if (!vue || document.hidden) return; if (v.ended) v.currentTime = 0; v.play().then(() => carte.setAttribute("data-joue", "")).catch(() => {}); };
-v.addEventListener("ended", () => { carte.removeAttribute("data-joue"); t = setTimeout(jouer, 1100); });
-new IntersectionObserver(([e]) => {
-  const avant = vue; vue = e.intersectionRatio >= 0.6;
-  if (vue && !avant) { clearTimeout(t); t = setTimeout(jouer, 350); }
-  if (!vue && e.intersectionRatio < 0.3) { clearTimeout(t); v.pause(); }
-}, { threshold: [0, 0.3, 0.6, 1] }).observe(carte);
 </script>
 </body>
 </html>

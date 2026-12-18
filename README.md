@@ -32,12 +32,11 @@ Les vrais matchs du week-end, les photos d'action détourées ; rendu du vrai co
 
 - La version finale : https://castillet66.github.io/sport-grandes-affiches-2026-12-18/index.html
 
-## À vous de jouer — trois propositions, nouveaux décors (NON publié) (18/12/2026)
+## À vous de jouer — B « La scène » compacte, A « La une » (NON publié) (18/12/2026)
 
-Les cinq jeux sur l'accueil : décors vivants (dégradés, reliefs de lumière, grain), vidéos recomposées, liseré, jetons soignés. A « La une », B « La scène », C « La mosaïque » (recommandée).
+Nouvelles images (outil externe), décor à l'arrière, objets au premier plan ; vidéos à suivre. B recommandée.
 
-- Les trois propositions : https://castillet66.github.io/jeux-accueil-2026-12-18/index.html
-- C · La mosaïque : https://castillet66.github.io/jeux-accueil-2026-12-18/c.html
+- Les deux propositions : https://castillet66.github.io/jeux-accueil-2026-12-18/index.html
 - B · La scène : https://castillet66.github.io/jeux-accueil-2026-12-18/b.html
 - A · La une : https://castillet66.github.io/jeux-accueil-2026-12-18/a.html
 

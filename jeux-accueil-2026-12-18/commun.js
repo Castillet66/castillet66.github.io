@@ -19,7 +19,7 @@ window.puce = (j) => `<span class="puce" style="--encre:${j.encre}">${window.JET
 window.barre = function (actif) {
   const b = document.createElement("nav");
   b.className = "barre-apercu";
-  b.innerHTML = ["a", "b", "c"].map((k) => `<a href="${k}.html${location.search}" ${k === actif ? 'aria-current="page"' : ""}>${k.toUpperCase()}</a>`).join("") +
+  b.innerHTML = ["b", "a"].map((k) => `<a href="${k}.html${location.search}" ${k === actif ? 'aria-current="page"' : ""}>${k.toUpperCase()}</a>`).join("") +
     `<a class="demain" href="?jour=${Number(new URLSearchParams(location.search).get("jour") || 0) + 1}">Demain ›</a>`;
   document.body.prepend(b);
 };
