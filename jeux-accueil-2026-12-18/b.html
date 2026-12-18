@@ -13,13 +13,13 @@
 .piste { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
 .piste::-webkit-scrollbar { display: none; }
 .plan { position: relative; flex: none; display: block; width: 100%; aspect-ratio: 8 / 9; overflow: hidden; scroll-snap-align: center; scroll-snap-stop: always; background: var(--fond); color: #fff; }
-.plan img.pose { object-position: 50% 30%; }
+.plan img.pose, .plan video { object-position: 50% 30%; }
 .plan .voile { position: absolute; inset: 50% 0 0; background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--fond) 78%, transparent) 58%, var(--fond)); }
 .plan .bas { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 20px 20px; display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; }
 .plan .oeil { display: block; font-size: 13px; font-weight: 700; color: rgba(255,255,255,.8); }
 .plan .nom { display: block; margin-top: 3px; font-size: 30px; font-weight: 800; line-height: 1.04; letter-spacing: -.015em; }
 .plan .promesse { display: block; margin-top: 5px; font-size: 15px; font-weight: 550; line-height: 1.3; color: rgba(255,255,255,.88); }
-.plan .jouer { height: 40px; padding: 0 18px 0 15px; font-size: 15px; flex: none; }
+.plan .jouer { height: 44px; padding: 0 21px 0 18px; font-size: 17px; flex: none; }
 /* les fils du haut : un par jeu, celui qui joue se remplit — on sait combien il y en a et lequel on voit */
 .fils { position: absolute; z-index: 5; top: 12px; left: 14px; right: 14px; display: flex; gap: 5px; pointer-events: none; }
 .fils i { flex: 1; height: 3px; border-radius: 999px; background: rgba(255,255,255,.32); overflow: hidden; }
@@ -27,7 +27,7 @@
 .scene::after { content: ""; position: absolute; inset: 0; z-index: 4; border-radius: inherit; pointer-events: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.16); }
 @media (min-width: 768px) {
   .plan { aspect-ratio: 21 / 9; }
-  .plan img.pose { inset: 0 auto 0 0; width: 52%; object-position: 50% 30%; }
+  .plan img.pose, .plan video { inset: 0 auto 0 0; width: 54%; object-position: 50% 28%; }
   .plan .voile { inset: 0 0 0 30%; background: linear-gradient(90deg, transparent, var(--fond) 38%); }
   .plan .bas { inset: 0 0 0 auto; width: 48%; flex-direction: column; align-items: flex-start; justify-content: center; padding: 0 48px; }
   .plan .nom { font-size: clamp(36px, 4vw, 56px); }
@@ -48,20 +48,22 @@ const i0 = jeuDuJour();
 const ordre = JEUX.map((_, k) => JEUX[(i0 + k) % JEUX.length]);
 const piste = document.getElementById("piste"), fils = document.getElementById("fils");
 piste.innerHTML = ordre.map((j, k) => `<a class="plan" href="#" style="--fond:${j.fond}" aria-label="${j.nom} — ${j.promesse}">
-  <img class="pose" src="kv/${j.id}.webp" alt=""><span class="voile"></span>
+  <img class="pose" src="media/${j.id}.webp" alt=""><video muted playsinline preload="${k < 2 ? "auto" : "none"}" src="media/${j.id}.mp4"></video><span class="voile"></span>
   <span class="bas"><span><span class="oeil">${k === 0 ? "Jeu du jour" : j.etat}</span><span class="nom">${j.nom}</span><span class="promesse">${j.promesse}</span></span><span class="jouer">Jouer</span></span></a>`).join("");
 fils.innerHTML = ordre.map(() => "<i></i>").join("");
 const plans = [...piste.children], barres = [...fils.children];
-const DUREE = 5200; let actif = 0, ecoule = 0, dernier = null, vue = false, repos = 0;
-const marquer = (k) => { actif = k; ecoule = 0; barres.forEach((b, n) => b.style.setProperty("--p", n < k ? "100%" : "0%")); };
+let actif = 0, vue = false;
+const video = (k) => plans[k].querySelector("video");
+const marquer = (k) => { plans.forEach((p, n) => { if (n !== k) { const v = video(n); v.pause(); p.removeAttribute("data-joue"); if (v.readyState) v.currentTime = 0; } }); actif = k; barres.forEach((b, n) => b.style.setProperty("--p", n < k ? "100%" : "0%")); jouer(); };
+const jouer = () => { if (!vue || document.hidden) return; const k = actif, v = video(k); const s = video((k + 1) % plans.length); s.preload = "auto"; v.play().then(() => plans[k].setAttribute("data-joue", "")).catch(() => {}); };
 const suivant = () => { const s = (actif + 1) % plans.length; if (s === 0) { piste.style.transition = "opacity .28s"; piste.style.opacity = "0"; setTimeout(() => { piste.scrollTo({ left: 0, behavior: "instant" }); marquer(0); requestAnimationFrame(() => (piste.style.opacity = "1")); }, 300); } else piste.scrollTo({ left: piste.clientWidth * s, behavior: "smooth" }); };
-/* le temps ne compte que carte en vue, application au premier plan, et pas juste après un geste */
-const tic = (t) => { requestAnimationFrame(tic); const dt = dernier === null ? 0 : t - dernier; dernier = t; if (!vue || document.hidden || performance.now() < repos || ecoule < 0) return; ecoule += dt; const f = Math.min(1, ecoule / DUREE); barres[actif].style.setProperty("--p", (f * 100).toFixed(1) + "%"); if (f >= 1) { ecoule = -1; suivant(); } };
+plans.forEach((p, k) => video(k).addEventListener("ended", () => { if (k === actif) setTimeout(suivant, 600); }));
+const tic = () => { requestAnimationFrame(tic); const v = video(actif); if (v.duration) barres[actif].style.setProperty("--p", (100 * v.currentTime / v.duration).toFixed(1) + "%"); };
 let fin = null;
 piste.addEventListener("scroll", () => { clearTimeout(fin); fin = setTimeout(() => { const k = Math.round(piste.scrollLeft / piste.clientWidth); if (k !== actif) marquer(k); }, 90); }, { passive: true });
-["pointerdown", "touchstart"].forEach((e) => piste.addEventListener(e, () => { repos = performance.now() + 6000; }, { passive: true }));
-new IntersectionObserver(([e]) => { vue = e.intersectionRatio >= 0.6; }, { threshold: [0, .6, 1] }).observe(piste);
-marquer(0); requestAnimationFrame(tic);
+new IntersectionObserver(([e]) => { const avant = vue; vue = e.intersectionRatio >= 0.6; if (vue && !avant) setTimeout(jouer, 450); if (!vue && e.intersectionRatio < 0.3) video(actif).pause(); }, { threshold: [0, .3, .6, 1] }).observe(piste);
+document.addEventListener("visibilitychange", () => document.hidden ? video(actif).pause() : jouer());
+barres.forEach((b) => b.style.setProperty("--p", "0%")); requestAnimationFrame(tic);
 </script>
 </body>
 </html>

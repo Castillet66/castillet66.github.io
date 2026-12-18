@@ -60,13 +60,13 @@ const autres = JEUX.filter((_, i) => i !== i0);
 const vars = (j) => `--fond:${j.fond};--encre:${j.encre}`;
 document.getElementById("jeux").innerHTML =
   `<a class="une" href="#" style="${vars(une)}" aria-label="${une.nom} — ${une.promesse} ${une.etat}">
-     <img class="pose" src="kv/${une.id}.webp" alt="">
+     <img class="pose" src="media/${une.id}.webp" alt="">
      <span class="voile"></span>
      <span class="bas"><span class="surtitre">Jeu du jour</span><span class="nom">${une.nom}</span><span class="promesse">${une.promesse}</span>
        <span class="ligne"><span class="etat">${une.etat}</span><span class="jouer">Jouer</span></span></span>
    </a>
    <div class="autres">${autres.map((j) => `<a class="petite" href="#" style="${vars(j)}">
-       <img class="pose" src="kv/${j.id}.webp" alt="" loading="lazy"><span class="voile"></span>
+       <img class="pose" src="media/${j.id}.webp" alt="" loading="lazy"><span class="voile"></span>
        <span class="bas"><span class="nom">${j.nom}</span><span class="etat">${j.etat}</span></span></a>`).join("")}</div>`;
 </script>
 </body>

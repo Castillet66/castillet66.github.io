@@ -33,9 +33,9 @@ Les vrais matchs du week-end, les photos d'action détourées ; rendu du vrai co
 
 - La version finale : https://castillet66.github.io/sport-grandes-affiches-2026-12-18/index.html
 
-## À vous de jouer — B « La scène » compacte, A « La une » (NON publié) (18/12/2026)
+## À vous de jouer — B « La scène », avec les vidéos finales (NON publié) (18/12/2026)
 
-Nouvelles images (outil externe), décor à l'arrière, objets au premier plan ; vidéos à suivre. B recommandée.
+Images clés refaites (outil externe, une seule finition), cinq vidéos Kling 4. B retenue.
 
 - Les deux propositions : https://castillet66.github.io/jeux-accueil-2026-12-18/index.html
 - B · La scène : https://castillet66.github.io/jeux-accueil-2026-12-18/b.html
