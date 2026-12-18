@@ -12,6 +12,13 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux : l’image d’abord corrigée (NON publié) (18/12/2026)
+
+Dune recadré, question seule, voile au juste nécessaire.
+
+- Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v8-2026-12-18/tout.html
+- PNG — Dune : https://castillet66.github.io/reseaux-tout-v8-2026-12-18/f05.jpg
+
 ## Le dossier du tour 23 pour ChatGPT : contrôle final + l’image d’abord (18/12/2026)
 
 Remplace le tour 22. À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
