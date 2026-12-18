@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Sport de l'accueil — les grandes affiches (version finale) (18/12/2026)
+
+Les vrais matchs du week-end, les photos d'action détourées ; rendu du vrai composant (NON publié).
+
+- La version finale : https://castillet66.github.io/sport-grandes-affiches-2026-12-18/index.html
+
 ## À vous de jouer — trois propositions, nouveaux décors (NON publié) (18/12/2026)
 
 Les cinq jeux sur l'accueil : décors vivants (dégradés, reliefs de lumière, grain), vidéos recomposées, liseré, jetons soignés. A « La une », B « La scène », C « La mosaïque » (recommandée).
