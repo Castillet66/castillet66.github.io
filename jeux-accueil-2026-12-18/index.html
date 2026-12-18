@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>À vous de jouer — trois propositions</title>
+<link rel="stylesheet" href="commun.css">
+<style>
+body { padding: calc(env(safe-area-inset-top) + 28px) 0 60px; }
+.colonne { max-width: 980px; }
+h1 { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -.01em; }
+.chapo { margin: 10px 0 26px; font-size: 16px; line-height: 1.45; color: rgba(255,255,255,.72); }
+.choix { display: grid; gap: 18px; }
+@media (min-width: 820px) { .choix { grid-template-columns: repeat(3, 1fr); } }
+.prop { display: block; overflow: hidden; border-radius: 24px; background: #1c1c1e; }
+.prop img { display: block; width: 100%; aspect-ratio: 9 / 11; object-fit: cover; object-position: 50% 0; }
+.prop .txt { padding: 16px 18px 20px; }
+.prop .lettre { font-size: 13px; font-weight: 700; color: rgba(255,255,255,.55); }
+.prop h2 { margin: 3px 0 6px; font-size: 22px; font-weight: 800; }
+.prop p { margin: 0; font-size: 15px; line-height: 1.42; color: rgba(255,255,255,.78); }
+.prop .conseil { display: inline-block; margin-top: 12px; padding: 5px 11px; border-radius: 999px; background: #fff; color: #111; font-size: 13px; font-weight: 700; }
+.note { margin-top: 26px; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,.6); }
+</style>
+</head>
+<body>
+<div class="colonne">
+  <h1>À vous de jouer</h1>
+  <p class="chapo">Trois façons de montrer les cinq jeux sur l'accueil, avec leurs vraies vidéos. Ouvrez chacune, faites défiler, laissez vivre. En bas de chaque page, « Demain » montre le jeu du jour suivant.</p>
+  <div class="choix" id="choix"></div>
+  <p class="note">Aperçu de travail, rien n'est publié. Les textes, les durées et les jetons sont ceux de l'application.</p>
+</div>
+<script>
+const P = [
+  { k: "c", t: "La mosaïque", d: "Le jeu du jour en grand, qui vit en boucle ; les quatre autres en carrés dessous. Les cinq se voient d'un coup, rien à faire glisser. Le Sport, plus haut, a déjà « grande carte + rangée » : ici, une autre forme, et la page garde son rythme.", conseil: true },
+  { k: "b", t: "La scène", d: "Une grande scène où les cinq jeux se succèdent : chaque vidéo joue puis laisse la place au suivant, comme le grand bandeau d'Apple TV. La plus spectaculaire ; on peut aussi faire glisser." },
+  { k: "a", t: "La une", d: "Le jeu du jour en grande carte qui vit en boucle, puis les quatre autres en petite rangée à faire glisser. Le plus proche de la structure du Sport." },
+];
+document.getElementById("choix").innerHTML = P.map((p) => `<a class="prop" href="${p.k}.html"><img src="vignette-${p.k}.jpg" alt=""><span class="txt" style="display:block">
+  <span class="lettre">Proposition ${p.k.toUpperCase()}</span><h2>${p.t}</h2><p>${p.d}</p>${p.conseil ? '<span class="conseil">Ma recommandation</span>' : ""}</span></a>`).join("");
+</script>
+</body>
+</html>

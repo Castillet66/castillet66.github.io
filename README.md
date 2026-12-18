@@ -12,6 +12,15 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## À vous de jouer — trois propositions (NON publié) (18/12/2026)
+
+Les cinq jeux sur l'accueil, avec leurs vraies vidéos : A « La une », B « La scène », C « La mosaïque » (recommandée).
+
+- Les trois propositions : https://castillet66.github.io/jeux-accueil-2026-12-18/index.html
+- C · La mosaïque : https://castillet66.github.io/jeux-accueil-2026-12-18/c.html
+- B · La scène : https://castillet66.github.io/jeux-accueil-2026-12-18/b.html
+- A · La une : https://castillet66.github.io/jeux-accueil-2026-12-18/a.html
+
 ## Sport de l'accueil — trois versions des grandes affiches (18/12/2026)
 
 Les vrais matchs du week-end et les photos officielles des joueurs ; rendu du vrai composant (NON publié).
