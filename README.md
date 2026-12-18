@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Le dossier du tour 23 pour ChatGPT : contrôle final + l’image d’abord (18/12/2026)
+
+Remplace le tour 22. À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+
+- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour23-2026-12-18/werup-tour-23.pdf
+
 ## Le dossier du tour 22 pour ChatGPT : contrôle final (18/12/2026)
 
 À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
