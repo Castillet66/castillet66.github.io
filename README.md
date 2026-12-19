@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Réseaux — samedi, dimanche, lundi (19/12/2026)
+
+Les publications et stories du lancement, fichiers exacts (adresse directe pour Instagram).
+
+- Les trois jours : https://castillet66.github.io/reseaux-lancement-2026-12-19/tout.html
+
 ## Le Sport de l'accueil — une seule carte, les grandes affiches (19/12/2026)
 
 Captures de la vraie page : la section au téléphone, puis les huit affiches (glisser), au téléphone et en largeur.
