@@ -12,11 +12,11 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
-## Ce soir à la télé — trois propositions pour l'accueil (19/12/2026)
+## Ce soir à la télé — le grand rail de l'accueil (19/12/2026)
 
-La vraie grille de ce soir, iPhone 390 px : le grand rail, la une et la soirée, la mosaïque.
+La vraie grille de ce soir : six chaînes gratuites, tout posé sur l'image, puis tout le programme.
 
-- Les trois propositions : https://castillet66.github.io/tele-accueil-2026-12-19/index.html
+- Le grand rail : https://castillet66.github.io/tele-accueil-2026-12-19/index.html
 
 ## Réseaux — samedi, dimanche, lundi (19/12/2026)
 
