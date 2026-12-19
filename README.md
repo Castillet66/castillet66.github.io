@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## Le Cinéma de l'accueil — l'affiche en vedette (19/12/2026)
+
+Les vraies séances de Perpignan ce soir : l'affiche en grand, l'heure de la séance posée sur elle.
+
+- Le Cinéma de l'accueil : https://castillet66.github.io/cinema-accueil-2026-12-19/index.html
+
 ## Ce soir à la télé — le grand rail de l'accueil (19/12/2026)
 
 La vraie grille de ce soir : six chaînes gratuites, tout posé sur l'image, puis tout le programme.
