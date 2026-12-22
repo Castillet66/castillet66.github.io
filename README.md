@@ -12,6 +12,12 @@ Dépôt réservé aux aperçus et aux captures de Pulse : rien ici n'est le code
 - Recettes — le comparateur rempli, en démonstration (prix fictifs) : https://weighted-meanwhile-endless-delete.trycloudflare.com/recettes/comparer/demonstration?scenario=incomplet
 - Recettes — le comparateur en démonstration, version statique (prix fictifs, sans tunnel) : https://castillet66.github.io/recettes/comparer/demonstration/?scenario=incomplet
 
+## La page Streaming — aujourd'hui et la nouvelle page (22/12/2026)
+
+Le n° 1 de chaque plateforme en grande carte, les suivants en affiches classées ; téléphone, ordinateur, tablette.
+
+- La page Streaming : https://castillet66.github.io/streaming-2026-12-22/index.html
+
 ## Le Cinéma de l'accueil — l'affiche en vedette (19/12/2026)
 
 Les vraies séances de Perpignan ce soir : l'affiche en grand, l'heure de la séance posée sur elle.
