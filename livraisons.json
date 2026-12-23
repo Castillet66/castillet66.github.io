@@ -568,7 +568,7 @@
   "dossier": "recettes-2026-10-31-prix",
   "date": "31/10/2026",
   "titre": "Recettes — les prix des courses : actualisation et comparaison équitable",
-  "note": "Aucun prix actuel affiché : aucune source gratuite autorisée ; une source payante attend ta décision. L'actualisation quotidienne tourne, la comparaison à produits équivalents est prête, les titres respirent.",
+  "note": "Aucun prix actuel affiché : aucune source gratuite autorisée ; une source payante attend une décision. L'actualisation quotidienne tourne, la comparaison à produits équivalents est prête, les titres respirent.",
   "pages": [
    [
     "index.html",
@@ -2547,7 +2547,7 @@
   "dossier": "qui-suis-je-v2-2026-11-12",
   "date": "12/11/2026",
   "titre": "Qui suis-je ? v2 — refondu après l'essai sur iPhone",
-  "note": "EN PRODUCTION sur werup.app (déploiement efc08746, code 04c7dae4c). « Production » : captures de werup.app le 12/11 vers 11 h 45, Chromium émulé iPhone 390 × 844 ×2, capteurs SIMULÉS ; partie menée jusqu'au 2e tour, jamais jusqu'au bilan (la réclamation de jetons écrirait en base). « Local » : serveur de développement de la même version, partie à dix jouée par un agent (390 × 844, ×1) ; le service des jetons n'y répond pas. Rien n'a été essayé sur un vrai téléphone : la liste de contrôle est dans docs/JEUX.md §11.8.",
+  "note": "EN PRODUCTION sur werup.app (déploiement efc08746, code 04c7dae4c). « Production » : captures de werup.app le 12/11 vers 11 h 45, Chromium émulé iPhone 390 × 844 ×2, capteurs SIMULÉS ; partie menée jusqu'au 2e tour, jamais jusqu'au bilan (la réclamation de jetons écrirait en base). « Local » : serveur de développement de la même version, partie à dix d'essai (390 × 844, ×1) ; le service des jetons n'y répond pas. Rien n'a été essayé sur un vrai téléphone : la liste de contrôle est dans docs/JEUX.md §11.8.",
   "pages": [],
   "captures": [
    [
@@ -2769,8 +2769,8 @@
  {
   "dossier": "qui-suis-je-v3-2026-11-12",
   "date": "12/11/2026",
-  "titre": "Qui suis-je ? v3 — simplifié après ton retour : mots faciles, aucun geste, rien qui défile tout seul",
-  "note": "EN PRODUCTION sur werup.app (déploiement d9fea35a, code 1ddc80625). Captures de werup.app le 12/11 vers 13 h 15 : Chromium émulé iPhone 390 × 844 ×2, et iPad 1024 × 1366 ; partie menée jusqu'au récapitulatif du 1er tour, jamais jusqu'au bilan (rien écrit en base). Les personnes du parcours sont des AGENTS : rien n'a été essayé sur un vrai iPhone, iPad ou Android — la liste de contrôle est dans docs/JEUX.md §11.8.",
+  "titre": "Qui suis-je ? v3 — simplifié : mots faciles, aucun geste, rien qui défile tout seul",
+  "note": "EN PRODUCTION sur werup.app (déploiement d9fea35a, code 1ddc80625). Captures de werup.app le 12/11 vers 13 h 15 : Chromium émulé iPhone 390 × 844 ×2, et iPad 1024 × 1366 ; partie menée jusqu'au récapitulatif du 1er tour, jamais jusqu'au bilan (rien écrit en base). Parcours simulé : rien n'a été essayé sur un vrai iPhone, iPad ou Android — la liste de contrôle est dans docs/JEUX.md §11.8.",
   "pages": [],
   "captures": [
    [
@@ -3095,7 +3095,7 @@
     "Ordinateur (1280 px)"
    ]
   ],
-  "note": "Page unique d’Audyxia, nom de groupe des projets numériques édités par ELEVORO. Contenu réel : SIREN, SIRET du siège et TVA repris de l’attestation RNE du 10/11/2026 et des mentions de werup.app ; directeur de la publication Florian Mendez (RNE) ; téléphone 04 68 88 24 01 repris des mentions de travaux66.fr, à confirmer par Geoffrey. PAS ENCORE EN LIGNE sur audyxia.com : le raccordement DNS attend l’accord explicite de Geoffrey, et contact@audyxia.com ne reçoit pas encore de courrier. Hébergement prévu : GitHub Pages (gratuit)."
+  "note": "Page unique d’Audyxia, nom de groupe des projets numériques édités par ELEVORO. Contenu réel : SIREN, SIRET du siège et TVA repris de l’attestation RNE du 10/11/2026 et des mentions de werup.app ; directeur de la publication (RNE) ; téléphone à confirmer. PAS ENCORE EN LIGNE sur audyxia.com : raccordement DNS en attente, et contact@audyxia.com ne reçoit pas encore de courrier. Hébergement prévu : GitHub Pages (gratuit)."
  },
  {
   "dossier": "werup-ios-2026-11-13",
@@ -3329,7 +3329,7 @@
    ],
    [
     "captures/07-intrus-vote-pro-max.png",
-    "Ta capture du vote, refaite : sur un Pro Max dans Safari, tout tient — la table prend la place qui reste, rien ne défile."
+    "Le vote, refait : sur un Pro Max dans Safari, tout tient — la table prend la place qui reste, rien ne défile."
    ],
    [
     "captures/08-intrus-tour-pro-max.png",
@@ -3361,7 +3361,7 @@
   "dossier": "sport-ux-2026-11-16",
   "date": "16/11/2026",
   "titre": "Werup Sport : proposition de présentation (plusieurs sports, Mes équipes, rail de l'accueil, NRL)",
-  "note": "Document de travail pour ChatGPT, pas encore une livraison de l'application. Construit le 16/11 par un travail de conception en lecture seule (état des lieux du code, charte, données réelles en base, références d'applications de sport), trois directions concurrentes jugées puis fusionnées. Données citées : réelles, relevées le 16/11/2026. La production n'a pas changé pour cette proposition.",
+  "note": "Document de travail, pas encore une livraison de l'application. Construit le 16/11 par un travail de conception en lecture seule (état des lieux du code, charte, données réelles en base, références d'applications de sport), trois directions concurrentes jugées puis fusionnées. Données citées : réelles, relevées le 16/11/2026. La production n'a pas changé pour cette proposition.",
   "pages": [
    [
     "index.html",
@@ -3378,11 +3378,11 @@
   "dossier": "sport-maquettes-2026-11-16",
   "date": "16/11/2026",
   "titre": "Werup Sport : les maquettes à valider (football d'abord, Mes équipes, feuille de match, Ligue 1, USAP, Super League, rituel Mon Werup)",
-  "note": "Dossier de travail pour ChatGPT et Geoffrey, PAS une livraison de l'application : aucune ligne de code n'a changé pour ces maquettes. 54 images au format iPhone (390 × 844, rendues ×2), toutes faites avec les vraies données de la base de production relues le 16/11/2026 au soir (classements, matchs, écussons, résumés officiels) ; les états « en direct » sont des reconstitutions datées d'un instant réel, dites comme telles sur chaque image. Contre-vérifié à la main : France 2-1 Turquie (15/11), Lens 1-2 Marseille (J10), cinq victoires de suite de Marseille.",
+  "note": "Dossier de travail, PAS une livraison de l'application : aucune ligne de code n'a changé pour ces maquettes. 54 images au format iPhone (390 × 844, rendues ×2), toutes faites avec les vraies données de la base de production relues le 16/11/2026 au soir (classements, matchs, écussons, résumés officiels) ; les états « en direct » sont des reconstitutions datées d'un instant réel, dites comme telles sur chaque image. Contre-vérifié à la main : France 2-1 Turquie (15/11), Lens 1-2 Marseille (J10), cinq victoires de suite de Marseille.",
   "pages": [
    [
     "index.html",
-    "Le dossier complet : images, parcours, direction, décisions"
+    "Le dossier : images et parcours"
    ]
   ],
   "captures": []
@@ -3391,7 +3391,7 @@
   "dossier": "sport-publie-2026-11-17",
   "date": "17/11/2026",
   "titre": "Werup Sport publié : la rubrique en images, la fiche de match aux couleurs des clubs, l'accueil",
-  "note": "Captures de la VRAIE application en ligne (werup.app), iPhone 390 × 844, prises le 17/11 vers 4 h après la publication (déploiement 66266f8b). Les deux dernières images comparent les titres avant / après l'essai de la voix du sport (D-2165), à confirmer par Geoffrey.",
+  "note": "Captures de la VRAIE application en ligne (werup.app), iPhone 390 × 844, prises le 17/11 vers 4 h après la publication (déploiement 66266f8b). Les deux dernières images comparent les titres avant / après l'essai de la voix du sport (D-2165), à confirmer.",
   "pages": [
    [
     "index.html",
@@ -3597,7 +3597,7 @@
   "dossier": "sport-vitrine-2026-12-01",
   "date": "01/12/2026",
   "titre": "La carte Sport : la vitrine",
-  "note": "Le dégradé vert et trois vrais matchs du jour, à la manière d'Apple Sports ; rendue sur la vraie page, non publiée.",
+  "note": "Le dégradé vert et trois vrais matchs du jour ; rendue sur la vraie page, non publiée.",
   "pages": [
    [
     "index.html",
@@ -3715,7 +3715,7 @@
   "dossier": "sport-a-la-une-v2-2026-12-01",
   "date": "01/12/2026",
   "titre": "La carte Sport à la une",
-  "note": "Un match en grand, deux autres à la manière d'Apple Sports ; publiée le 01/12 au soir.",
+  "note": "Un match en grand et deux autres ; publiée le 01/12 au soir.",
   "pages": [
    [
     "index.html",
@@ -3956,8 +3956,8 @@
  {
   "dossier": "aujourdhui-brief-chatgpt-2026-12-02",
   "date": "02/12/2026",
-  "titre": "« Aujourd'hui » : demande de direction à ChatGPT",
-  "note": "Capture et brief de la tuile, pour ChatGPT.",
+  "titre": "« Aujourd'hui » : demande de direction",
+  "note": "Capture et brief de la tuile.",
   "pages": [
    [
     "index.html",
@@ -3975,7 +3975,7 @@
   "dossier": "aujourdhui-satin-2026-12-02",
   "date": "02/12/2026",
   "titre": "« Aujourd'hui » — la tuile satinée",
-  "note": "Direction ChatGPT, dans le vrai accueil ; non publié.",
+  "note": "Nouvelle direction, dans le vrai accueil ; non publié.",
   "pages": [
    [
     "index.html",
@@ -4084,11 +4084,11 @@
   "captures": [
    [
     "fume.png",
-    "1 — Verre fumé (ChatGPT)"
+    "1 — Verre fumé"
    ],
    [
     "epais.png",
-    "2 — Verre épais, à la Apple"
+    "2 — Verre épais"
    ],
    [
     "teinte.png",
@@ -4100,7 +4100,7 @@
   "dossier": "entete-icones-2026-12-03",
   "date": "03/12/2026",
   "titre": "L'en-tête de l'accueil — trois façons de dessiner les rubriques",
-  "note": "Le verre épais (texture 2) pour toutes ; les symboles d'une vraie famille dessinée comme ceux d'Apple (Phosphor, libre de droits). Rien n'est publié dans Werup.",
+  "note": "Le verre épais (texture 2) pour toutes ; les symboles d'une vraie famille (Phosphor, libre de droits). Rien n'est publié dans Werup.",
   "pages": [
    [
     "index.html",
@@ -4114,7 +4114,7 @@
    ],
    [
     "tuile.png",
-    "B — Tuiles d'application, à la Apple"
+    "B — Tuiles d'application"
    ],
    [
     "duo.png",
@@ -4441,11 +4441,11 @@
    ],
    [
     "0-sur-la-route-avant-apres.jpg",
-    "« Sur la route » : à gauche aujourd'hui, à droite la grammaire d'Apple — le symbole blanc dans une tuile de couleur, les noms en blanc"
+    "« Sur la route » : à gauche aujourd'hui, à droite le symbole blanc dans une tuile de couleur, les noms en blanc"
    ],
    [
     "6-en-tete-definitif.jpg",
-    "Les raccourcis définitifs, posés sur votre capture"
+    "Les raccourcis définitifs, en situation"
    ],
    [
     "5-raccourcis-definitifs.jpg",
@@ -4511,7 +4511,7 @@
   "captures": [
    [
     "1-la-feuille.jpg",
-    "La feuille du lieu : la carte d'Apple dès l'ouverture, votre adresse, Partager et Marquer, « Partager où je suis » (au ski, en montagne, en randonnée, en mer…), vos Lieux à la façon de Plans"
+    "La feuille du lieu : la carte d'Apple dès l'ouverture, votre adresse, Partager et Marquer, « Partager où je suis » (au ski, en montagne, en randonnée, en mer…), vos Lieux"
    ],
    [
     "2-en-mer.jpg",
@@ -5031,12 +5031,12 @@
  {
   "dossier": "reseaux-da-chatgpt-2026-12-15",
   "date": "15/12/2026",
-  "titre": "Réseaux sociaux : le dossier de direction artistique pour ChatGPT",
-  "note": "Le texte à copier et le dossier PDF à joindre.",
+  "titre": "Réseaux sociaux : le dossier de direction artistique",
+  "note": "Le dossier PDF.",
   "pages": [
    [
     "index.html",
-    "Le texte à copier"
+    "La page"
    ],
    [
     "dossier-werup-da.pdf",
@@ -5225,7 +5225,7 @@
   "dossier": "reseaux-lancement-v4-2026-12-16",
   "date": "16/12/2026",
   "titre": "Réseaux sociaux : carrousel de lancement, version 4 (profondeur nette, NON publié)",
-  "note": "Corrections de ChatGPT appliquées ; le téléphone, la Terre et la fourchette passent devant le mot, bords nets.",
+  "note": "Corrections appliquées ; le téléphone, la Terre et la fourchette passent devant le mot, bords nets.",
   "pages": [],
   "captures": [
    [
@@ -5274,7 +5274,7 @@
   "dossier": "reseaux-lancement-v5-2026-12-16",
   "date": "16/12/2026",
   "titre": "Réseaux sociaux : carrousel de lancement, version 5 (lettres à cheval, NON publié)",
-  "note": "Corrections de ChatGPT, profondeur nette, lettres devant et derrière le sujet.",
+  "note": "Corrections appliquées, profondeur nette, lettres devant et derrière le sujet.",
   "pages": [],
   "captures": [
    [
@@ -5372,7 +5372,7 @@
   "dossier": "reseaux-lancement-v7-2026-12-16",
   "date": "16/12/2026",
   "titre": "Réseaux sociaux : carrousel de lancement, version 7 — six formats (NON publié)",
-  "note": "Direction de ChatGPT appliquée : six formats différents, une seule touche orange, W en haut à droite, logo complet en première et dernière image.",
+  "note": "Direction appliquée : six formats différents, une seule touche orange, W en haut à droite, logo complet en première et dernière image.",
   "pages": [],
   "captures": [
    [
@@ -5473,7 +5473,7 @@
  {
   "dossier": "reseaux-presentation-2026-12-16",
   "date": "16/12/2026",
-  "titre": "Réseaux sociaux : carrousel de présentation, corrections de ChatGPT (tour 5) appliquées — NON publié",
+  "titre": "Réseaux sociaux : carrousel de présentation, corrections du tour 5 appliquées — NON publié",
   "note": "10 pages + la publication « pleine Lune » à part + la grille du profil à 3 colonnes.",
   "pages": [],
   "captures": [
@@ -6005,7 +6005,7 @@
   "pages": [
    [
     "werup-dossier-tour-7.pdf",
-    "Le dossier pour ChatGPT (PDF, 9 pages)"
+    "Le dossier (PDF, 9 pages)"
    ]
   ],
   "captures": [
@@ -6039,11 +6039,11 @@
   "dossier": "reseaux-grille-t8-2026-12-16",
   "date": "16/12/2026",
   "titre": "Réseaux sociaux : tour 8 — douze publications, sept registres (NON publié)",
-  "note": "Corrections du tour 7 de ChatGPT appliquées. Un seul format (1080 × 1350).",
+  "note": "Corrections du tour 7 appliquées. Un seul format (1080 × 1350).",
   "pages": [
    [
     "werup-dossier-tour-8.pdf",
-    "Le dossier pour ChatGPT (PDF, 14 pages)"
+    "Le dossier (PDF, 14 pages)"
    ]
   ],
   "captures": [
@@ -6109,7 +6109,7 @@
   "pages": [
    [
     "werup-dossier-tour-8.pdf",
-    "Le dossier pour ChatGPT (PDF, 14 pages)"
+    "Le dossier (PDF, 14 pages)"
    ]
   ],
   "captures": [
@@ -6175,7 +6175,7 @@
   "pages": [
    [
     "werup-dossier-tour-8.pdf",
-    "Le dossier pour ChatGPT (PDF, 14 pages)"
+    "Le dossier (PDF, 14 pages)"
    ]
   ],
   "captures": [
@@ -6241,7 +6241,7 @@
   "pages": [
    [
     "werup-dossier-tour-8.pdf",
-    "Le dossier pour ChatGPT (PDF, 14 pages)"
+    "Le dossier (PDF, 14 pages)"
    ]
   ],
   "captures": [
@@ -6614,7 +6614,7 @@
  {
   "dossier": "reseaux-atelier-v5-2026-12-16",
   "date": "16/12/2026",
-  "titre": "Réseaux sociaux : publications de jeudi 17 décembre, version 5 — dossier pour ChatGPT (NON publié)",
+  "titre": "Réseaux sociaux : publications de jeudi 17 décembre, version 5 — dossier (NON publié)",
   "note": "Planètes aérées, couleur de la politique sur le verdict, météo revérifiée (Nice 14 °C, Dijon 11 °C).",
   "pages": [
    [
@@ -6623,7 +6623,7 @@
    ],
    [
     "werup-dossier-tour-9.pdf",
-    "Le dossier pour ChatGPT (PDF)"
+    "Le dossier (PDF)"
    ]
   ],
   "captures": [
@@ -6697,7 +6697,7 @@
   "dossier": "reseaux-tour10-2026-12-16",
   "date": "16/12/2026",
   "titre": "Réseaux sociaux : les publications de jeudi corrigées + six prototypes des nouveaux domaines (NON publié)",
-  "note": "Retours de ChatGPT appliqués (carburant, météo, légendes) ; prototypes : actualité du jour, sorties, score, recharge, recette pas à pas, horoscope.",
+  "note": "Retours appliqués (carburant, météo, légendes) ; prototypes : actualité du jour, sorties, score, recharge, recette pas à pas, horoscope.",
   "pages": [
    [
     "legendes.html",
@@ -6705,7 +6705,7 @@
    ],
    [
     "werup-dossier-tour-10.pdf",
-    "Le dossier du tour 10 pour ChatGPT (PDF)"
+    "Le dossier du tour 10 (PDF)"
    ]
   ],
   "captures": [
@@ -6952,12 +6952,12 @@
  {
   "dossier": "reseaux-horoscope-cosmique-2026-12-16",
   "date": "16/12/2026",
-  "titre": "Réseaux sociaux : l'horoscope de la semaine sous la vraie Voie lactée + dossier ChatGPT tour 11 (NON publié)",
+  "titre": "Réseaux sociaux : l'horoscope de la semaine sous la vraie Voie lactée + dossier du tour 11 (NON publié)",
   "note": "La Voie lactée de l'horoscope de l'application (ESO/S. Brunier), la vraie Lune (NASA) ; une couleur par élément.",
   "pages": [
    [
     "werup-dossier-tour-11.pdf",
-    "Le dossier du tour 11 pour ChatGPT (PDF)"
+    "Le dossier du tour 11 (PDF)"
    ]
   ],
   "captures": [
@@ -6987,7 +6987,7 @@
   "dossier": "reseaux-tour11-priorite1-2026-12-16",
   "date": "16/12/2026",
   "titre": "Réseaux sociaux : univers par thème, priorité 1 — horoscope adouci et recette en carnet (NON publié)",
-  "note": "Réponse de ChatGPT au tour 11 appliquée : horoscope sans grande bande, accents adoucis ; étapes de recette en carnet basilic avec phases et progression.",
+  "note": "Retours du tour 11 appliqués : horoscope sans grande bande, accents adoucis ; étapes de recette en carnet basilic avec phases et progression.",
   "pages": [],
   "captures": [
    [
@@ -7264,12 +7264,12 @@
  {
   "dossier": "reseaux-tour12-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Réseaux sociaux : tour 12 — jeu aux mots vraiment cachés, horoscope corrigé, dossier ChatGPT (NON publié)",
+  "titre": "Réseaux sociaux : tour 12 — jeu aux mots vraiment cachés, horoscope corrigé, dossier (NON publié)",
   "note": "Douze mots dans tous les sens, rien d'évident ; « Semaine » lisible sur le ciel ; le dossier pose la question des variations.",
   "pages": [
    [
     "werup-dossier-tour-12.pdf",
-    "Le dossier du tour 12 pour ChatGPT (PDF)"
+    "Le dossier du tour 12 (PDF)"
    ]
   ],
   "captures": [
@@ -7371,12 +7371,12 @@
  {
   "dossier": "reseaux-variantes-v2-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Réseaux sociaux : variantes gardées et jeux corrigés + dossier ChatGPT tour 13 (NON publié)",
+  "titre": "Réseaux sociaux : variantes gardées et jeux corrigés + dossier du tour 13 (NON publié)",
   "note": "Repères des jeux en couleur ; énigmes plus subtiles (Lyon, « fil ») ; variante streaming retirée.",
   "pages": [
    [
     "werup-dossier-tour-13.pdf",
-    "Le dossier du tour 13 pour ChatGPT (PDF)"
+    "Le dossier du tour 13 (PDF)"
    ]
   ],
   "captures": [
@@ -7610,7 +7610,7 @@
    ],
    [
     "werup-dossier-tour-14.pdf",
-    "Le dossier du tour 14 pour ChatGPT"
+    "Le dossier du tour 14"
    ]
   ],
   "captures": [
@@ -7636,7 +7636,7 @@
    ],
    [
     "werup-dossier-tour-14.pdf",
-    "Dossier tour 14 pour ChatGPT"
+    "Dossier du tour 14"
    ]
   ],
   "captures": [
@@ -7667,12 +7667,12 @@
  {
   "dossier": "reseaux-chatgpt-tour14-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 14 pour ChatGPT (carrousel de présentation), complet",
-  "note": "À ouvrir sur l'iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 14 (carrousel de présentation), complet",
+  "note": "À ouvrir sur l'iPhone.",
   "pages": [
    [
     "werup-tour-14.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": [
@@ -7685,12 +7685,12 @@
  {
   "dossier": "reseaux-chatgpt-tour14-v2-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 14 pour ChatGPT, COMPLET (avec toutes les validations du 17/12)",
-  "note": "À ouvrir sur l'iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 14, COMPLET (avec toutes les validations du 17/12)",
+  "note": "À ouvrir sur l'iPhone.",
   "pages": [
    [
     "werup-tour-14-complet.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": [
@@ -7837,12 +7837,12 @@
  {
   "dossier": "reseaux-chatgpt-tour15-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 15 pour ChatGPT : vérifier la vitrine avant samedi",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 15 : vérifier la vitrine avant samedi",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-15.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": [
@@ -7873,12 +7873,12 @@
  {
   "dossier": "reseaux-chatgpt-tour15-v2-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 15 pour ChatGPT, à jour (version 3 de la vitrine)",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 15, à jour (version 3 de la vitrine)",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-15.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -7904,12 +7904,12 @@
  {
   "dossier": "reseaux-chatgpt-tour16-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 16 pour ChatGPT : la direction artistique définitive",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 16 : la direction artistique définitive",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-16.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -7917,12 +7917,12 @@
  {
   "dossier": "reseaux-chatgpt-tour17-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 17 pour ChatGPT : une seule voix ?",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 17 : une seule voix ?",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-17.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -7948,12 +7948,12 @@
  {
   "dossier": "reseaux-chatgpt-tour18-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 18 pour ChatGPT : la police de l’application",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 18 : la police de l’application",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-18.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -7997,12 +7997,12 @@
  {
   "dossier": "reseaux-chatgpt-tour19-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 19 pour ChatGPT : trancher la direction artistique",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 19 : trancher la direction artistique",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-19.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -8010,7 +8010,7 @@
  {
   "dossier": "reseaux-da-definitive-v4-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Réseaux : la direction artistique validée, corrections de ChatGPT appliquées (NON publié)",
+  "titre": "Réseaux : la direction artistique validée, corrections appliquées (NON publié)",
   "note": "Vitrine, météo, télé, cinéma, marchés.",
   "pages": [
    [
@@ -8046,12 +8046,12 @@
  {
   "dossier": "reseaux-chatgpt-tour20-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 20 pour ChatGPT : tout le fil et les nouveaux formats",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 20 : tout le fil et les nouveaux formats",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-20.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -8077,12 +8077,12 @@
  {
   "dossier": "reseaux-chatgpt-tour20-v2-2026-12-17",
   "date": "17/12/2026",
-  "titre": "Le dossier du tour 20 pour ChatGPT (à jour)",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 20 (à jour)",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-20.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -8108,7 +8108,7 @@
  {
   "dossier": "reseaux-tout-v4-2026-12-18",
   "date": "18/12/2026",
-  "titre": "Réseaux : toutes les publications, corrections de ChatGPT appliquées (NON publié)",
+  "titre": "Réseaux : toutes les publications, corrections appliquées (NON publié)",
   "note": "Chiffre seul, écrans avec Lyon, sources à 32 px, cinéma en rose, jeu sans boules, pas de recette sans photos d’étapes.",
   "pages": [
    [
@@ -8144,12 +8144,12 @@
  {
   "dossier": "reseaux-chatgpt-tour21-2026-12-18",
   "date": "18/12/2026",
-  "titre": "Le dossier du tour 21 pour ChatGPT : la passe finale",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 21 : la passe finale",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-21.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -8157,7 +8157,7 @@
  {
   "dossier": "reseaux-tout-v6-2026-12-18",
   "date": "18/12/2026",
-  "titre": "Réseaux : après le tour 21 de ChatGPT (NON publié)",
+  "titre": "Réseaux : après le tour 21 (NON publié)",
   "note": "Météo de demain, vitrine, cinéma de midi, marchés de 17 h corrigés.",
   "pages": [
    [
@@ -8193,12 +8193,12 @@
  {
   "dossier": "reseaux-chatgpt-tour22-2026-12-18",
   "date": "18/12/2026",
-  "titre": "Le dossier du tour 22 pour ChatGPT : contrôle final",
-  "note": "À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 22 : contrôle final",
+  "note": "À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-22.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []
@@ -8206,12 +8206,12 @@
  {
   "dossier": "reseaux-chatgpt-tour23-2026-12-18",
   "date": "18/12/2026",
-  "titre": "Le dossier du tour 23 pour ChatGPT : contrôle final + l’image d’abord",
-  "note": "Remplace le tour 22. À ouvrir sur l’iPhone puis « Partager » → ChatGPT.",
+  "titre": "Le dossier du tour 23 : contrôle final + l’image d’abord",
+  "note": "Remplace le tour 22. À ouvrir sur l’iPhone.",
   "pages": [
    [
     "werup-tour-23.pdf",
-    "Le PDF à envoyer à ChatGPT"
+    "Le PDF"
    ]
   ],
   "captures": []

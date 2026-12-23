@@ -1,6 +1,6 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Werup Sport — proposition de présentation (16/11/2026)</title>
 <style>body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0f0f10;color:#e9e9ea;max-width:860px;margin:0 auto;padding:24px 18px 80px}a{color:#ff7a33}h1,h2,h3{line-height:1.25}h2{margin-top:2.2em;border-top:1px solid #2a2a2d;padding-top:1em}table{border-collapse:collapse;width:100%;font-size:14px;margin:1em 0}td,th{border:1px solid #2f2f33;padding:6px 8px;vertical-align:top}th{background:#1b1b1d}code{background:#1d1d20;padding:1px 4px;border-radius:4px;font-size:.92em}blockquote{border-left:3px solid #ff7a33;margin:1em 0;padding:.2em 1em;color:#c9c9cc}.meta{color:#9a9aa0;font-size:14px}</style></head><body><p class="meta">Werup Sport — proposition de présentation, 16/11/2026. Document de travail : aucune ligne de code de l'application n'a encore changé pour cette proposition. Données citées : réelles, relevées le 16/11/2026.</p><h1>Werup Sport : proposition finale</h1>
-<p><em>16 novembre 2026. Pour ChatGPT, qui organise le projet, et pour le développeur. Trois propositions, notées par deux jurys, sont fusionnées ici. Rien n&#39;a été codé : tout a été lu, et les points contestés ont été revérifiés dans le dépôt (voir §18).</em></p>
+<p><em>16 novembre 2026. Trois propositions, notées par deux jurys, sont fusionnées ici. Rien n&#39;a été codé : tout a été lu, et les points contestés ont été revérifiés dans le dépôt (voir §18).</em></p>
 <hr>
 <h2>0. L&#39;idée en une phrase</h2>
 <p><strong>Le Sport de Werup part des équipes que la personne suit.</strong> Ces équipes passent devant partout : à l&#39;accueil, dans la rubrique et dans les compétitions. Le reste du sport réellement alimenté est rangé dans un sommaire sobre, par sport puis par compétition, et ce sommaire se construit à partir des données. Le football, le rugby à XV et le rugby à XIII utilisent les mêmes gabarits. Ajouter une compétition, comme la NRL, revient à ajouter une ligne de configuration, sans refonte.</p>
@@ -137,7 +137,7 @@
 </ul>
 </li>
 <li><strong>Mon Werup › Suivis</strong> : chaque équipe mène à sa page, et « Modifier » ouvre la feuille Mes équipes.</li>
-<li><strong>Le menu « Explorer Werup » du pied</strong> : une entrée « Sport » (<code>portes.ts</code>), qui appartient à la session « Werup cleanup et SEO national » (D-2083).</li>
+<li><strong>Le menu « Explorer Werup » du pied</strong> : une entrée « Sport » (<code>portes.ts</code>), qui appartient au chantier du ménage et du référencement national (D-2083).</li>
 <li><strong>Les raccourcis de la rangée de tête</strong> : USAP et Dragons restent choisissables. Rien n&#39;est ajouté.</li>
 </ol>
 <hr>
@@ -199,7 +199,7 @@
 <h3>5.7 Données et propriété</h3>
 <ul>
 <li><strong>Données :</strong> une seule lecture serveur, <code>rencontresDesEquipes(ids)</code>, remplace les deux requêtes <code>[usap]</code> et <code>[dragons]</code> du loader. Dans le registre <code>chapitres.ts</code>, la source devient « les calendriers et résultats des équipes que tu suis ».</li>
-<li><strong>Propriété :</strong> ces cartes et leur règle appartiennent à la session « Werup cleanup et SEO national » (MN-02). Il faut une coordination écrite dans <code>docs/CHANTIERS.md</code> <strong>avant la première ligne de code</strong>.</li>
+<li><strong>Propriété :</strong> ces cartes et leur règle appartiennent au chantier du ménage et du référencement national (MN-02). Il faut une coordination écrite dans <code>docs/CHANTIERS.md</code> <strong>avant la première ligne de code</strong>.</li>
 </ul>
 <hr>
 <h2>6. Les pages</h2>
@@ -290,7 +290,7 @@
 <li><strong>Classement</strong>, s&#39;il est publié : un extrait de 5 lignes centré sur l&#39;équipe, sa ligne en graisse, puis une porte vers le classement complet.</li>
 <li><strong>Vidéos</strong>, seulement si une chaîne officielle intégrable est déclarée pour l&#39;équipe : un rail de vignettes, le lecteur monté au toucher.</li>
 <li><strong>Actualités</strong>, seulement si une source réelle existe (aujourd&#39;hui l&#39;USAP et les Dragons) : titre, source et date, sans extrait de tiers (question 11).</li>
-<li><strong>Complément du club</strong> : un emplacement facultatif, rempli seulement avec des faits vérifiés. Il contient le stade et sa capacité, la billetterie et le site officiel (jamais en premier geste), et pour les Dragons la signature « Allez papa d&#39;amour ♥ Alma », intacte et protégée par son test (question 6).</li>
+<li><strong>Complément du club</strong> : un emplacement facultatif, rempli seulement avec des faits vérifiés. Il contient le stade et sa capacité, la billetterie et le site officiel (jamais en premier geste), et pour les Dragons la signature de la page, intacte et protégée par son test (question 6).</li>
 <li><strong>Mentions</strong> : fraîcheur et non-affiliation. Aucun nom de fournisseur.</li>
 </ol>
 <p><strong>États :</strong></p>
@@ -342,7 +342,7 @@
 <ul>
 <li>La tuile d&#39;identifiant « sport » est <strong>« Sport et sensations »</strong> : c&#39;est la pratique, et elle mène à Sortir. <strong>On n&#39;y touche pas.</strong></li>
 <li><strong>Proposé (sans dépense) :</strong> une porte « Tout voir » vers <code>/sport</code> sur la ligne de titre du groupe. Cela demande une petite extension de <code>GroupeCatalogue</code>, qui n&#39;a pas de porte aujourd&#39;hui.</li>
-<li><strong>Les tuiles du groupe</strong> (aujourd&#39;hui USAP et Dragons pour tout le monde) : leur devenir est à trancher avec la session du ménage national (question 13).</li>
+<li><strong>Les tuiles du groupe</strong> (aujourd&#39;hui USAP et Dragons pour tout le monde) : leur devenir est à trancher avec le chantier du ménage national (question 13).</li>
 </ul>
 <hr>
 <h2>7. La carte de match (<code>BlocMatch</code>)</h2>
@@ -405,7 +405,7 @@
 <ul>
 <li><strong>Un seul geste : « Suivre », sur une équipe.</strong><ul>
 <li>Les compétitions s&#39;en déduisent (<code>competitionsDeLEquipe</code>).</li>
-<li>On évite ainsi le défaut d&#39;Apple Sports, où suivre une équipe ne montre pas sa ligue.</li>
+<li>Suivre une équipe montre donc sa ligue.</li>
 <li>Il n&#39;y a pas d&#39;épinglage de compétition sans équipe dans cette première version (question 14).</li>
 </ul>
 </li>
@@ -480,7 +480,7 @@
 </ul>
 </li>
 <li><strong>Jamais</strong> de badge rouge, d&#39;orange, de bandeau ni de carte d&#39;annonce.</li>
-<li><strong>Hors de l&#39;app :</strong> Geoffrey communique sur les réseaux, avec l&#39;adresse stable de la page (werup.app/sport/rugby-a-xiii/nrl).</li>
+<li><strong>Hors de l&#39;app :</strong> l&#39;annonce se fait sur les réseaux, avec l&#39;adresse stable de la page (werup.app/sport/rugby-a-xiii/nrl).</li>
 <li><strong>Une notification « Nouveau : la NRL »</strong> passera seulement par SPT-08 et par le consentement aux notifications.</li>
 </ul>
 <h3>9.4 La NRL</h3>
@@ -627,7 +627,7 @@
 <h2>12. Risques</h2>
 <ol>
 <li><strong>Soudure à deux clubs, dans au moins 10 contrats.</strong> C&#39;est un chantier de niveau D. Une migration du suivi ratée ferait perdre leurs suivis aux utilisateurs.</li>
-<li><strong>Périmètre partagé.</strong> Les cartes de l&#39;accueil et la règle D-2079 (MN-02), le menu « Explorer Werup » (<code>portes.ts</code>) et la Recherche touchent la session « Werup cleanup et SEO national ». Les sections de Mon Werup touchent aussi d&#39;autres sessions. Une coordination écrite dans <code>CHANTIERS.md</code> est obligatoire avant d&#39;écrire.</li>
+<li><strong>Périmètre partagé.</strong> Les cartes de l&#39;accueil et la règle D-2079 (MN-02), le menu « Explorer Werup » (<code>portes.ts</code>) et la Recherche touchent le chantier du ménage et du référencement national. Les sections de Mon Werup touchent aussi d&#39;autres chantiers. Une coordination écrite dans <code>CHANTIERS.md</code> est obligatoire avant d&#39;écrire.</li>
 <li><strong>Changement visible.</strong> Le rail garde sa forme et ses dimensions, et rien n&#39;est ajouté hors du sport. La cible du toucher change (feuille de match) : c&#39;est dans la refonte demandée, et c&#39;est annoncé.</li>
 <li><strong>Abonnements au 16/12.</strong> Sans renouvellement :<ul>
 <li>le Nations Championship s&#39;éteint ;</li>
@@ -719,7 +719,7 @@ Le dessin doit rester beau avec des blocs compacts, sans remplissage.</li>
 </thead>
 <tbody><tr>
 <td><strong>B1. Pages nationales</strong></td>
-<td>• <code>/sport</code>, <code>/sport/{sport}</code>, la page de compétition, la page d&#39;équipe. • Les 301 vers <code>/rugby/*</code>. • En-tête « Sport », replis, SEO (titres, canonique, plan du site, 404), en coordination avec la session SEO. • La feuille Mes équipes. • Mon Werup › Suivis à N équipes. • L&#39;extension de contrat « retiree dans une liste ». • La charte §12. • Responsive à 320, 390 et 1280 px.</td>
+<td>• <code>/sport</code>, <code>/sport/{sport}</code>, la page de compétition, la page d&#39;équipe. • Les 301 vers <code>/rugby/*</code>. • En-tête « Sport », replis, SEO (titres, canonique, plan du site, 404), en coordination avec le chantier du référencement. • La feuille Mes équipes. • Mon Werup › Suivis à N équipes. • L&#39;extension de contrat « retiree dans une liste ». • La charte §12. • Responsive à 320, 390 et 1280 px.</td>
 <td>Questions 5, 9, 10, 14 (des valeurs par défaut sont proposées : on peut commencer)</td>
 <td>D</td>
 </tr>
@@ -732,7 +732,7 @@ Le dessin doit rester beau avec des blocs compacts, sans remplissage.</li>
 <tr>
 <td><strong>B3. Entrées</strong></td>
 <td>• Porte du groupe Sport de la Recherche. • Index de saisie. • Lien dans « Explorer Werup ».</td>
-<td>Question 13 et la session ménage</td>
+<td>Question 13 et le chantier du ménage</td>
 <td>B</td>
 </tr>
 <tr>
@@ -750,7 +750,7 @@ Le dessin doit rester beau avec des blocs compacts, sans remplissage.</li>
 </tbody></table>
 <hr>
 <h2>14. Questions qui demandent un arbitrage</h2>
-<p>Elles sont listées séparément dans le champ « questions ». Chacune porte une recommandation, et les lots A n&#39;en dépendent pas. Celles qui touchent à l&#39;identité, à une dépense ou à un choix personnel reviennent à Geoffrey, en une phrase simple et une à la fois : la 1, la 6 et la 7.</p>
+<p>Elles sont listées séparément dans le champ « questions ». Chacune porte une recommandation, et les lots A n&#39;en dépendent pas. Restent à décider celles qui touchent à l&#39;identité, à une dépense ou à un choix personnel : la 1, la 6 et la 7.</p>
 <hr>
 <h2>15. Erreurs factuelles corrigées</h2>
 <p>Elles ont été relevées par les jurys, puis vérifiées dans le dépôt (HEAD <code>66055c6ea</code> du worktree sport).</p>
@@ -820,7 +820,7 @@ Le dessin doit rester beau avec des blocs compacts, sans remplissage.</li>
 </tbody></table>
 <hr>
 <h2>17. Décisions à écrire</h2>
-<p>Elles se placent dans la plage réservée à la session Sport, D-2121 à D-2129.</p>
+<p>Elles se placent dans la plage réservée au Sport, D-2121 à D-2129.</p>
 <ul>
 <li><strong>D-2121</strong> Architecture du Sport : hiérarchie, adresses, en-tête « Sport », replis.</li>
 <li><strong>D-2122</strong> On suit des équipes : repère <code>equipe</code>, migration depuis <code>pulse:univers</code>, miroir temporaire, plafond de 30.</li>

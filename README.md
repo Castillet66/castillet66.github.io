@@ -97,17 +97,17 @@ Dune recadré, question seule, voile au juste nécessaire.
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v8-2026-12-18/tout.html
 - PNG — Dune : https://castillet66.github.io/reseaux-tout-v8-2026-12-18/f05.jpg
 
-## Le dossier du tour 23 pour ChatGPT : contrôle final + l’image d’abord (18/12/2026)
+## Le dossier du tour 23 : contrôle final + l’image d’abord (18/12/2026)
 
-Remplace le tour 22. À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+Remplace le tour 22. À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour23-2026-12-18/werup-tour-23.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour23-2026-12-18/werup-tour-23.pdf
 
-## Le dossier du tour 22 pour ChatGPT : contrôle final (18/12/2026)
+## Le dossier du tour 22 : contrôle final (18/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour22-2026-12-18/werup-tour-22.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour22-2026-12-18/werup-tour-22.pdf
 
 ## Réseaux : toutes les corrections du tour 21 (NON publié) (18/12/2026)
 
@@ -116,18 +116,18 @@ Vitrine, marchés de nuit, jeux, horoscope, actualité, route, streaming.
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v7-2026-12-18/tout.html
 - PNG — Les marchés de nuit : https://castillet66.github.io/reseaux-tout-v7-2026-12-18/m01.jpg
 
-## Réseaux : après le tour 21 de ChatGPT (NON publié) (18/12/2026)
+## Réseaux : après le tour 21 (NON publié) (18/12/2026)
 
 Météo de demain, vitrine, cinéma de midi, marchés de 17 h corrigés.
 
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v6-2026-12-18/tout.html
 - PNG — La vitrine : https://castillet66.github.io/reseaux-tout-v6-2026-12-18/v01.jpg
 
-## Le dossier du tour 21 pour ChatGPT : la passe finale (18/12/2026)
+## Le dossier du tour 21 : la passe finale (18/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour21-2026-12-18/werup-tour-21.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour21-2026-12-18/werup-tour-21.pdf
 
 ## Réseaux : toutes les publications, sans captures de l’application (NON publié) (18/12/2026)
 
@@ -136,7 +136,7 @@ Version finale de la nuit.
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v5-2026-12-18/tout.html
 - PNG — Le chiffre : https://castillet66.github.io/reseaux-tout-v5-2026-12-18/f02.jpg
 
-## Réseaux : toutes les publications, corrections de ChatGPT appliquées (NON publié) (18/12/2026)
+## Réseaux : toutes les publications, corrections appliquées (NON publié) (18/12/2026)
 
 Chiffre seul, écrans avec Lyon, sources à 32 px, cinéma en rose, jeu sans boules, pas de recette sans photos d’étapes.
 
@@ -150,11 +150,11 @@ La version complète et finale de la soirée.
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v3-2026-12-17/tout.html
 - PNG — Le solstice : https://castillet66.github.io/reseaux-tout-v3-2026-12-17/a09.jpg
 
-## Le dossier du tour 20 pour ChatGPT (à jour) (17/12/2026)
+## Le dossier du tour 20 (à jour) (17/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour20-v2-2026-12-17/werup-tour-20.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour20-v2-2026-12-17/werup-tour-20.pdf
 
 ## Réseaux : toutes les publications, bandes à la forme du logo (NON publié) (17/12/2026)
 
@@ -163,11 +163,11 @@ Stories, formats, vitrine, cinéma, marchés, solstice, horoscope, recette, jeux
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-v2-2026-12-17/tout.html
 - PNG — Le chiffre : https://castillet66.github.io/reseaux-tout-v2-2026-12-17/f02.jpg
 
-## Le dossier du tour 20 pour ChatGPT : tout le fil et les nouveaux formats (17/12/2026)
+## Le dossier du tour 20 : tout le fil et les nouveaux formats (17/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour20-2026-12-17/werup-tour-20.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour20-2026-12-17/werup-tour-20.pdf
 
 ## Réseaux : toutes les publications, direction artistique finale et nouveaux formats (NON publié) (17/12/2026)
 
@@ -176,18 +176,18 @@ Stories du jour, nouveaux formats, vitrine, cinéma, marchés, horoscope, recett
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-tout-2026-12-17/tout.html
 - PNG — Le chiffre : https://castillet66.github.io/reseaux-tout-2026-12-17/f02.jpg
 
-## Réseaux : la direction artistique validée, corrections de ChatGPT appliquées (NON publié) (17/12/2026)
+## Réseaux : la direction artistique validée, corrections appliquées (NON publié) (17/12/2026)
 
 Vitrine, météo, télé, cinéma, marchés.
 
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-da-definitive-v4-2026-12-17/da.html
 - PNG — Le sport : https://castillet66.github.io/reseaux-da-definitive-v4-2026-12-17/v08.jpg
 
-## Le dossier du tour 19 pour ChatGPT : trancher la direction artistique (17/12/2026)
+## Le dossier du tour 19 : trancher la direction artistique (17/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour19-2026-12-17/werup-tour-19.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour19-2026-12-17/werup-tour-19.pdf
 
 ## Réseaux : une seule règle pour les textes (NON publié) (17/12/2026)
 
@@ -203,11 +203,11 @@ Vitrine, météo, télé, cinéma, marchés.
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-da-definitive-v2-2026-12-17/da.html
 - PNG — Le cinéma : https://castillet66.github.io/reseaux-da-definitive-v2-2026-12-17/v06.jpg
 
-## Le dossier du tour 18 pour ChatGPT : la police de l’application (17/12/2026)
+## Le dossier du tour 18 : la police de l’application (17/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour18-2026-12-17/werup-tour-18.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour18-2026-12-17/werup-tour-18.pdf
 
 ## Réseaux et application : la direction artistique définitive (NON publié) (17/12/2026)
 
@@ -216,17 +216,17 @@ Vitrine, cinéma de dimanche, stories du jour et essai de police dans l’applic
 - Tout, en vraie taille : https://castillet66.github.io/reseaux-da-definitive-2026-12-17/da.html
 - PNG — La météo : https://castillet66.github.io/reseaux-da-definitive-2026-12-17/v03.jpg
 
-## Le dossier du tour 17 pour ChatGPT : une seule voix ? (17/12/2026)
+## Le dossier du tour 17 : une seule voix ? (17/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour17-2026-12-17/werup-tour-17.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour17-2026-12-17/werup-tour-17.pdf
 
-## Le dossier du tour 16 pour ChatGPT : la direction artistique définitive (17/12/2026)
+## Le dossier du tour 16 : la direction artistique définitive (17/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour16-2026-12-17/werup-tour-16.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour16-2026-12-17/werup-tour-16.pdf
 
 ## Réseaux sociaux : la vitrine, version 4 (NON publié) (17/12/2026)
 
@@ -235,11 +235,11 @@ Pour samedi 10 h, à valider.
 - Les dix pages en vraie taille : https://castillet66.github.io/reseaux-vitrine-v4-2026-12-17/vitrine.html
 - PNG — Le sport : https://castillet66.github.io/reseaux-vitrine-v4-2026-12-17/w4-v08.jpg
 
-## Le dossier du tour 15 pour ChatGPT, à jour (version 3 de la vitrine) (17/12/2026)
+## Le dossier du tour 15, à jour (version 3 de la vitrine) (17/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour15-v2-2026-12-17/werup-tour-15.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour15-v2-2026-12-17/werup-tour-15.pdf
 
 ## Réseaux sociaux : la vitrine, version 3 (NON publié) (17/12/2026)
 
@@ -248,11 +248,11 @@ Pour samedi 10 h, à valider.
 - Les dix pages en vraie taille : https://castillet66.github.io/reseaux-vitrine-v3-2026-12-17/vitrine.html
 - PNG — Le sport : https://castillet66.github.io/reseaux-vitrine-v3-2026-12-17/w3-v08.jpg
 
-## Le dossier du tour 15 pour ChatGPT : vérifier la vitrine avant samedi (17/12/2026)
+## Le dossier du tour 15 : vérifier la vitrine avant samedi (17/12/2026)
 
-À ouvrir sur l’iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l’iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour15-2026-12-17/werup-tour-15.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour15-2026-12-17/werup-tour-15.pdf
 - PNG — La première page : https://castillet66.github.io/reseaux-chatgpt-tour15-2026-12-17/apercu.jpg
 
 ## Réseaux sociaux : la vitrine, pages 7 à 10 refaites (NON publié) (17/12/2026)
@@ -301,18 +301,18 @@ Couverture, cinéma, conclusion, météo, couverture en story.
 - Les épreuves en vraie taille : https://castillet66.github.io/reseaux-vitrine-epreuves-2026-12-17/epreuves.html
 - PNG — La couverture : https://castillet66.github.io/reseaux-vitrine-epreuves-2026-12-17/e1-v01.jpg
 
-## Le dossier du tour 14 pour ChatGPT, COMPLET (avec toutes les validations du 17/12) (17/12/2026)
+## Le dossier du tour 14, COMPLET (avec toutes les validations du 17/12) (17/12/2026)
 
-À ouvrir sur l'iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l'iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour14-v2-2026-12-17/werup-tour-14-complet.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour14-v2-2026-12-17/werup-tour-14-complet.pdf
 - PNG — Page 4 : ce qui est validé : https://castillet66.github.io/reseaux-chatgpt-tour14-v2-2026-12-17/apercu-page4.jpg
 
-## Le dossier du tour 14 pour ChatGPT (carrousel de présentation), complet (17/12/2026)
+## Le dossier du tour 14 (carrousel de présentation), complet (17/12/2026)
 
-À ouvrir sur l'iPhone puis « Partager » → ChatGPT.
+À ouvrir sur l'iPhone.
 
-- Le PDF à envoyer à ChatGPT : https://castillet66.github.io/reseaux-chatgpt-tour14-2026-12-17/werup-tour-14.pdf
+- Le PDF : https://castillet66.github.io/reseaux-chatgpt-tour14-2026-12-17/werup-tour-14.pdf
 - PNG — La première page : https://castillet66.github.io/reseaux-chatgpt-tour14-2026-12-17/apercu.jpg
 
 ## Réseaux sociaux : vendredi 18 décembre en vraie taille, v3 (17/12/2026)
@@ -327,7 +327,7 @@ Cinéma sans trait ; marchés : sélection en photos, de Strasbourg à Marseille
 À valider.
 
 - Vendredi en vraie taille : https://castillet66.github.io/reseaux-vendredi-v2-2026-12-17/vendredi.html
-- Dossier tour 14 pour ChatGPT : https://castillet66.github.io/reseaux-vendredi-v2-2026-12-17/werup-dossier-tour-14.pdf
+- Dossier du tour 14 : https://castillet66.github.io/reseaux-vendredi-v2-2026-12-17/werup-dossier-tour-14.pdf
 - PNG — La carte des marchés : https://castillet66.github.io/reseaux-vendredi-v2-2026-12-17/v2-m02-ig.jpg
 
 ## Réseaux sociaux : vendredi 18 décembre en vraie taille (cinéma 12 h, marchés de Noël 17 h) + PDF tour 14 (17/12/2026)
@@ -335,7 +335,7 @@ Cinéma sans trait ; marchés : sélection en photos, de Strasbourg à Marseille
 À valider.
 
 - Vendredi en vraie taille : https://castillet66.github.io/reseaux-vendredi-2026-12-17/vendredi.html
-- Le dossier du tour 14 pour ChatGPT : https://castillet66.github.io/reseaux-vendredi-2026-12-17/werup-dossier-tour-14.pdf
+- Le dossier du tour 14 : https://castillet66.github.io/reseaux-vendredi-2026-12-17/werup-dossier-tour-14.pdf
 - PNG — 12 h — cinéma : https://castillet66.github.io/reseaux-vendredi-2026-12-17/v1-c01-ig.jpg
 - PNG — 17 h — la carte des marchés : https://castillet66.github.io/reseaux-vendredi-2026-12-17/v1-m02-ig.jpg
 
@@ -406,11 +406,11 @@ Météo titrée par régions (Corse, Nord-Est), Ajaccio rapprochée de la Corse 
 - PNG — 8 h — la météo du jour : https://castillet66.github.io/reseaux-publications-2026-12-17/a05-instagram.jpg
 - PNG — 12 h — le jeu de Noël : https://castillet66.github.io/reseaux-publications-2026-12-17/j01-instagram.jpg
 
-## Réseaux sociaux : variantes gardées et jeux corrigés + dossier ChatGPT tour 13 (NON publié) (17/12/2026)
+## Réseaux sociaux : variantes gardées et jeux corrigés + dossier du tour 13 (NON publié) (17/12/2026)
 
 Repères des jeux en couleur ; énigmes plus subtiles (Lyon, « fil ») ; variante streaming retirée.
 
-- Le dossier du tour 13 pour ChatGPT (PDF) : https://castillet66.github.io/reseaux-variantes-v2-2026-12-17/werup-dossier-tour-13.pdf
+- Le dossier du tour 13 (PDF) : https://castillet66.github.io/reseaux-variantes-v2-2026-12-17/werup-dossier-tour-13.pdf
 - PNG — Variante — actualité en coupe verticale : https://castillet66.github.io/reseaux-variantes-v2-2026-12-17/x1.jpg
 - PNG — Variante — sorties en fenêtre penchée : https://castillet66.github.io/reseaux-variantes-v2-2026-12-17/x2.jpg
 - PNG — Variante — carburant en coupe verticale : https://castillet66.github.io/reseaux-variantes-v2-2026-12-17/x3.jpg
@@ -437,11 +437,11 @@ Chaque variante à côté de son modèle validé ; les jeux : réponse dans le p
 - PNG — Jeu — un seul mot complète les trois : https://castillet66.github.io/reseaux-variantes-2026-12-17/g4.jpg
 - PNG — Jeu — les mots mêlés de Noël : https://castillet66.github.io/reseaux-variantes-2026-12-17/j01.jpg
 
-## Réseaux sociaux : tour 12 — jeu aux mots vraiment cachés, horoscope corrigé, dossier ChatGPT (NON publié) (17/12/2026)
+## Réseaux sociaux : tour 12 — jeu aux mots vraiment cachés, horoscope corrigé, dossier (NON publié) (17/12/2026)
 
 Douze mots dans tous les sens, rien d'évident ; « Semaine » lisible sur le ciel ; le dossier pose la question des variations.
 
-- Le dossier du tour 12 pour ChatGPT (PDF) : https://castillet66.github.io/reseaux-tour12-2026-12-17/werup-dossier-tour-12.pdf
+- Le dossier du tour 12 (PDF) : https://castillet66.github.io/reseaux-tour12-2026-12-17/werup-dossier-tour-12.pdf
 - PNG — Jeu — le premier mot que vous voyez : https://castillet66.github.io/reseaux-tour12-2026-12-17/j01.jpg
 - PNG — Horoscope — les signes de feu, corrigé : https://castillet66.github.io/reseaux-tour12-2026-12-17/h02.jpg
 - PNG — Un univers par thème : https://castillet66.github.io/reseaux-tour12-2026-12-17/planche.jpg
@@ -524,7 +524,7 @@ Actualité = page de presse (outremer de Werup News) ; politique = dépêche (bl
 
 ## Réseaux sociaux : univers par thème, priorité 1 — horoscope adouci et recette en carnet (NON publié) (16/12/2026)
 
-Réponse de ChatGPT au tour 11 appliquée : horoscope sans grande bande, accents adoucis ; étapes de recette en carnet basilic avec phases et progression.
+Retours du tour 11 appliqués : horoscope sans grande bande, accents adoucis ; étapes de recette en carnet basilic avec phases et progression.
 
 - PNG — Horoscope 1/5 : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/h01.jpg
 - PNG — Horoscope 2/5 — feu : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/h02.jpg
@@ -537,11 +537,11 @@ Réponse de ChatGPT au tour 11 appliquée : horoscope sans grande bande, accents
 - PNG — Recette 4/5 — cuire : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/r04.jpg
 - PNG — Recette 5/5 — mixer et servir : https://castillet66.github.io/reseaux-tour11-priorite1-2026-12-16/r05.jpg
 
-## Réseaux sociaux : l'horoscope de la semaine sous la vraie Voie lactée + dossier ChatGPT tour 11 (NON publié) (16/12/2026)
+## Réseaux sociaux : l'horoscope de la semaine sous la vraie Voie lactée + dossier du tour 11 (NON publié) (16/12/2026)
 
 La Voie lactée de l'horoscope de l'application (ESO/S. Brunier), la vraie Lune (NASA) ; une couleur par élément.
 
-- Le dossier du tour 11 pour ChatGPT (PDF) : https://castillet66.github.io/reseaux-horoscope-cosmique-2026-12-16/werup-dossier-tour-11.pdf
+- Le dossier du tour 11 (PDF) : https://castillet66.github.io/reseaux-horoscope-cosmique-2026-12-16/werup-dossier-tour-11.pdf
 - PNG — Horoscope de la semaine — 1/5 : https://castillet66.github.io/reseaux-horoscope-cosmique-2026-12-16/h01.jpg
 - PNG — 2/5 — feu : https://castillet66.github.io/reseaux-horoscope-cosmique-2026-12-16/h02.jpg
 - PNG — 3/5 — terre : https://castillet66.github.io/reseaux-horoscope-cosmique-2026-12-16/h03.jpg
@@ -586,10 +586,10 @@ Un sujet par publication ; carrousels complets (sorties, recette, horoscope de l
 
 ## Réseaux sociaux : les publications de jeudi corrigées + six prototypes des nouveaux domaines (NON publié) (16/12/2026)
 
-Retours de ChatGPT appliqués (carburant, météo, légendes) ; prototypes : actualité du jour, sorties, score, recharge, recette pas à pas, horoscope.
+Retours appliqués (carburant, météo, légendes) ; prototypes : actualité du jour, sorties, score, recharge, recette pas à pas, horoscope.
 
 - Les textes des publications (légendes) : https://castillet66.github.io/reseaux-tour10-2026-12-16/legendes.html
-- Le dossier du tour 10 pour ChatGPT (PDF) : https://castillet66.github.io/reseaux-tour10-2026-12-16/werup-dossier-tour-10.pdf
+- Le dossier du tour 10 (PDF) : https://castillet66.github.io/reseaux-tour10-2026-12-16/werup-dossier-tour-10.pdf
 - PNG — Prototype — Actualité du jour · sommaire : https://castillet66.github.io/reseaux-tour10-2026-12-16/b01.jpg
 - PNG — Prototype — Actualité du jour · une page : https://castillet66.github.io/reseaux-tour10-2026-12-16/b02.jpg
 - PNG — Prototype — Sorties · couverture : https://castillet66.github.io/reseaux-tour10-2026-12-16/b03.jpg
@@ -617,12 +617,12 @@ Retours de ChatGPT appliqués (carburant, météo, légendes) ; prototypes : act
 - PNG — Streaming 3/4 : https://castillet66.github.io/reseaux-tour10-2026-12-16/a07c.jpg
 - PNG — Streaming 4/4 : https://castillet66.github.io/reseaux-tour10-2026-12-16/a07d.jpg
 
-## Réseaux sociaux : publications de jeudi 17 décembre, version 5 — dossier pour ChatGPT (NON publié) (16/12/2026)
+## Réseaux sociaux : publications de jeudi 17 décembre, version 5 — dossier (NON publié) (16/12/2026)
 
 Planètes aérées, couleur de la politique sur le verdict, météo revérifiée (Nice 14 °C, Dijon 11 °C).
 
 - Les textes des publications (légendes) : https://castillet66.github.io/reseaux-atelier-v5-2026-12-16/legendes.html
-- Le dossier pour ChatGPT (PDF) : https://castillet66.github.io/reseaux-atelier-v5-2026-12-16/werup-dossier-tour-9.pdf
+- Le dossier (PDF) : https://castillet66.github.io/reseaux-atelier-v5-2026-12-16/werup-dossier-tour-9.pdf
 - PNG — La grille du profil (recadrage Instagram) : https://castillet66.github.io/reseaux-atelier-v5-2026-12-16/grille.jpg
 - PNG — 1 — Cinéma : https://castillet66.github.io/reseaux-atelier-v5-2026-12-16/p01.jpg
 - PNG — 2 — Actualité : https://castillet66.github.io/reseaux-atelier-v5-2026-12-16/p02.jpg
@@ -732,7 +732,7 @@ Signature centrée optiquement et colorée d'après les vrais pixels ; source su
 
 Parc des Princes, logos officiels des chaînes et de Netflix, Terre et Lune en grand, textes agrandis, consigne du jeu dessinée, source placée là où elle ne gêne pas.
 
-- Le dossier pour ChatGPT (PDF, 14 pages) : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/werup-dossier-tour-8.pdf
+- Le dossier (PDF, 14 pages) : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/werup-dossier-tour-8.pdf
 - PNG — La grille du profil (recadrage Instagram) : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/grille.jpg
 - PNG — 1 — Cinéma : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s01.jpg
 - PNG — 2 — Sport : https://castillet66.github.io/reseaux-serie-v3-2026-12-16/s02.jpg
@@ -751,7 +751,7 @@ Parc des Princes, logos officiels des chaînes et de Netflix, Terre et Lune en g
 
 Thème toujours centré sous le logo ; source seulement quand elle est nécessaire, en quelques mots ; consigne du jeu visible ; carte météo agrandie.
 
-- Le dossier pour ChatGPT (PDF, 14 pages) : https://castillet66.github.io/reseaux-serie-v2-2026-12-16/werup-dossier-tour-8.pdf
+- Le dossier (PDF, 14 pages) : https://castillet66.github.io/reseaux-serie-v2-2026-12-16/werup-dossier-tour-8.pdf
 - PNG — La grille du profil (recadrage Instagram) : https://castillet66.github.io/reseaux-serie-v2-2026-12-16/grille.jpg
 - PNG — 1 — Cinéma : https://castillet66.github.io/reseaux-serie-v2-2026-12-16/s01.jpg
 - PNG — 2 — Sport : https://castillet66.github.io/reseaux-serie-v2-2026-12-16/s02.jpg
@@ -770,7 +770,7 @@ Thème toujours centré sous le logo ; source seulement quand elle est nécessai
 
 Bandes et source sur le côté conservées ; signature loin du titre ; carburant national ; images en grand ; classement aux chiffres du site.
 
-- Le dossier pour ChatGPT (PDF, 14 pages) : https://castillet66.github.io/reseaux-serie-2026-12-16/werup-dossier-tour-8.pdf
+- Le dossier (PDF, 14 pages) : https://castillet66.github.io/reseaux-serie-2026-12-16/werup-dossier-tour-8.pdf
 - PNG — La grille du profil (recadrage Instagram) : https://castillet66.github.io/reseaux-serie-2026-12-16/grille.jpg
 - PNG — 1 — Cinéma : https://castillet66.github.io/reseaux-serie-2026-12-16/s01.jpg
 - PNG — 2 — Sport : https://castillet66.github.io/reseaux-serie-2026-12-16/s02.jpg
@@ -787,9 +787,9 @@ Bandes et source sur le côté conservées ; signature loin du titre ; carburant
 
 ## Réseaux sociaux : tour 8 — douze publications, sept registres (NON publié) (16/12/2026)
 
-Corrections du tour 7 de ChatGPT appliquées. Un seul format (1080 × 1350).
+Corrections du tour 7 appliquées. Un seul format (1080 × 1350).
 
-- Le dossier pour ChatGPT (PDF, 14 pages) : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/werup-dossier-tour-8.pdf
+- Le dossier (PDF, 14 pages) : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/werup-dossier-tour-8.pdf
 - PNG — La grille du profil (recadrage Instagram) : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/grille.jpg
 - PNG — 1 — Le ciel : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x01.jpg
 - PNG — 2 — Cinéma : https://castillet66.github.io/reseaux-grille-t8-2026-12-16/x02.jpg
@@ -808,7 +808,7 @@ Corrections du tour 7 de ChatGPT appliquées. Un seul format (1080 × 1350).
 
 Un seul format (1080 × 1350). Chaque visuel vérifié en grand et à la taille d'un iPhone.
 
-- Le dossier pour ChatGPT (PDF, 9 pages) : https://castillet66.github.io/reseaux-six-2026-12-16/werup-dossier-tour-7.pdf
+- Le dossier (PDF, 9 pages) : https://castillet66.github.io/reseaux-six-2026-12-16/werup-dossier-tour-7.pdf
 - PNG — Cinéma : https://castillet66.github.io/reseaux-six-2026-12-16/v01.jpg
 - PNG — Actualité : https://castillet66.github.io/reseaux-six-2026-12-16/v02.jpg
 - PNG — Météo : https://castillet66.github.io/reseaux-six-2026-12-16/v03.jpg
@@ -950,7 +950,7 @@ Une vraie information par publication, bandes de couleur vive, photo plein cadre
 - PNG — 8 — Ce week-end : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-08.jpg
 - PNG — 9 — Calendrier : https://castillet66.github.io/reseaux-info-couleurs-2026-12-16/info-09.jpg
 
-## Réseaux sociaux : carrousel de présentation, corrections de ChatGPT (tour 5) appliquées — NON publié (16/12/2026)
+## Réseaux sociaux : carrousel de présentation, corrections du tour 5 appliquées — NON publié (16/12/2026)
 
 10 pages + la publication « pleine Lune » à part + la grille du profil à 3 colonnes.
 
@@ -985,7 +985,7 @@ Chaque publication prend le monde de son sujet ; la seule touche orange est la s
 
 ## Réseaux sociaux : carrousel de lancement, version 7 — six formats (NON publié) (16/12/2026)
 
-Direction de ChatGPT appliquée : six formats différents, une seule touche orange, W en haut à droite, logo complet en première et dernière image.
+Direction appliquée : six formats différents, une seule touche orange, W en haut à droite, logo complet en première et dernière image.
 
 - PNG — 1 — Votre journée (diagonale) : https://castillet66.github.io/reseaux-lancement-v7-2026-12-16/v7-01.jpg
 - PNG — 2 — Werup News (bandes) : https://castillet66.github.io/reseaux-lancement-v7-2026-12-16/v7-02.jpg
@@ -1015,7 +1015,7 @@ Lettres à cheval sur ENFIN et NEWS, bords nets ; jeux avec des lettres en bois.
 
 ## Réseaux sociaux : carrousel de lancement, version 5 (lettres à cheval, NON publié) (16/12/2026)
 
-Corrections de ChatGPT, profondeur nette, lettres devant et derrière le sujet.
+Corrections appliquées, profondeur nette, lettres devant et derrière le sujet.
 
 - PNG — 1 — Ouverture : https://castillet66.github.io/reseaux-lancement-v5-2026-12-16/v5-01.jpg
 - PNG — 2 — Werup News : https://castillet66.github.io/reseaux-lancement-v5-2026-12-16/v5-02.jpg
@@ -1030,7 +1030,7 @@ Corrections de ChatGPT, profondeur nette, lettres devant et derrière le sujet.
 
 ## Réseaux sociaux : carrousel de lancement, version 4 (profondeur nette, NON publié) (16/12/2026)
 
-Corrections de ChatGPT appliquées ; le téléphone, la Terre et la fourchette passent devant le mot, bords nets.
+Corrections appliquées ; le téléphone, la Terre et la fourchette passent devant le mot, bords nets.
 
 - PNG — 1 — Ouverture : https://castillet66.github.io/reseaux-lancement-v4-2026-12-16/v4-01.jpg
 - PNG — 2 — Werup News : https://castillet66.github.io/reseaux-lancement-v4-2026-12-16/v4-02.jpg
@@ -1098,11 +1098,11 @@ Photo plein cadre, mot géant orange derrière le sujet, titre énorme.
 - PNG — Météo : https://castillet66.github.io/reseaux-la-une-2026-12-15/une-4.jpg
 - PNG — Week-end : https://castillet66.github.io/reseaux-la-une-2026-12-15/une-5.jpg
 
-## Réseaux sociaux : le dossier de direction artistique pour ChatGPT (15/12/2026)
+## Réseaux sociaux : le dossier de direction artistique (15/12/2026)
 
-Le texte à copier et le dossier PDF à joindre.
+Le dossier PDF.
 
-- Le texte à copier : https://castillet66.github.io/reseaux-da-chatgpt-2026-12-15/index.html
+- La page : https://castillet66.github.io/reseaux-da-chatgpt-2026-12-15/index.html
 - Le dossier PDF : https://castillet66.github.io/reseaux-da-chatgpt-2026-12-15/dossier-werup-da.pdf
 
 ## Réseaux sociaux : le carrousel complet, VERSION 10 — 12 images (aperçu, NON publié) (15/12/2026)
@@ -1270,7 +1270,7 @@ Maquette avec les vraies données et les vraies photos du 10 décembre. Rien n'e
 
 En production depuis 20 h 14 (07/12), vérifié sur werup.app.
 
-- PNG — La feuille du lieu : la carte d'Apple dès l'ouverture, votre adresse, Partager et Marquer, « Partager où je suis » (au ski, en montagne, en randonnée, en mer…), vos Lieux à la façon de Plans : https://castillet66.github.io/ou-je-suis-2026-12-07/1-la-feuille.jpg
+- PNG — La feuille du lieu : la carte d'Apple dès l'ouverture, votre adresse, Partager et Marquer, « Partager où je suis » (au ski, en montagne, en randonnée, en mer…), vos Lieux : https://castillet66.github.io/ou-je-suis-2026-12-07/1-la-feuille.jpg
 - PNG — Ce que reçoit la personne : « En mer », la carte, les coordonnées que lisent les secours, et le 196 puis le 112 : https://castillet66.github.io/ou-je-suis-2026-12-07/2-en-mer.jpg
 - PNG — « Au ski » : l'altitude quand le téléphone la donne, et le 112 : https://castillet66.github.io/ou-je-suis-2026-12-07/3-au-ski.jpg
 - PNG — Plus bas : vos villes, et les positions envoyées et reçues (Récents), effaçables : https://castillet66.github.io/ou-je-suis-2026-12-07/4-recents.jpg
@@ -1291,8 +1291,8 @@ En production depuis 2 h 06 (05/12). La Lune n'est pas levée cette nuit (lever 
 Tout est en production (dernière publication à 23 h 33).
 
 - PNG — L'accueil en production à 23 h 36, à Elne, de haut en bas (quatre colonnes) : titres au-dessus pour le Sport et la Route, trois cartes-images : https://castillet66.github.io/accueil-calme-2026-12-04/00-accueil-final.jpg
-- PNG — « Sur la route » : à gauche aujourd'hui, à droite la grammaire d'Apple — le symbole blanc dans une tuile de couleur, les noms en blanc : https://castillet66.github.io/accueil-calme-2026-12-04/0-sur-la-route-avant-apres.jpg
-- PNG — Les raccourcis définitifs, posés sur votre capture : https://castillet66.github.io/accueil-calme-2026-12-04/6-en-tete-definitif.jpg
+- PNG — « Sur la route » : à gauche aujourd'hui, à droite le symbole blanc dans une tuile de couleur, les noms en blanc : https://castillet66.github.io/accueil-calme-2026-12-04/0-sur-la-route-avant-apres.jpg
+- PNG — Les raccourcis définitifs, en situation : https://castillet66.github.io/accueil-calme-2026-12-04/6-en-tete-definitif.jpg
 - PNG — La série définitive : un verre bleu nuit, des dessins pleins de même poids, la pompe et la borne sans socle : https://castillet66.github.io/accueil-calme-2026-12-04/5-raccourcis-definitifs.jpg
 - PNG — L'accueil à Elne, avant et après : raccourcis en verre sombre, aucune carte violette en tête de Sortir, le Cinéma en second : https://castillet66.github.io/accueil-calme-2026-12-04/1-accueil-avant-apres.jpg
 - PNG — Les raccourcis : les mêmes dessins, une seule matière : https://castillet66.github.io/accueil-calme-2026-12-04/2-raccourcis-avant-apres.jpg
@@ -1410,11 +1410,11 @@ Générées avec Nano Banana Pro (Google), une fiche de style commune ; posées 
 
 ## L'en-tête de l'accueil — trois façons de dessiner les rubriques (03/12/2026)
 
-Le verre épais (texture 2) pour toutes ; les symboles d'une vraie famille dessinée comme ceux d'Apple (Phosphor, libre de droits). Rien n'est publié dans Werup.
+Le verre épais (texture 2) pour toutes ; les symboles d'une vraie famille (Phosphor, libre de droits). Rien n'est publié dans Werup.
 
 - Les trois propositions, l'une sous l'autre : https://castillet66.github.io/entete-icones-2026-12-03/index.html
 - PNG — A — Symboles pleins, éclairés : https://castillet66.github.io/entete-icones-2026-12-03/plein.png
-- PNG — B — Tuiles d'application, à la Apple : https://castillet66.github.io/entete-icones-2026-12-03/tuile.png
+- PNG — B — Tuiles d'application : https://castillet66.github.io/entete-icones-2026-12-03/tuile.png
 - PNG — C — Symboles deux tons : https://castillet66.github.io/entete-icones-2026-12-03/duo.png
 
 ## L'en-tête de l'accueil — trois textures pour les capsules (03/12/2026)
@@ -1422,8 +1422,8 @@ Le verre épais (texture 2) pour toutes ; les symboles d'une vraie famille dessi
 Sur la vraie page, rien n'est publié dans Werup. Même forme (symbole au-dessus du nom), même lumière (la teinte vive de la photo) : seule la matière change.
 
 - Les trois textures, l'une sous l'autre : https://castillet66.github.io/entete-textures-2026-12-03/index.html
-- PNG — 1 — Verre fumé (ChatGPT) : https://castillet66.github.io/entete-textures-2026-12-03/fume.png
-- PNG — 2 — Verre épais, à la Apple : https://castillet66.github.io/entete-textures-2026-12-03/epais.png
+- PNG — 1 — Verre fumé : https://castillet66.github.io/entete-textures-2026-12-03/fume.png
+- PNG — 2 — Verre épais : https://castillet66.github.io/entete-textures-2026-12-03/epais.png
 - PNG — 3 — Verre teinté, grain fin : https://castillet66.github.io/entete-textures-2026-12-03/teinte.png
 
 ## L'en-tête de l'accueil — avant / après (proposition) (03/12/2026)
@@ -1455,15 +1455,15 @@ Maquette dans la vraie page Sortir, contenu réel ; non publié.
 
 ## « Aujourd'hui » — la tuile satinée (02/12/2026)
 
-Direction ChatGPT, dans le vrai accueil ; non publié.
+Nouvelle direction, dans le vrai accueil ; non publié.
 
 - L'aperçu : https://castillet66.github.io/aujourdhui-satin-2026-12-02/index.html
 - PNG — Le jour : https://castillet66.github.io/aujourdhui-satin-2026-12-02/jour-430.png
 - PNG — Le soir : https://castillet66.github.io/aujourdhui-satin-2026-12-02/soir-430.png
 
-## « Aujourd'hui » : demande de direction à ChatGPT (02/12/2026)
+## « Aujourd'hui » : demande de direction (02/12/2026)
 
-Capture et brief de la tuile, pour ChatGPT.
+Capture et brief de la tuile.
 
 - Le brief : https://castillet66.github.io/aujourdhui-brief-chatgpt-2026-12-02/index.html
 - PNG — La tuile actuelle : https://castillet66.github.io/aujourdhui-brief-chatgpt-2026-12-02/tuile-actuelle.png
@@ -1550,7 +1550,7 @@ Proposition en images : jeu du jour, film ce soir, votre match ; à la place du 
 
 ## La carte Sport à la une (01/12/2026)
 
-Un match en grand, deux autres à la manière d'Apple Sports ; publiée le 01/12 au soir.
+Un match en grand et deux autres ; publiée le 01/12 au soir.
 
 - La page, à lire sur iPhone : https://castillet66.github.io/sport-a-la-une-v2-2026-12-01/index.html
 - PNG — iPhone : https://castillet66.github.io/sport-a-la-une-v2-2026-12-01/telephone.png
@@ -1591,7 +1591,7 @@ Nom d'usage s'il tient, sinon le sigle des retransmissions ; éprouvé avec les 
 
 ## La carte Sport : la vitrine (01/12/2026)
 
-Le dégradé vert et trois vrais matchs du jour, à la manière d'Apple Sports ; rendue sur la vraie page, non publiée.
+Le dégradé vert et trois vrais matchs du jour ; rendue sur la vraie page, non publiée.
 
 - La page, à lire sur iPhone : https://castillet66.github.io/sport-vitrine-2026-12-01/index.html
 - PNG — Au téléphone : https://castillet66.github.io/sport-vitrine-2026-12-01/sport-390.png
@@ -1681,19 +1681,19 @@ Captures de l'accueil réel (werup.app) sur iPhone ; les variantes sont le vrai 
 
 ## Werup Sport publié : la rubrique en images, la fiche de match aux couleurs des clubs, l'accueil (17/11/2026)
 
-Captures de la VRAIE application en ligne (werup.app), iPhone 390 × 844, prises le 17/11 vers 4 h après la publication (déploiement 66266f8b). Les deux dernières images comparent les titres avant / après l'essai de la voix du sport (D-2165), à confirmer par Geoffrey.
+Captures de la VRAIE application en ligne (werup.app), iPhone 390 × 844, prises le 17/11 vers 4 h après la publication (déploiement 66266f8b). Les deux dernières images comparent les titres avant / après l'essai de la voix du sport (D-2165), à confirmer.
 
 - Les captures, à regarder sur l'iPhone : https://castillet66.github.io/sport-publie-2026-11-17/index.html
 
 ## Werup Sport : les maquettes à valider (football d'abord, Mes équipes, feuille de match, Ligue 1, USAP, Super League, rituel Mon Werup) (16/11/2026)
 
-Dossier de travail pour ChatGPT et Geoffrey, PAS une livraison de l'application : aucune ligne de code n'a changé pour ces maquettes. 54 images au format iPhone (390 × 844, rendues ×2), toutes faites avec les vraies données de la base de production relues le 16/11/2026 au soir (classements, matchs, écussons, résumés officiels) ; les états « en direct » sont des reconstitutions datées d'un instant réel, dites comme telles sur chaque image. Contre-vérifié à la main : France 2-1 Turquie (15/11), Lens 1-2 Marseille (J10), cinq victoires de suite de Marseille.
+Dossier de travail, PAS une livraison de l'application : aucune ligne de code n'a changé pour ces maquettes. 54 images au format iPhone (390 × 844, rendues ×2), toutes faites avec les vraies données de la base de production relues le 16/11/2026 au soir (classements, matchs, écussons, résumés officiels) ; les états « en direct » sont des reconstitutions datées d'un instant réel, dites comme telles sur chaque image. Contre-vérifié à la main : France 2-1 Turquie (15/11), Lens 1-2 Marseille (J10), cinq victoires de suite de Marseille.
 
-- Le dossier complet : images, parcours, direction, décisions : https://castillet66.github.io/sport-maquettes-2026-11-16/index.html
+- Le dossier : images et parcours : https://castillet66.github.io/sport-maquettes-2026-11-16/index.html
 
 ## Werup Sport : proposition de présentation (plusieurs sports, Mes équipes, rail de l'accueil, NRL) (16/11/2026)
 
-Document de travail pour ChatGPT, pas encore une livraison de l'application. Construit le 16/11 par un travail de conception en lecture seule (état des lieux du code, charte, données réelles en base, références d'applications de sport), trois directions concurrentes jugées puis fusionnées. Données citées : réelles, relevées le 16/11/2026. La production n'a pas changé pour cette proposition.
+Document de travail, pas encore une livraison de l'application. Construit le 16/11 par un travail de conception en lecture seule (état des lieux du code, charte, données réelles en base, références d'applications de sport), trois directions concurrentes jugées puis fusionnées. Données citées : réelles, relevées le 16/11/2026. La production n'a pas changé pour cette proposition.
 
 - La proposition, lisible : https://castillet66.github.io/sport-ux-2026-11-16/index.html
 - La même, en Markdown : https://castillet66.github.io/sport-ux-2026-11-16/proposition.md
@@ -1703,7 +1703,7 @@ Document de travail pour ChatGPT, pas encore une livraison de l'application. Con
 EN PRODUCTION sur werup.app depuis le 14/11 à 14 h 51 (déploiement c112d622, code main 2e465176b). Formats : 440 × 796, la hauteur visible d'un iPhone Pro Max dans Safari. Les images 01 à 10 sont prises en local sur le même code (les parties sont construites pour la capture) ; la 11 est prise EN PRODUCTION. Aucune partie finie ni aucun tirage du Jackpot en production.
 
 - PNG — EN PRODUCTION — le Jackpot sur un Pro Max : la machine en grand, l'ananas, « Jouer », et la mention légale en petit avec « Règles et chances » à sa suite. Plus rien ne défile. : https://castillet66.github.io/jeux-finition-2026-11-14/captures/11-jackpot-production.png
-- PNG — Ta capture du vote, refaite : sur un Pro Max dans Safari, tout tient — la table prend la place qui reste, rien ne défile. : https://castillet66.github.io/jeux-finition-2026-11-14/captures/07-intrus-vote-pro-max.png
+- PNG — Le vote, refait : sur un Pro Max dans Safari, tout tient — la table prend la place qui reste, rien ne défile. : https://castillet66.github.io/jeux-finition-2026-11-14/captures/07-intrus-vote-pro-max.png
 - PNG — « C'est à… » : le bouton « Au tour de… » ne passe plus sous le bord (il dépassait de 6 px). : https://castillet66.github.io/jeux-finition-2026-11-14/captures/08-intrus-tour-pro-max.png
 - PNG — La fin de manche : le bouton reste en bas ; si la tablée est longue, seul le milieu défile, comme dans Qui suis-je ?. : https://castillet66.github.io/jeux-finition-2026-11-14/captures/09-intrus-points-pro-max.png
 - PNG — La pause de L'Intrus : Continuer, Nouvelle partie, Revenir à la table, Sortir du jeu — qui sort vraiment (avant, on restait coincé sur le jeu). : https://castillet66.github.io/jeux-finition-2026-11-14/captures/03-intrus-pause.png
@@ -1776,7 +1776,7 @@ Simulateur iOS 27.2 (Xcode 27.2). App compilée depuis chantier/werup-ios (3b0f0
 
 ## Audyxia — la page du groupe (prête, pas encore en ligne sur audyxia.com) (13/11/2026)
 
-Page unique d’Audyxia, nom de groupe des projets numériques édités par ELEVORO. Contenu réel : SIREN, SIRET du siège et TVA repris de l’attestation RNE du 10/11/2026 et des mentions de werup.app ; directeur de la publication Florian Mendez (RNE) ; téléphone 04 68 88 24 01 repris des mentions de travaux66.fr, à confirmer par Geoffrey. PAS ENCORE EN LIGNE sur audyxia.com : le raccordement DNS attend l’accord explicite de Geoffrey, et contact@audyxia.com ne reçoit pas encore de courrier. Hébergement prévu : GitHub Pages (gratuit).
+Page unique d’Audyxia, nom de groupe des projets numériques édités par ELEVORO. Contenu réel : SIREN, SIRET du siège et TVA repris de l’attestation RNE du 10/11/2026 et des mentions de werup.app ; directeur de la publication (RNE) ; téléphone à confirmer. PAS ENCORE EN LIGNE sur audyxia.com : raccordement DNS en attente, et contact@audyxia.com ne reçoit pas encore de courrier. Hébergement prévu : GitHub Pages (gratuit).
 
 - La page elle-même, telle qu’elle sera publiée sur audyxia.com : https://castillet66.github.io/audyxia-site-2026-11-13/index.html
 - PNG — Téléphone (390 px), prise juste avant un dernier réglage : le lien « Mentions légales » de l’en-tête est désormais masqué sous 560 px et reste en pied de page : https://castillet66.github.io/audyxia-site-2026-11-13/captures/audyxia-telephone.png
@@ -1853,9 +1853,9 @@ EN PRODUCTION sur werup.app (déploiement 79ecd433, code 4817a7a3b), captures du
 - PNG — Production, ordinateur 1 440 × 900 — La feuille Pause (Échap ou P au clavier ; → Trouvé, ← Passer) : https://castillet66.github.io/qui-suis-je-v4-2026-11-12/captures/ordi-06-pause.png
 - PNG — Production, ordinateur 1 440 × 900 — Le récapitulatif en deux colonnes : https://castillet66.github.io/qui-suis-je-v4-2026-11-12/captures/ordi-07-recap.png
 
-## Qui suis-je ? v3 — simplifié après ton retour : mots faciles, aucun geste, rien qui défile tout seul (12/11/2026)
+## Qui suis-je ? v3 — simplifié : mots faciles, aucun geste, rien qui défile tout seul (12/11/2026)
 
-EN PRODUCTION sur werup.app (déploiement d9fea35a, code 1ddc80625). Captures de werup.app le 12/11 vers 13 h 15 : Chromium émulé iPhone 390 × 844 ×2, et iPad 1024 × 1366 ; partie menée jusqu'au récapitulatif du 1er tour, jamais jusqu'au bilan (rien écrit en base). Les personnes du parcours sont des AGENTS : rien n'a été essayé sur un vrai iPhone, iPad ou Android — la liste de contrôle est dans docs/JEUX.md §11.8.
+EN PRODUCTION sur werup.app (déploiement d9fea35a, code 1ddc80625). Captures de werup.app le 12/11 vers 13 h 15 : Chromium émulé iPhone 390 × 844 ×2, et iPad 1024 × 1366 ; partie menée jusqu'au récapitulatif du 1er tour, jamais jusqu'au bilan (rien écrit en base). Parcours simulé : rien n'a été essayé sur un vrai iPhone, iPad ou Android — la liste de contrôle est dans docs/JEUX.md §11.8.
 
 - PNG — Production — La démonstration, image 1 : le téléphone debout sur le front. Elle ne défile plus toute seule : on lit, puis on touche « Suivant » : https://castillet66.github.io/qui-suis-je-v3-2026-11-12/captures/01-demo-1.png
 - PNG — Production — Image 2 : les autres le font deviner, sans dire le mot : https://castillet66.github.io/qui-suis-je-v3-2026-11-12/captures/02-demo-2.png
@@ -1913,7 +1913,7 @@ Rien n'est publié sur werup.app. Commit 66676ff91 (branche chantier/national-lo
 
 ## Qui suis-je ? v2 — refondu après l'essai sur iPhone (12/11/2026)
 
-EN PRODUCTION sur werup.app (déploiement efc08746, code 04c7dae4c). « Production » : captures de werup.app le 12/11 vers 11 h 45, Chromium émulé iPhone 390 × 844 ×2, capteurs SIMULÉS ; partie menée jusqu'au 2e tour, jamais jusqu'au bilan (la réclamation de jetons écrirait en base). « Local » : serveur de développement de la même version, partie à dix jouée par un agent (390 × 844, ×1) ; le service des jetons n'y répond pas. Rien n'a été essayé sur un vrai téléphone : la liste de contrôle est dans docs/JEUX.md §11.8.
+EN PRODUCTION sur werup.app (déploiement efc08746, code 04c7dae4c). « Production » : captures de werup.app le 12/11 vers 11 h 45, Chromium émulé iPhone 390 × 844 ×2, capteurs SIMULÉS ; partie menée jusqu'au 2e tour, jamais jusqu'au bilan (la réclamation de jetons écrirait en base). « Local » : serveur de développement de la même version, partie à dix d'essai (390 × 844, ×1) ; le service des jetons n'y répond pas. Rien n'a été essayé sur un vrai téléphone : la liste de contrôle est dans docs/JEUX.md §11.8.
 
 - PNG — Production — La démonstration, image 1 : un joueur, le téléphone sur le front ; lui seul ne voit pas le mot : https://castillet66.github.io/qui-suis-je-v2-2026-11-12/captures/01-demo-1.png
 - PNG — Production — Image 2 : les autres le font deviner, tous ensemble, sans dire le mot : https://castillet66.github.io/qui-suis-je-v2-2026-11-12/captures/02-demo-2.png
@@ -2526,7 +2526,7 @@ Magasin A/B/C et prix inventés, bandeau permanent ; panier complet, périmètre
 
 ## Recettes — les prix des courses : actualisation et comparaison équitable (31/10/2026)
 
-Aucun prix actuel affiché : aucune source gratuite autorisée ; une source payante attend ta décision. L'actualisation quotidienne tourne, la comparaison à produits équivalents est prête, les titres respirent.
+Aucun prix actuel affiché : aucune source gratuite autorisée ; une source payante attend une décision. L'actualisation quotidienne tourne, la comparaison à produits équivalents est prête, les titres respirent.
 
 - Où en est la connexion, ce qui est terminé, le scénario, les contrôles : https://castillet66.github.io/recettes-2026-10-31-prix/index.html
 - PNG — Courses, le titre dégagé : https://castillet66.github.io/recettes-2026-10-31-prix/captures/iphone-courses-titre.png

@@ -12,7 +12,7 @@
  {
   "titre": "Autour de moi — un écran de carte, sans flou (branche chantier/autour-de-moi-finitions)",
   "url": "https://doll-ballet-pets-defines.trycloudflare.com/autour",
-  "note": "Build du commit db5f44c24 (D-1443) ; lectures de production, aucune écriture. Pour l'iPhone, inaccessible à ChatGPT."
+  "note": "Build du commit db5f44c24 (D-1443) ; lectures de production, aucune écriture. Pour l'iPhone."
  },
  {
   "titre": "Agenda — la carte et le programme (branche chantier/agenda-carte)",

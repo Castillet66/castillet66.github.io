@@ -1,6 +1,6 @@
 # Werup Sport : proposition finale
 
-*16 novembre 2026. Pour ChatGPT, qui organise le projet, et pour le développeur. Trois propositions, notées par deux jurys, sont fusionnées ici. Rien n'a été codé : tout a été lu, et les points contestés ont été revérifiés dans le dépôt (voir §18).*
+*16 novembre 2026. Trois propositions, notées par deux jurys, sont fusionnées ici. Rien n'a été codé : tout a été lu, et les points contestés ont été revérifiés dans le dépôt (voir §18).*
 
 ---
 
@@ -111,7 +111,7 @@ La barre basse ne change pas : c'est une ligne rouge. On arrive au Sport par cin
    - une porte vers `/sport` dans le groupe Sport (question 13) ;
    - l'index de saisie, généré depuis le catalogue et `sport_equipes` : « psg », « top 14 », « xiii » et « foot » mènent aux bonnes pages.
 3. **Mon Werup › Suivis** : chaque équipe mène à sa page, et « Modifier » ouvre la feuille Mes équipes.
-4. **Le menu « Explorer Werup » du pied** : une entrée « Sport » (`portes.ts`), qui appartient à la session « Werup cleanup et SEO national » (D-2083).
+4. **Le menu « Explorer Werup » du pied** : une entrée « Sport » (`portes.ts`), qui appartient au chantier du ménage et du référencement national (D-2083).
 5. **Les raccourcis de la rangée de tête** : USAP et Dragons restent choisissables. Rien n'est ajouté.
 
 ---
@@ -177,7 +177,7 @@ L'USAP (`#7c1220`) et les Dragons (`#9a6a00`) gardent leur teinte : on ne retire
 ### 5.7 Données et propriété
 
 - **Données :** une seule lecture serveur, `rencontresDesEquipes(ids)`, remplace les deux requêtes `[usap]` et `[dragons]` du loader. Dans le registre `chapitres.ts`, la source devient « les calendriers et résultats des équipes que tu suis ».
-- **Propriété :** ces cartes et leur règle appartiennent à la session « Werup cleanup et SEO national » (MN-02). Il faut une coordination écrite dans `docs/CHANTIERS.md` **avant la première ligne de code**.
+- **Propriété :** ces cartes et leur règle appartiennent au chantier du ménage et du référencement national (MN-02). Il faut une coordination écrite dans `docs/CHANTIERS.md` **avant la première ligne de code**.
 
 ---
 
@@ -254,7 +254,7 @@ L'USAP (`#7c1220`) et les Dragons (`#9a6a00`) gardent leur teinte : on ne retire
 4. **Classement**, s'il est publié : un extrait de 5 lignes centré sur l'équipe, sa ligne en graisse, puis une porte vers le classement complet.
 5. **Vidéos**, seulement si une chaîne officielle intégrable est déclarée pour l'équipe : un rail de vignettes, le lecteur monté au toucher.
 6. **Actualités**, seulement si une source réelle existe (aujourd'hui l'USAP et les Dragons) : titre, source et date, sans extrait de tiers (question 11).
-7. **Complément du club** : un emplacement facultatif, rempli seulement avec des faits vérifiés. Il contient le stade et sa capacité, la billetterie et le site officiel (jamais en premier geste), et pour les Dragons la signature « Allez papa d'amour ♥ Alma », intacte et protégée par son test (question 6).
+7. **Complément du club** : un emplacement facultatif, rempli seulement avec des faits vérifiés. Il contient le stade et sa capacité, la billetterie et le site officiel (jamais en premier geste), et pour les Dragons la signature de la page, intacte et protégée par son test (question 6).
 8. **Mentions** : fraîcheur et non-affiliation. Aucun nom de fournisseur.
 
 **États :**
@@ -306,7 +306,7 @@ C'est une `PulseModal` de nature « choisir » : verre fumé, texte au contraste
 
 - La tuile d'identifiant « sport » est **« Sport et sensations »** : c'est la pratique, et elle mène à Sortir. **On n'y touche pas.**
 - **Proposé (sans dépense) :** une porte « Tout voir » vers `/sport` sur la ligne de titre du groupe. Cela demande une petite extension de `GroupeCatalogue`, qui n'a pas de porte aujourd'hui.
-- **Les tuiles du groupe** (aujourd'hui USAP et Dragons pour tout le monde) : leur devenir est à trancher avec la session du ménage national (question 13).
+- **Les tuiles du groupe** (aujourd'hui USAP et Dragons pour tout le monde) : leur devenir est à trancher avec le chantier du ménage national (question 13).
 
 ---
 
@@ -367,7 +367,7 @@ C'est une `PulseModal` de nature « choisir » : verre fumé, texte au contraste
 
 - **Un seul geste : « Suivre », sur une équipe.**
   - Les compétitions s'en déduisent (`competitionsDeLEquipe`).
-  - On évite ainsi le défaut d'Apple Sports, où suivre une équipe ne montre pas sa ligue.
+  - Suivre une équipe montre donc sa ligue.
   - Il n'y a pas d'épinglage de compétition sans équipe dans cette première version (question 14).
 - **Où l'on suit :**
   - la tête de la page d'une équipe ;
@@ -431,7 +431,7 @@ Une compétition activée mais encore vide reste invisible.
   - le point blanc `PastilleNouveaute` sur la tête de son bloc (ou sur l'onglet d'un nouveau sport) et sur sa rangée dans la feuille Mes équipes ;
   - il s'éteint à la première visite de la page, et au plus tard après 14 jours (question 15).
 - **Jamais** de badge rouge, d'orange, de bandeau ni de carte d'annonce.
-- **Hors de l'app :** Geoffrey communique sur les réseaux, avec l'adresse stable de la page (werup.app/sport/rugby-a-xiii/nrl).
+- **Hors de l'app :** l'annonce se fait sur les réseaux, avec l'adresse stable de la page (werup.app/sport/rugby-a-xiii/nrl).
 - **Une notification « Nouveau : la NRL »** passera seulement par SPT-08 et par le consentement aux notifications.
 
 ### 9.4 La NRL
@@ -516,7 +516,7 @@ Voir le verdict séparé. En résumé : elle est faisable avec l'abonnement TheS
 ## 12. Risques
 
 1. **Soudure à deux clubs, dans au moins 10 contrats.** C'est un chantier de niveau D. Une migration du suivi ratée ferait perdre leurs suivis aux utilisateurs.
-2. **Périmètre partagé.** Les cartes de l'accueil et la règle D-2079 (MN-02), le menu « Explorer Werup » (`portes.ts`) et la Recherche touchent la session « Werup cleanup et SEO national ». Les sections de Mon Werup touchent aussi d'autres sessions. Une coordination écrite dans `CHANTIERS.md` est obligatoire avant d'écrire.
+2. **Périmètre partagé.** Les cartes de l'accueil et la règle D-2079 (MN-02), le menu « Explorer Werup » (`portes.ts`) et la Recherche touchent le chantier du ménage et du référencement national. Les sections de Mon Werup touchent aussi d'autres chantiers. Une coordination écrite dans `CHANTIERS.md` est obligatoire avant d'écrire.
 3. **Changement visible.** Le rail garde sa forme et ses dimensions, et rien n'est ajouté hors du sport. La cible du toucher change (feuille de match) : c'est dans la refonte demandée, et c'est annoncé.
 4. **Abonnements au 16/12.** Sans renouvellement :
    - le Nations Championship s'éteint ;
@@ -564,9 +564,9 @@ Chaque lot est livré seul, avec ses tests écrits et passés avant le commit. U
 
 | Lot | Contenu | Attend | Niveau |
 | --- | --- | --- | --- |
-| **B1. Pages nationales** | • `/sport`, `/sport/{sport}`, la page de compétition, la page d'équipe. • Les 301 vers `/rugby/*`. • En-tête « Sport », replis, SEO (titres, canonique, plan du site, 404), en coordination avec la session SEO. • La feuille Mes équipes. • Mon Werup › Suivis à N équipes. • L'extension de contrat « retiree dans une liste ». • La charte §12. • Responsive à 320, 390 et 1280 px. | Questions 5, 9, 10, 14 (des valeurs par défaut sont proposées : on peut commencer) | D |
+| **B1. Pages nationales** | • `/sport`, `/sport/{sport}`, la page de compétition, la page d'équipe. • Les 301 vers `/rugby/*`. • En-tête « Sport », replis, SEO (titres, canonique, plan du site, 404), en coordination avec le chantier du référencement. • La feuille Mes équipes. • Mon Werup › Suivis à N équipes. • L'extension de contrat « retiree dans une liste ». • La charte §12. • Responsive à 320, 390 et 1280 px. | Questions 5, 9, 10, 14 (des valeurs par défaut sont proposées : on peut commencer) | D |
 | **B2. Chapitre Sport de l'accueil** | • D-2079 réalisée. • Équipes suivies, puis équipes du territoire vivantes. • 8 cartes. • Porte « Tout voir ». • Toucher → feuille de match. • Mêmes dimensions. • `chapitres.ts`. | Questions 2, 3, 4 et la coordination écrite MN-02 | C |
-| **B3. Entrées** | • Porte du groupe Sport de la Recherche. • Index de saisie. • Lien dans « Explorer Werup ». | Question 13 et la session ménage | B |
+| **B3. Entrées** | • Porte du groupe Sport de la Recherche. • Index de saisie. • Lien dans « Explorer Werup ». | Question 13 et le chantier du ménage | B |
 | **B4. Activations** | • Champions Cup (décembre). • Six Nations (février). • Compétitions qui redonnent un prochain match aux Bleus du football. • NRL et World Club Challenge. • `PastilleNouveaute`. | Questions 7, 8, 15 | C |
 | **B5. Teinte des équipes** | Règle systémique, ou neutre pour toutes. | Question 1 | B |
 
@@ -574,7 +574,7 @@ Chaque lot est livré seul, avec ses tests écrits et passés avant le commit. U
 
 ## 14. Questions qui demandent un arbitrage
 
-Elles sont listées séparément dans le champ « questions ». Chacune porte une recommandation, et les lots A n'en dépendent pas. Celles qui touchent à l'identité, à une dépense ou à un choix personnel reviennent à Geoffrey, en une phrase simple et une à la fois : la 1, la 6 et la 7.
+Elles sont listées séparément dans le champ « questions ». Chacune porte une recommandation, et les lots A n'en dépendent pas. Restent à décider celles qui touchent à l'identité, à une dépense ou à un choix personnel : la 1, la 6 et la 7.
 
 ---
 
@@ -616,7 +616,7 @@ Elles ont été relevées par les jurys, puis vérifiées dans le dépôt (HEAD 
 
 ## 17. Décisions à écrire
 
-Elles se placent dans la plage réservée à la session Sport, D-2121 à D-2129.
+Elles se placent dans la plage réservée au Sport, D-2121 à D-2129.
 
 - **D-2121** Architecture du Sport : hiérarchie, adresses, en-tête « Sport », replis.
 - **D-2122** On suit des équipes : repère `equipe`, migration depuis `pulse:univers`, miroir temporaire, plafond de 30.
