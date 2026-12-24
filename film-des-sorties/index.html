@@ -7,13 +7,16 @@
 <meta name="theme-color" content="#111111">
 <meta name="color-scheme" content="dark">
 <title>Werup</title>
-<link rel="preload" as="image" href="journee-1.webp">
+<link rel="preload" as="image" href="journee-2.webp">
 <style>
-html, body { margin: 0; height: 100%; background: #111111; }
-body { display: grid; place-items: center; min-height: 100svh; }
+html, body { margin: 0; background: #111111; }
+body { font: 600 17px/1.3 system-ui, -apple-system, sans-serif; color: #fff; padding: max(20px, env(safe-area-inset-top)) 0 max(32px, env(safe-area-inset-bottom)); }
+section { display: grid; justify-items: center; gap: 12px; }
+section + section { margin-top: 40px; }
+h2 { margin: 0; font: inherit; width: var(--l); }
 .carte {
   position: relative; overflow: hidden; isolation: isolate; box-sizing: border-box;
-  width: min(100vw - 32px, 480px, (100svh - 48px) * 5 / 6); aspect-ratio: 5 / 6;
+  width: var(--l); aspect-ratio: var(--r);
   padding: 0; border: 0; border-radius: 24px; clip-path: inset(0 round 24px);
   background: #3a0a05; -webkit-tap-highlight-color: transparent; cursor: pointer;
 }
@@ -24,26 +27,47 @@ body { display: grid; place-items: center; min-height: 100svh; }
 .carte :is(img, video) { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
 .carte video { opacity: 0; transition: opacity 0.32s ease; }
 .carte[data-joue] video { opacity: 1; }
+.app { --r: 5 / 6; --l: min(100vw - 32px, 480px, (100svh - 110px) * 5 / 6); }
+.reseaux { --r: 9 / 16; --l: min(100vw - 32px, 420px, (100svh - 80px) * 9 / 16); }
 </style>
 </head>
 <body>
-<button class="carte" type="button" aria-label="Que faire aujourd’hui ? Du marché du matin au concert du soir. Revoir la vidéo">
-  <img src="journee-1.webp" alt="" width="1080" height="1296">
-  <video muted playsinline autoplay preload="auto" width="1080" height="1296">
-    <source src="journee-1.hevc.mp4" type='video/mp4; codecs="hvc1"'>
-    <source src="journee-1.mp4" type="video/mp4">
-  </video>
-</button>
+<section class="app">
+  <h2>Sur l’accueil de Werup</h2>
+  <button class="carte" type="button" aria-label="Que faire aujourd’hui ? Du marché du matin au concert du soir. Revoir la vidéo">
+    <img src="journee-2.webp" alt="" width="1080" height="1296">
+    <video muted playsinline preload="auto" width="1080" height="1296">
+      <source src="journee-2.hevc.mp4" type='video/mp4; codecs="hvc1"'>
+      <source src="journee-2.mp4" type="video/mp4">
+    </video>
+  </button>
+</section>
+<section class="reseaux">
+  <h2>Pour les réseaux</h2>
+  <button class="carte" type="button" aria-label="La même vidéo en plein écran, avec le logotype Werup. Revoir la vidéo">
+    <img src="plein-2.webp" alt="" width="1080" height="1920" loading="lazy">
+    <video muted playsinline preload="metadata" width="1080" height="1920">
+      <source src="plein-2.hevc.mp4" type='video/mp4; codecs="hvc1"'>
+      <source src="plein-2.mp4" type="video/mp4">
+    </video>
+  </button>
+</section>
 <script>
-const carte = document.querySelector(".carte"), film = carte.querySelector("video");
-let pause;
-const jouer = () => { clearTimeout(pause); film.currentTime = 0; film.play().catch(() => {}); };
-film.addEventListener("playing", () => { carte.dataset.joue = ""; });
-// la phrase reste deux secondes à l'écran, puis le film reprend
-film.addEventListener("ended", () => { pause = setTimeout(jouer, 2000); });
-carte.addEventListener("click", jouer);
-document.addEventListener("visibilitychange", () => { if (!document.hidden) jouer(); });
-film.play().then(() => { carte.dataset.joue = ""; }).catch(() => {});
+for (const carte of document.querySelectorAll(".carte")) {
+  const film = carte.querySelector("video");
+  let pause, vue = false;
+  const jouer = () => { clearTimeout(pause); film.currentTime = 0; film.play().catch(() => {}); };
+  film.addEventListener("playing", () => { carte.dataset.joue = ""; });
+  // la dernière image reste deux secondes à l'écran, puis le film reprend
+  film.addEventListener("ended", () => { pause = setTimeout(() => { if (vue) jouer(); }, 2000); });
+  carte.addEventListener("click", jouer);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && vue) jouer(); });
+  new IntersectionObserver(([e]) => {
+    if (e.isIntersecting === vue) return;
+    vue = e.isIntersecting;
+    if (vue) jouer(); else { clearTimeout(pause); film.pause(); }
+  }, { threshold: 0.5 }).observe(carte);
+}
 </script>
 </body>
 </html>
