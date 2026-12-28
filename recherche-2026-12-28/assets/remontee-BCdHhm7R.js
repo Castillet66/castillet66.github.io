@@ -1,0 +1,1 @@
+import{c as o}from"./index-DczQXSPg.js";const c=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";function f(e,s){const t=o.useRef(null);return o.useEffect(()=>{e&&t.current?.focus({preventScroll:!0})},[e]),o.useEffect(()=>{e&&window.scrollTo({top:0,behavior:c()})},[e,s]),t}export{c as d,f as u};

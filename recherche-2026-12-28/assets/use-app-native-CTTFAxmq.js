@@ -1,1 +1,0 @@
-import{c as s,ce as r}from"./index-1NN6R07l.js";const a=()=>()=>{},o=()=>!1;function c(){return s.useSyncExternalStore(a,r,o)}const i=new Set(["/notifications"]);function p(e){return e.filter(n=>{const t=n.entry;return"to"in t?!i.has(t.to.split(/[?#]/)[0]):!0})}export{i as P,p as s,c as u};

@@ -1,1 +1,0 @@
-import{c as n,dd as t,de as s}from"./index-1NN6R07l.js";function o(){const[a,i]=n.useState({pret:!1,magasin:null});return n.useEffect(()=>{i({pret:!0,magasin:t(navigator.userAgent,navigator.maxTouchPoints??0)})},[]),{...a,lien:a.magasin?s(a.magasin):null}}function r(){const a=t(navigator.userAgent,navigator.maxTouchPoints??0);a&&window.location.assign(s(a))}export{r as o,o as u};

@@ -1,1 +1,0 @@
-import{j as r,G as a}from"./index-1NN6R07l.js";import{c as o,d as t}from"./couleurs-de-page-riiUEFcg.js";function l({sujet:e}){return r.jsx(a,{couleur:t(e),cartesClaires:o(e),lumiere:e.type==="sport"?e.onglet??"tout":"sujet"})}export{l as C};

@@ -1,0 +1,1 @@
+import{j as o}from"./index-DczQXSPg.js";import{P as t}from"./page-service-c-hGxiE4.js";import"./invitation-ville-B7sQCV-4.js";import"./geometrie-M5uiXn74.js";import"./fond-service-BoQVBjOg.js";const n=()=>o.jsx(t,{besoin:"circulation"});export{n as component};

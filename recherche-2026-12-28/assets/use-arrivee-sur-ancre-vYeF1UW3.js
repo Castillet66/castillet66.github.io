@@ -1,1 +1,0 @@
-import{x as a,c as n,z as t,A as o,E as c,F as i}from"./index-1NN6R07l.js";function l(e){const r=a({select:s=>s.location.hash===e?s.location.state.__TSR_key??"":null});n.useEffect(()=>{r!==null&&(!t(r)||o()||(c(),i(e,{doux:!1})))},[r,e])}export{l as u};

@@ -1,0 +1,1 @@
+import{j as r}from"./index-DczQXSPg.js";import{M as o}from"./jeux.connect-QDE31zH3.js";import{a as s}from"./avec-reparation-AIkS7RyL.js";function n({error:e}){return r.jsx(o,{titre:"Impossible de charger la grille du jour",children:r.jsx("p",{className:"connect-message__detail",children:e.message})})}const m=s(n);export{m as errorComponent};

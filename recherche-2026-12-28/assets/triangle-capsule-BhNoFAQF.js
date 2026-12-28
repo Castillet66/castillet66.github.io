@@ -1,0 +1,1 @@
+import{j as e}from"./index-DczQXSPg.js";function i({className:r="capsule-tete__triangle"}){return e.jsx("svg",{className:r,viewBox:"0 0 9 6",width:"9",height:"6",fill:"none","aria-hidden":!0,children:e.jsx("path",{d:"M1.02.6h6.96c.45 0 .69.53.4.87L4.9 5.3a.53.53 0 0 1-.8 0L.62 1.47a.53.53 0 0 1 .4-.87Z",fill:"currentColor"})})}export{i as T};

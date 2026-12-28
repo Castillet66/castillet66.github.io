@@ -1,0 +1,1 @@
+import{j as r}from"./index-DczQXSPg.js";function n({domicile:s,exterieur:e,className:a="whitespace-nowrap"}){return r.jsxs("span",{className:a,children:[r.jsx("span",{className:"chiffre-werup",children:s})," – ",r.jsx("span",{className:"chiffre-werup",children:e})]})}export{n as S};

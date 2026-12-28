@@ -1,1 +1,0 @@
-import{j as o}from"./index-1NN6R07l.js";import{P as t}from"./page-service-BQvGqDdO.js";import"./invitation-ville-BT8uySbM.js";import"./geometrie-M5uiXn74.js";import"./fond-service-Cj-H9aYb.js";const n=()=>o.jsx(t,{besoin:"carburant"});export{n as component};

@@ -1,0 +1,1 @@
+import{j as a,bW as t}from"./index-DczQXSPg.js";function i(e,{fondu:n}){return{calque:a.jsx("span",{"aria-hidden":!0,className:"feuille-teinte","data-fondu":void 0,style:{background:t(e.degrade)}}),teinteHaut:e.haut}}export{i as c};

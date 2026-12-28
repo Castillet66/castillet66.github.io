@@ -1,0 +1,1 @@
+import{j as o}from"./index-DczQXSPg.js";import{P as r}from"./page-service-c-hGxiE4.js";import"./invitation-ville-B7sQCV-4.js";import"./geometrie-M5uiXn74.js";import"./fond-service-BoQVBjOg.js";const s=()=>o.jsx(r,{besoin:"recharge"});export{s as component};

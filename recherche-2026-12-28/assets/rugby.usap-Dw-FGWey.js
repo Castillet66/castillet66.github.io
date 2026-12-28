@@ -1,1 +1,0 @@
-import{j as e}from"./index-1NN6R07l.js";import{a as t}from"./avec-reparation-CB5PCtjN.js";function o({error:r}){return e.jsx("div",{className:"mx-auto max-w-3xl px-5 py-24 text-center",children:e.jsxs("p",{className:"text-sm text-muted-foreground",children:["Page USAP indisponible. ",r?.message??""]})})}const n=t(o);export{n as errorComponent};
