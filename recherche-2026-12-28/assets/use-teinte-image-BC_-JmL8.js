@@ -1,0 +1,1 @@
+import{c as r}from"./index-1NN6R07l.js";import{l as s}from"./use-teinte-ecusson-D5P9pnN1.js";function a(e){const[t,i]=r.useState(null);return r.useEffect(()=>{if(!e)return;let n=!0;return s(e).then(o=>{n&&i({url:e,teinte:o})}),()=>{n=!1}},[e]),e?t?.url===e?t.teinte:void 0:null}export{a as u};

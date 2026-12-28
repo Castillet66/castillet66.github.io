@@ -1,0 +1,1 @@
+const S=15e3;const A=new Set(["finished","postponed","cancelled","abandoned"]),_=12*36e5,M=6e4;function i(o,t=Date.now()){let n=1/0;for(const s of o){if(!s.instant||A.has(s.status))continue;const e=Date.parse(s.instant);if(Number.isFinite(e)){if(t>=e-9e5&&t<=e+216e5)return 15e3;e-9e5>t&&(n=Math.min(n,e-9e5-t))}}return n<=_?Math.max(M,n):!1}export{S as R,i as r};

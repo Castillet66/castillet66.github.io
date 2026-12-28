@@ -1,0 +1,1 @@
+const t=o=>(o??"").replace(/\s+/g," ").trim();function l(o){if(!o)return null;const e=t(o.fullThoroughfare),r=t(o.locality),n=t(o.postCode),s=!o.countryCode||o.countryCode.toUpperCase()==="FR"?"":t(o.country);if(r){const c=n?`${n} ${r}`:r;return[e,c,s].filter(Boolean).join(", ")}return t(o.formattedAddress).replace(/,\s*France$/i,"")||null}export{l as a};
