@@ -1,1 +1,0 @@
-import{c as t}from"./index-DczQXSPg.js";function s(n,u){const e=t.useRef(null);return t.useEffect(()=>{if(n||!e.current)return;const{choix:r}=e.current;e.current=null,u(r)},[n,u]),t.useCallback(r=>{e.current={choix:r}},[])}export{s as u};

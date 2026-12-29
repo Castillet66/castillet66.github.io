@@ -1,1 +1,0 @@
-function n(e){return e.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[\s'’-]/g,"")}function u(e,s){const t=e.indexOf(" — ");if(t===-1)return e;const c=e.slice(0,t),r=e.slice(t+3).trim();if(!r)return e;const i=n(c);return i&&(n(s).startsWith(i)||n(r).includes(i))?r:e}export{u as lieuDit};

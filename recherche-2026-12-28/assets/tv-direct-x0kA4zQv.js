@@ -1,1 +1,0 @@
-function c(u,s){const{current:r,next:o}=u;if(s===null){const p=r??o;return p?{slot:p,progression:null}:null}const t=r&&Date.parse(r.stopISO)>s?r:o&&Date.parse(o.stopISO)>s?o:null;if(!t)return null;const e=Date.parse(t.startISO),l=Date.parse(t.stopISO),n=s<=e||!(l>e)?0:Math.min(1,(s-e)/(l-e));return{slot:t,progression:n}}export{c as p};

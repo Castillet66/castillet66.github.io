@@ -1,1 +1,0 @@
-async function r(n){if(typeof window>"u")return{via:"none",ok:!1};const a=window.navigator;if(typeof a.share=="function")try{return await a.share({url:n}),{via:"native",ok:!0}}catch(e){if(e?.name==="AbortError")return{via:"native",ok:!1,annule:!0}}try{return await window.navigator.clipboard.writeText(n),{via:"clipboard",ok:!0}}catch{return{via:"none",ok:!1}}}export{r as p};

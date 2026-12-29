@@ -1,1 +1,0 @@
-function r(n){return`${n.gagnes}-${n.nuls}-${n.perdus}`}function s(n,e,t,u){const i=n?.[e];return!i||i.saison!==t?null:i.equipes[u]??null}function l(n,e){const t=u=>{const i=s(n,e.competitionId,e.saison,u);return i?r(i):null};return{domicile:t(e.domicileId),exterieur:t(e.exterieurId)}}export{s as a,l as b};

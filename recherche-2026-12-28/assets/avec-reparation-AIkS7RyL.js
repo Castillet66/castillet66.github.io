@@ -1,1 +1,0 @@
-import{f4 as o,c as n,f5 as i}from"./index-DczQXSPg.js";function c(e){function a(r){const t=o(r.error);return t.etat==="repare"?n.createElement(i,{phrase:t.phrase}):n.createElement(e,r)}return a.displayName=`AvecReparation(${e.displayName??e.name??"Ecran"})`,a}export{c as a};

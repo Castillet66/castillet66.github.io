@@ -1,1 +1,0 @@
-import{j as e,t3 as t,t4 as r}from"./index-DczQXSPg.js";import{R as o}from"./lieux._slug-BtDbCP--.js";function s(){return e.jsx("div",{className:"ouverture-page",children:e.jsx(t,{children:e.jsx(r,{commeTitre:!0,titre:"Ce lieu n’existe pas, ou plus",texte:"L’adresse a peut-être changé, ou la fiche a été retirée.",action:e.jsx(o,{})})})})}export{s as notFoundComponent};

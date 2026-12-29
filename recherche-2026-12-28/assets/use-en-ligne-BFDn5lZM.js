@@ -1,1 +1,0 @@
-import{c as n}from"./index-DczQXSPg.js";function o(e){return window.addEventListener("online",e),window.addEventListener("offline",e),()=>{window.removeEventListener("online",e),window.removeEventListener("offline",e)}}function t(){return n.useSyncExternalStore(o,()=>navigator.onLine,()=>!0)}export{t as u};

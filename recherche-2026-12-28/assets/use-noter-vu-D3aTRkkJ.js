@@ -1,1 +1,0 @@
-import{c as i}from"./index-DczQXSPg.js";import{n}from"./vus-recents-afkvUgtv.js";function g(s,e){const t=e?.cible.genre,r=e?.cible.slug,o=e?.titre,c=e?.image;i.useEffect(()=>{!s||!t||!r||!o||n({cible:{genre:t,slug:r},titre:o,image:c})},[s,t,r,o,c])}export{g as u};

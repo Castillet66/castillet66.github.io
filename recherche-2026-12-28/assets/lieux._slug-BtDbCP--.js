@@ -1,1 +1,0 @@
-import{j as e,Q as r,qw as t}from"./index-DczQXSPg.js";function i(){return e.jsxs(r,{to:"/lieux",className:"tap-press pulse-media-focus inline-flex min-h-[44px] items-center gap-1.5 rounded-lg font-mono text-[13px] uppercase tracking-[0.18em] text-foreground/55",children:[e.jsx(t,{className:"h-3.5 w-3.5","aria-hidden":!0}),"Le territoire"]})}export{i as R};
